@@ -3,8 +3,6 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { AnimatedCounter } from './Hero';
 import AutoMarquee from './AutoMarquee';
-import hellosunshineLogo from '../assets/guestlist/hellosunshine.png';
-import veeyuuLogo from '../assets/guestlist/veeyuu.png';
 
 const DesktopMobileMockup = ({ src, mobileSrc, alt }) => (
   <div className="flex gap-2 sm:gap-4 h-full w-full items-end justify-center overflow-hidden">
@@ -99,12 +97,12 @@ const CaseStudiesGrid = () => {
       id: 'hellosunshine',
       mockup: (
         <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
-          <Image src="/work/Hello%20Sunshine%20Collections.png" alt="Hello Sunshine - Custom Shopify ethnic wear store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1796158523/shopify-app/work/hellosunshine-home.jpg" alt="Hello Sunshine - Custom Shopify ethnic wear store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
         </div>
       ),
       badge: (
         <div className="relative h-7 md:h-9 w-24">
-          <Image src={hellosunshineLogo} alt="Hello Sunshine Collections - Ethnic Wear Shopify client" unoptimized fill className="object-contain object-left" sizes="96px" />
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/hellosunshine.png" alt="Hello Sunshine Collections - Ethnic Wear Shopify client" fill className="object-contain object-left" sizes="96px" />
         </div>
       ),
       link: 'https://hellosunshinecollections.com/'
@@ -113,7 +111,7 @@ const CaseStudiesGrid = () => {
       id: 'gameforge',
       mockup: (
         <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
-          <Image src="/work/GameForge%20_%20Thoughtfully%20Engineered%20Gaming%20PCs%20%26%20Custom%20Hardware.png" alt="GameForge - Custom Gaming PCs Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1796158524/shopify-app/work/gameforge-home.png" alt="GameForge - Custom Gaming PCs Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
         </div>
       ),
       badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">GAMEFORGE</span>,
@@ -136,7 +134,7 @@ const CaseStudiesGrid = () => {
       mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639407/shopify-app/work/veeyuu-desktop.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639408/shopify-app/work/veeyuu-mobile.webp" alt="Veeyuu - Shopify women ethnic wear store by Scalomatrix" />,
       badge: (
         <div className="relative h-7 md:h-9 w-24">
-          <Image src={veeyuuLogo} alt="Veeyuu - Ethnic Wear Shopify client" unoptimized fill className="object-contain object-left" sizes="96px" />
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/veeyuu.png" alt="Veeyuu - Ethnic Wear Shopify client" fill className="object-contain object-left" sizes="96px" />
         </div>
       ),
       aov: '+21%',

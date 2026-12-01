@@ -1,18 +1,10 @@
 import Image from 'next/image';
-import velmukha from '../assets/guestlist/velmukha.png';
-import nutraphyll from '../assets/guestlist/nutraphyll.png';
-import nada from '../assets/guestlist/nada.png';
-import wayora from '../assets/guestlist/wayora.png';
-import judex from '../assets/guestlist/judex.png';
-import drapes from '../assets/guestlist/drapes.png';
-import veeyuu from '../assets/guestlist/veeyuu.png';
-import hellosunshine from '../assets/guestlist/hellosunshine.png';
 
 const guests = [
   {
     name: 'Hello Sunshine',
     category: 'Ethnic Wear',
-    logo: hellosunshine,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/hellosunshine.png',
     bg: '#FDF3F7',
     url: 'https://hellosunshinecollections.com/',
   },
@@ -25,35 +17,35 @@ const guests = [
   {
     name: 'Drapes Corner',
     category: 'Home Decor',
-    logo: drapes,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509469/shopify-app/logo/drapes.png',
     bg: '#FFFFFF',
     url: 'https://www.drapescorner.com',
   },
   {
     name: 'Veeyuu',
     category: 'Ethnic Wear',
-    logo: veeyuu,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/veeyuu.png',
     bg: '#FFFBF5',
     url: 'https://veeyuu.com',
   },
   {
     name: 'House of Nada',
     category: 'Fashion',
-    logo: nada,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509471/shopify-app/logo/Nada.png',
     bg: '#FFFFFF',
     url: 'https://www.houseofnada.com',
   },
   {
     name: 'Velmukha',
     category: 'Jewellery',
-    logo: velmukha,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509473/shopify-app/logo/velmukha.png',
     bg: '#FFF4DC',
     url: 'https://www.velmukha.com/',
   },
   {
     name: 'Nutraphyll',
     category: 'Wellness',
-    logo: nutraphyll,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509472/shopify-app/logo/Nutraphyll.png',
     bg: '#0F2E1A',
     dark: true,
     url: 'https://www.nutraphyll.com',
@@ -61,21 +53,21 @@ const guests = [
   {
     name: 'Wayora Natural',
     category: 'Food & Spices',
-    logo: wayora,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509474/shopify-app/logo/Wayora.png',
     bg: '#FFFFFF',
     url: 'https://www.wayoranatural.com',
   },
   {
     name: 'Wayora Styleverse',
     category: 'Clothing',
-    logo: wayora,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509474/shopify-app/logo/Wayora.png',
     bg: '#FFFFFF',
     url: 'https://wayorastyleverse.com/en-in',
   },
   {
     name: 'Judex',
     category: 'Fragrance',
-    logo: judex,
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509470/shopify-app/logo/Judex.png',
     bg: '#000310',
     dark: true,
     url: 'https://www.judex.in',
@@ -109,7 +101,8 @@ function GuestSquare({ brand, className = '' }) {
             <Image
               src={brand.logo}
               alt={`${brand.name} logo`}
-              unoptimized
+              width={240}
+              height={120}
               className="h-auto w-auto max-h-[68%] max-w-[84%] object-contain transition-transform duration-300 group-hover:scale-105"
             />
           ) : (

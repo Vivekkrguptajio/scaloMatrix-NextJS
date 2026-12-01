@@ -15,14 +15,14 @@ export default function HeroVCards() {
   const row1Cards = [
     {
       id: 'hellosunshine-home',
-      img: '/work/Hello%20Sunshine%20Collections.png',
+      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1796158523/shopify-app/work/hellosunshine-home.jpg',
       title: 'Hello Sunshine',
       url: 'https://hellosunshinecollections.com/',
       category: 'Ethnic Wear · Homepage',
     },
     {
       id: 'gameforge-home',
-      img: '/work/GameForge%20_%20Thoughtfully%20Engineered%20Gaming%20PCs%20%26%20Custom%20Hardware.png',
+      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1796158524/shopify-app/work/gameforge-home.png',
       title: 'GameForge',
       url: 'https://gamingpc-rouge.vercel.app/',
       category: 'Gaming PCs · Homepage',

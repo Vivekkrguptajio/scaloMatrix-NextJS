@@ -8,14 +8,14 @@ const storesData = [
     name: 'Hello Sunshine',
     category: 'Ethnic Wear',
     url: 'https://hellosunshinecollections.com/',
-    img: '/work/Hello%20Sunshine%20Collections.png',
+    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158523/shopify-app/work/hellosunshine-home.jpg',
   },
   {
     id: 'gameforge',
     name: 'GameForge',
     category: 'Gaming PCs',
     url: 'https://gamingpc-rouge.vercel.app/',
-    img: '/work/GameForge%20_%20Thoughtfully%20Engineered%20Gaming%20PCs%20%26%20Custom%20Hardware.png',
+    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158524/shopify-app/work/gameforge-home.png',
     canEmbed: true,
   },
   {
@@ -70,7 +70,7 @@ const storesData = [
     name: 'Wayora Styleverse',
     category: 'Clothing',
     url: 'https://wayorastyleverse.com/en-in',
-    img: '/work/wayorastyleverse-home.jpg',
+    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158525/shopify-app/work/wayorastyleverse-home.jpg',
   },
   {
     id: 'judex',
