@@ -42,14 +42,19 @@ export default function CustomCursor() {
       if (cx === -100 && cy === -100) { cx = e.clientX; cy = e.clientY; } // first move: no fly-in from the corner
       tx = e.clientX;
       ty = e.clientY;
+      const inNativeArea = e.target instanceof Element && !!e.target.closest('#services, iframe');
+      outer.style.opacity = inNativeArea ? '0' : '1';
       if (!animationFrameId) animationFrameId = requestAnimationFrame(tick);
     };
 
     let lastTarget = null;
     const handleMouseOver = (e) => {
       const target = e.target;
-      if (target === lastTarget) return;
+      if (!(target instanceof Element) || target === lastTarget) return;
       lastTarget = target;
+
+      const inNativeArea = !!target.closest('#services, iframe');
+      outer.style.opacity = inNativeArea ? '0' : '1';
 
       const isInteractive = target.tagName === 'A' ||
         target.tagName === 'BUTTON' ||

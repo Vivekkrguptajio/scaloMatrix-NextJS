@@ -310,6 +310,10 @@ input[type="range"].custom-slider-sm { min-height: 24px !important; padding: 6px
   html.custom-cursor-active, html.custom-cursor-active * {
     cursor: none !important;
   }
+  html.custom-cursor-active #services,
+  html.custom-cursor-active #services * {
+    cursor: auto !important;
+  }
 }
 
 /* Lenis (inertial scroll) needs native smooth-scrolling off so the two don't fight */
