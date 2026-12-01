@@ -15,6 +15,7 @@ import StickyAudit from '../components/StickyAudit'
 
 // Dynamic imports for below-the-fold components — reduces initial JS bundle by ~60-70%
 const Partners = dynamic(() => import('../components/Partners'))
+const GuestList = dynamic(() => import('../components/GuestList'))
 const HappyClients = dynamic(() => import('../components/HappyClients'))
 const CaseStudiesGrid = dynamic(() => import('../components/CaseStudiesGrid'))
 const Calculator = dynamic(() => import('../components/Calculator'))
@@ -40,6 +41,7 @@ function App() {
         <Hero />
         <HeroVCards />
         <ScrollReveal><Partners /></ScrollReveal>
+        <ScrollReveal><GuestList /></ScrollReveal>
 
         <ScrollReveal variant="scaleUp"><HappyClients /></ScrollReveal>
         <ScrollReveal variant="scaleUp"><CaseStudiesGrid /></ScrollReveal>

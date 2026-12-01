@@ -109,7 +109,7 @@ export default async function AnswerDetailPage({ params }) {
                     costing you sales and give you quick wins in order of priority.
                   </p>
                   <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-                    <Link href="/#contact" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
+                    <Link href="/#services" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
                     <Link href="/#services" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">See pricing →</Link>
                   </div>
                 </div>

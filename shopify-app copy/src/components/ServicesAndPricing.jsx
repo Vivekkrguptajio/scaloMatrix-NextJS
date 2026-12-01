@@ -1,7 +1,12 @@
 "use client";
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { scrollToId } from '../utils/smoothScroll'
 import { motion } from 'framer-motion';
+
+// Pricing cards hidden — set to true to show pricing plans again
+const SHOW_PRICING = false;
+const CALENDLY_URL = 'https://calendly.com/scalomatrix/30min?hide_gdpr_banner=1&primary_color=fd5800';
+const CALENDLY_SCRIPT = 'https://assets.calendly.com/assets/external/widget.js';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -240,6 +245,58 @@ const ServiceCard = ({ service }) => {
 };
 
 const ServicesAndPricing = () => {
+  const calendlyRef = useRef(null);
+
+  useEffect(() => {
+    if (SHOW_PRICING) return;
+    const el = calendlyRef.current;
+    if (!el) return;
+
+    if (window.Calendly?.initInlineWidget) {
+      el.innerHTML = '';
+      window.Calendly.initInlineWidget({ url: CALENDLY_URL, parentElement: el, resize: true });
+      return;
+    }
+
+    if (!document.querySelector(`script[src="${CALENDLY_SCRIPT}"]`)) {
+      const script = document.createElement('script');
+      script.src = CALENDLY_SCRIPT;
+      script.async = true;
+      document.body.appendChild(script);
+    }
+  }, []);
+
+  if (!SHOW_PRICING) {
+    return (
+      <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-16">
+        <span className="eyebrow">Book a call</span>
+
+        <div className="container-x">
+          <div className="mb-10 md:mb-12 flex flex-col lg:flex-row w-full justify-between items-start lg:items-end gap-6">
+            <div className="lg:w-[58%]">
+              <h2 className="h-display h-section">
+                Book your <span className="accent">free</span> 30-min call.
+              </h2>
+            </div>
+            <p className="lead lg:w-[34%] lg:text-right">
+              Pick a time slot on the calendar below. Straight strategy, zero sales pitch.
+            </p>
+          </div>
+
+          <div className="w-full bg-paper border border-line rounded-none overflow-hidden">
+            <div
+              ref={calendlyRef}
+              className="calendly-inline-widget w-full"
+              data-url={CALENDLY_URL}
+              data-resize="true"
+              style={{ minWidth: '320px', height: '680px' }}
+            />
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-16">
       {/* Tab sits outside the animated block so it pins to the section's corner */}

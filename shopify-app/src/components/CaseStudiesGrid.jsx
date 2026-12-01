@@ -3,9 +3,11 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { AnimatedCounter } from './Hero';
 import AutoMarquee from './AutoMarquee';
+import hellosunshineLogo from '../assets/guestlist/hellosunshine.png';
+import veeyuuLogo from '../assets/guestlist/veeyuu.png';
 
 const DesktopMobileMockup = ({ src, mobileSrc, alt }) => (
-  <div className="flex gap-2 sm:gap-4 h-full w-full items-end justify-center group-hover/link:scale-[1.03] transition-transform duration-500 overflow-hidden">
+  <div className="flex gap-2 sm:gap-4 h-full w-full items-end justify-center overflow-hidden">
     {/* Desktop View */}
     <div className="flex-[2.5] bg-paper shadow-[0_-4px_25px_rgba(0,0,0,0.08)] overflow-hidden flex flex-col border-t border-l border-r border-gray-200 relative h-[95%] md:h-[98%]">
       <div className="w-full h-full relative overflow-hidden bg-gray-100 min-h-[119px] sm:min-h-[153px] md:min-h-[187px]">
@@ -61,7 +63,7 @@ const PhoneCaseStudies = ({ studies, StudyCard }) => {
           <div
             key={study.id}
             ref={(el) => { slides.current[i] = el; }}
-            className="snap-start shrink-0 w-[86%] border border-ink bg-paper p-4"
+            className="snap-start shrink-0 w-[86%] border border-ink bg-paper p-0"
           >
             <StudyCard study={study} flat />
           </div>
@@ -94,6 +96,66 @@ const PhoneCaseStudies = ({ studies, StudyCard }) => {
 const CaseStudiesGrid = () => {
   const allStudies = [
     {
+      id: 'hellosunshine',
+      mockup: (
+        <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
+          <Image src="/work/Hello%20Sunshine%20Collections.png" alt="Hello Sunshine - Custom Shopify ethnic wear store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+        </div>
+      ),
+      badge: (
+        <div className="relative h-7 md:h-9 w-24">
+          <Image src={hellosunshineLogo} alt="Hello Sunshine Collections - Ethnic Wear Shopify client" unoptimized fill className="object-contain object-left" sizes="96px" />
+        </div>
+      ),
+      link: 'https://hellosunshinecollections.com/'
+    },
+    {
+      id: 'gameforge',
+      mockup: (
+        <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
+          <Image src="/work/GameForge%20_%20Thoughtfully%20Engineered%20Gaming%20PCs%20%26%20Custom%20Hardware.png" alt="GameForge - Custom Gaming PCs Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+        </div>
+      ),
+      badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">GAMEFORGE</span>,
+      link: 'https://gamingpc-rouge.vercel.app/'
+    },
+    {
+      id: 'drapescorner',
+      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509463/shopify-app/lap_view/Drapes.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509479/shopify-app/phoneView/Drapes_phone_view.webp" alt="Drapes Corner - Shopify store design by Scalomatrix" />,
+      badge: (
+        <div className="relative h-7 md:h-9 w-24">
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509469/shopify-app/logo/drapes.png" alt="Drapes Corner - Home Decor Shopify client" fill className="object-contain object-left" sizes="96px" />
+        </div>
+      ),
+      aov: '+24%',
+      rev: '+38%',
+      link: 'https://www.drapescorner.com'
+    },
+    {
+      id: 'veeyuu',
+      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639407/shopify-app/work/veeyuu-desktop.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639408/shopify-app/work/veeyuu-mobile.webp" alt="Veeyuu - Shopify women ethnic wear store by Scalomatrix" />,
+      badge: (
+        <div className="relative h-7 md:h-9 w-24">
+          <Image src={veeyuuLogo} alt="Veeyuu - Ethnic Wear Shopify client" unoptimized fill className="object-contain object-left" sizes="96px" />
+        </div>
+      ),
+      aov: '+21%',
+      rev: '+24%',
+      link: 'https://veeyuu.com'
+    },
+    {
+      id: 'houseofnada',
+      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509466/shopify-app/lap_view/Nada.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509482/shopify-app/phoneView/Nada%20_phone_view.webp" alt="House of Nada - Shopify theme development by Scalomatrix" />,
+      badge: (
+        <div className="relative h-7 md:h-9 w-24">
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509471/shopify-app/logo/Nada.png" alt="House of Nada - Fashion Shopify client" fill className="object-contain object-left" sizes="96px" />
+        </div>
+      ),
+      aov: '+27%',
+      rev: '+44%',
+      link: 'https://www.houseofnada.com'
+    },
+    {
       id: 'velmukha',
       mockup: (
         <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
@@ -118,18 +180,6 @@ const CaseStudiesGrid = () => {
       link: 'https://www.nutraphyll.com'
     },
     {
-      id: 'houseofnada',
-      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509466/shopify-app/lap_view/Nada.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509482/shopify-app/phoneView/Nada%20_phone_view.webp" alt="House of Nada - Shopify theme development by Scalomatrix" />,
-      badge: (
-        <div className="relative h-7 md:h-9 w-24">
-          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509471/shopify-app/logo/Nada.png" alt="House of Nada - Fashion Shopify client" fill className="object-contain object-left" sizes="96px" />
-        </div>
-      ),
-      aov: '+27%',
-      rev: '+44%',
-      link: 'https://www.houseofnada.com'
-    },
-    {
       id: 'wayora',
       mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639404/shopify-app/work/wayora-desktop.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639405/shopify-app/work/wayora-mobile.webp" alt="Wayora Natural - Shopify ecommerce development by Scalomatrix" />,
       badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">WAYORA</span>,
@@ -148,37 +198,17 @@ const CaseStudiesGrid = () => {
       aov: '+21%',
       rev: '+43%',
       link: 'https://www.judex.in'
-    },
-    {
-      id: 'drapescorner',
-      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509463/shopify-app/lap_view/Drapes.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509479/shopify-app/phoneView/Drapes_phone_view.webp" alt="Drapes Corner - Shopify store design by Scalomatrix" />,
-      badge: (
-        <div className="relative h-7 md:h-9 w-24">
-          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509469/shopify-app/logo/drapes.png" alt="Drapes Corner - Home Decor Shopify client" fill className="object-contain object-left" sizes="96px" />
-        </div>
-      ),
-      aov: '+24%',
-      rev: '+38%',
-      link: 'https://www.drapescorner.com'
-    },
-    {
-      id: 'veeyuu',
-      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639407/shopify-app/work/veeyuu-desktop.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639408/shopify-app/work/veeyuu-mobile.webp" alt="Veeyuu - Shopify women ethnic wear store by Scalomatrix" />,
-      badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210]">VEEYUU</span>,
-      aov: '+21%',
-      rev: '+24%',
-      link: 'https://veeyuu.com'
     }
   ];
 
   const StudyCard = ({ study, flat = false }) => (
     <article className={flat
       ? 'w-full flex flex-col'
-      : 'w-[255px] sm:w-[374px] lg:w-[442px] shrink-0 bg-paper border border-ink p-4 sm:p-6 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-28px_rgba(20,18,16,0.4)]'}>
-      <div className={`case-shot border border-ink px-3 sm:px-5 pt-3 sm:pt-5 pb-0 mb-5 w-full flex items-end justify-center relative overflow-hidden ${flat ? 'h-[229px] sm:h-[272px]' : 'h-[187px] sm:h-[229px] lg:h-[255px]'}`}>
+      : 'w-[255px] sm:w-[374px] lg:w-[442px] shrink-0 bg-paper border border-ink p-0 flex flex-col'}>
+      <div className={`case-shot border-b border-ink px-3 sm:px-5 pt-3 sm:pt-5 pb-0 w-full flex items-end justify-center relative overflow-hidden ${flat ? 'h-[229px] sm:h-[272px]' : 'h-[195px] sm:h-[245px] lg:h-[275px]'}`}>
         {study.mockup}
       </div>
-      <div className="flex items-end justify-between gap-4 px-1 mt-auto">
+      <div className={`flex items-end justify-between gap-4 mt-auto ${flat ? 'p-4' : 'px-4 sm:px-6 py-4 sm:py-5'}`}>
         <div className={`shrink-0 bg-white px-2 py-1 `}>{study.badge}</div>
         {study.rev && (
         <div className={`flex items-center ${flat ? 'gap-3.5' : 'gap-4 sm:gap-6'}`}>

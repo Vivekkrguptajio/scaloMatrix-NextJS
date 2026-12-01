@@ -22,7 +22,7 @@ export default function ThePromise() {
           </p>
 
           <a
-            href="#contact"
+            href="#services"
             className="group inline-flex items-center justify-center gap-2 bg-white text-[#141210] font-semibold py-4 px-8 hover:bg-[#141210] hover:text-white transition-colors duration-300"
           >
             Request your free audit

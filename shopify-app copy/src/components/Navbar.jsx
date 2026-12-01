@@ -80,7 +80,7 @@ export default function Navbar() {
     { name: 'Why CRO', href: '#why-cro' },
     { name: 'Our approach', href: '#approach' },
     { name: 'Brand', href: '#case-studies' },   // "Real stores. Real numbers."
-    { name: 'Pricing', href: '#services' },
+    { name: 'Stores', href: '/stores' },
   ]
 
   // Scroll-spy: the orange square follows the section that is on screen.
@@ -89,7 +89,6 @@ export default function Navbar() {
     const map = [
       ['work', 'Work'], ['case-studies', 'Brand'],
       ['why-cro', 'Why CRO'], ['approach', 'Our approach'],
-      ['services', 'Pricing'],
     ]
     let ticking = false
     const update = () => {
@@ -222,7 +221,7 @@ export default function Navbar() {
                       goTo(link.href.substring(1));
                     }
                   }}
-                  className={`nav-link flex items-center gap-1.5 text-[16px] font-medium font-sans transition-colors duration-300 ease-out relative px-3 py-2 ${
+                  className={`nav-link flex items-center gap-1.5 text-[16px] font-normal font-sans transition-colors duration-300 ease-out relative px-3 py-2 ${
                     isDark ? 'text-white hover:text-[#FD5800]' : 'text-ink hover:text-[#FD5800]'
                   }`}
                 >
@@ -238,7 +237,11 @@ export default function Navbar() {
           </div>
           {ThemeToggle}
           <a 
-            href="#contact" 
+            href="#services"
+            onClick={(e) => {
+              e.preventDefault();
+              goTo('services');
+            }}
             className="btn-slide group flex items-center gap-2 text-[14px] font-semibold px-5 h-[40px] text-white bg-brand border border-brand hover:border-ink"
           >
             <span>Book a free audit</span>
@@ -287,11 +290,13 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => {
-                  e.preventDefault();
                   setMobileMenu(false);
-                  setTimeout(() => {
-                    goTo(link.href.substring(1));
-                  }, 150);
+                  if (link.href.startsWith('#')) {
+                    e.preventDefault();
+                    setTimeout(() => {
+                      goTo(link.href.substring(1));
+                    }, 150);
+                  }
                 }}
                 style={{ transitionDelay: mobileMenu ? `${100 + i * 70}ms` : '0ms' }}
                 className={`group flex items-center gap-4 py-5 border-b border-line transition-all duration-500 ${
@@ -314,12 +319,12 @@ export default function Navbar() {
             }`}
           >
             <a
-              href="#contact"
+              href="#services"
               onClick={(e) => {
                 e.preventDefault();
                 setMobileMenu(false);
                 setTimeout(() => {
-                  goTo('contact');
+                  goTo('services');
                 }, 150);
               }}
               className="btn-primary w-full !py-4 !text-base"

@@ -47,7 +47,7 @@ function RotatingText() {
 // Static data moved outside component to prevent re-creation on every render
 const stores = [
   { src: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509485/shopify-app/photsWork/Drapes.webp', name: 'Drapes Corner', stat: '+38% revenue' },
-  { src: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509488/shopify-app/photsWork/Nada.webp', name: 'House of Nada', stat: '+44% revenue' },
+  { src: '/work/GameForge%20_%20Thoughtfully%20Engineered%20Gaming%20PCs%20%26%20Custom%20Hardware.png', name: 'GameForge' },
   { src: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509490/shopify-app/photsWork/Velmukha.webp', name: 'Velmukha', stat: '+34% Sales' },
 ]
 

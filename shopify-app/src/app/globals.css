@@ -501,3 +501,23 @@ section {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Hover-triggered smooth full-page scroll inside /stores cards */
+.card-scroll-well {
+  container-type: size;
+}
+.animate-card-scroll {
+  transform: translateY(0);
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.group:hover .animate-card-scroll {
+  transform: translateY(calc(-100% + 100cqh));
+  transition: transform var(--scroll-dur, 14s) linear;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-scroll, .group:hover .animate-card-scroll {
+    transition: none !important;
+    transform: none !important;
+  }
+}

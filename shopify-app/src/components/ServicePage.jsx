@@ -48,7 +48,7 @@ export default function ServicePage({ slug, tab, h1, accent, intro, price, price
       <p className="faq-answer text-[16px] leading-[1.6] md:text-[18px] md:leading-[29px] max-w-3xl mt-5">{intro}</p>
 
       <div className="mt-7 flex flex-wrap items-center gap-3">
-        <Link href="/#contact" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
+        <Link href="/#services" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
         <Link href="/pricing" className="btn-ghost">Compare all plans</Link>
         <span className="text-[13px] text-muted">
           <strong className="text-ink font-semibold">{price}</strong> {priceNote}
@@ -109,7 +109,7 @@ export default function ServicePage({ slug, tab, h1, accent, intro, price, price
           <h2 className="h-display !font-medium text-[22px] md:text-[28px]">Not sure where to start?</h2>
           <p className="text-[14px] text-muted mt-2">Book a free 30-minute Shopify store audit. We show you what is costing you sales, with no sales pitch.</p>
         </div>
-        <Link href="/#contact" className="btn-primary self-start md:self-auto">Book a free audit <span aria-hidden="true">→</span></Link>
+        <Link href="/#services" className="btn-primary self-start md:self-auto">Book a free audit <span aria-hidden="true">→</span></Link>
       </div>
 
       <p className="mt-8 font-mono text-[10.5px] tracking-[0.14em] uppercase text-muted">Keep exploring</p>

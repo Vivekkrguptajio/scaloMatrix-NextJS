@@ -100,7 +100,7 @@ export default function WorkPage() {
           <p className="text-[14px] text-muted mt-2">Book a free 30-minute Shopify store audit and see what is costing you sales.</p>
         </div>
         <div className="flex flex-wrap gap-3">
-          <Link href="/#contact" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
+          <Link href="/#services" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
           <Link href="/pricing" className="btn-ghost">See pricing</Link>
         </div>
       </div>

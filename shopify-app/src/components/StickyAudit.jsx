@@ -13,7 +13,7 @@ export default function StickyAudit() {
     const update = () => { ticking = false; setShow(window.scrollY > 500 && !atContact); };
     const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
 
-    const targets = ['contact', 'footer-spacer'].map((id) => document.getElementById(id)).filter(Boolean);
+    const targets = ['services', 'contact', 'footer-spacer'].map((id) => document.getElementById(id)).filter(Boolean);
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => { e.target.__in = e.isIntersecting; });
       atContact = targets.some((t) => t.__in);
@@ -28,8 +28,8 @@ export default function StickyAudit() {
 
   return (
     <a
-      href="#contact"
-      onClick={(e) => { e.preventDefault(); scrollToId('contact'); }}
+      href="#services"
+      onClick={(e) => { e.preventDefault(); scrollToId('services'); }}
       aria-hidden={!show}
       tabIndex={show ? 0 : -1}
       className={`sm:hidden btn-slide group fixed bottom-4 left-1/2 z-[90] -translate-x-1/2 flex items-center gap-1.5 h-[30px] px-3.5 bg-brand text-white border border-brand hover:border-ink text-[11px] font-semibold whitespace-nowrap transition-[opacity,transform] duration-300 ${show ? 'opacity-100' : 'opacity-0 pointer-events-none translate-y-3'}`}
