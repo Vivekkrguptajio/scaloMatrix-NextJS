@@ -143,12 +143,12 @@ const CaseStudiesGrid = () => {
     },
     {
       id: 'spothippo',
-      mockup: (
-        <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
-          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796188984/shopify-app/work/spothippo-home.jpg" alt="Spot Hippo - Novel Wellness & Intimate Care Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+      mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796190460/shopify-app/work/spothippo-home.jpg" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_780/v1796190462/shopify-app/work/spothippo-mobile.jpg" alt="Spot Hippo - Novel Wellness & Intimate Care Shopify store by Scalomatrix" />,
+      badge: (
+        <div className="relative h-7 md:h-9 w-28">
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796190973/shopify-app/logo/spothippo.png" alt="Spot Hippo - Wellness Shopify client" fill className="object-contain object-left" sizes="112px" />
         </div>
       ),
-      badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">SPOT HIPPO</span>,
       link: 'https://spothippo.com/'
     },
     {
@@ -158,7 +158,11 @@ const CaseStudiesGrid = () => {
           <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796189389/shopify-app/work/simonraks-home.jpg" alt="Simon Raks - Specialty Coffee D2C Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
         </div>
       ),
-      badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">SIMON RAKS</span>,
+      badge: (
+        <div className="relative h-7 md:h-9 w-24">
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796191218/shopify-app/logo/simonraks.png" alt="Simon Raks - Coffee Shopify client" fill className="object-contain object-left" sizes="96px" />
+        </div>
+      ),
       link: 'https://www.simonraks.com/'
     },
     {

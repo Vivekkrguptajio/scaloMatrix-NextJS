@@ -71,7 +71,7 @@ function DeviceFrame({ store, device }) {
             alt={`${store.name} mobile view`}
             onLoad={updateDuration}
             style={imgStyle}
-            className="w-full h-auto min-h-full block animate-card-scroll"
+            className="w-full h-auto min-h-full object-cover object-top block animate-card-scroll"
           />
         </div>
       </div>
@@ -88,7 +88,7 @@ function DeviceFrame({ store, device }) {
             alt={`${store.name} tablet view`}
             onLoad={updateDuration}
             style={imgStyle}
-            className="w-full h-auto min-h-full block animate-card-scroll"
+            className="w-full h-auto min-h-full object-cover object-top block animate-card-scroll"
           />
         </div>
       </div>
@@ -103,7 +103,7 @@ function DeviceFrame({ store, device }) {
         alt={`${store.name} homepage preview`}
         onLoad={updateDuration}
         style={imgStyle}
-        className="w-full h-auto min-h-full block animate-card-scroll"
+        className="w-full h-auto min-h-full object-cover object-top block animate-card-scroll"
       />
     </div>
   );
