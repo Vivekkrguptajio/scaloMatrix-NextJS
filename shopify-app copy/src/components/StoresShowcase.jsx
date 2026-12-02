@@ -190,13 +190,13 @@ export default function StoresShowcase() {
                 <button
                   type="button"
                   onClick={() => openPreview(store)}
-                  className="px-3 py-1.5 border border-line font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink hover:border-ink transition-colors"
+                  className="btn-slide btn-slide-brand px-3 py-1.5 border border-line font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink hover:text-white hover:border-brand transition-colors duration-300"
                 >
                   Preview
                 </button>
                 <Link
                   href={`/stores/${store.id}`}
-                  className="px-3 py-1.5 border border-line font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink hover:border-ink transition-colors"
+                  className="btn-slide btn-slide-brand px-3 py-1.5 border border-line font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink hover:text-white hover:border-brand transition-colors duration-300"
                 >
                   Case Study
                 </Link>

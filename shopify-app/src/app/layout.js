@@ -1,4 +1,5 @@
 import "./globals.css";
+import Analytics from "../components/Analytics";
 import { SITE_URL } from "../utils/site";
 
 const TITLE = "Shopify Development Company in India | scaloMATRIX";
@@ -117,6 +118,8 @@ export default function RootLayout({ children }) {
       </head>
       <body className="min-h-full">
         {children}
+        {/* Microsoft Clarity + Meta Pixel + automatic click tracking, on every page */}
+        <Analytics />
       </body>
     </html>
   );
