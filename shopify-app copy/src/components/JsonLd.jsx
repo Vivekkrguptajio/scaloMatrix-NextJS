@@ -69,7 +69,7 @@ const graph = {
       currenciesAccepted: 'INR, USD',
       paymentAccepted: 'Credit Card, Debit Card, UPI, Net Banking, Wire Transfer',
       parentOrganization: { '@type': 'Organization', name: 'Kraffic Enterprises', legalName: 'Kraffic Enterprises' },
-      sameAs: ['https://www.instagram.com/scalomatrix/', 'https://www.youtube.com/@scalomatrix'],
+      sameAs: ['https://www.linkedin.com/company/scalomatrix/', 'https://www.instagram.com/scalomatrix/', 'https://www.youtube.com/@scalomatrix'],
       knowsAbout: ['Shopify', 'Shopify development', 'Shopify store design', 'Shopify redesign', 'Conversion rate optimization', 'D2C ecommerce', 'Landing page design'],
       keywords: 'Shopify development company India, Shopify developer, Shopify agency, Shopify store design, Shopify redesign',
       slogan: 'Shopify stores built to turn more visitors into buyers',
