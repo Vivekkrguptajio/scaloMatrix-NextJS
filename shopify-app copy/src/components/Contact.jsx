@@ -1,6 +1,5 @@
 "use client";
 import { useRef, useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappUrl } from './WhatsAppButton';
@@ -36,17 +35,17 @@ export default function Contact({ reveal = false }) {
       <div className="container-x flex flex-col items-center h-full flex-grow">
         
         {/* Large Typography Logo */}
-        <motion.div 
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+        {/* No fade-in on purpose: with `reveal` this footer is fixed behind the page, so the browser counts its
+            huge wordmark as a Largest Contentful Paint candidate. A mount fade (opacity 0 -> 1) delayed LCP
+            until after hydration; users never saw the animation anyway. */}
+        <div
           className="w-full flex flex-col justify-center items-center flex-grow mt-4 md:mt-8 mb-10 md:mb-14"
         >
           <h2 className="text-[11vw] sm:text-[13vw] md:text-[min(14.5vw,13.5rem)] font-display font-extrabold tracking-[-0.05em] leading-none select-none whitespace-nowrap">
             <span className="text-[#FD5800]">scalo</span>
             <span className="text-white">MATRIX</span>
           </h2>
-        </motion.div>
+        </div>
 
         {/* Bottom Section Wrapper */}
         <div className="w-full mt-auto">

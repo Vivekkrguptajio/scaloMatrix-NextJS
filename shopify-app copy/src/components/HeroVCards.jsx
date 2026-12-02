@@ -45,7 +45,7 @@ export default function HeroVCards() {
     },
     {
       id: 'spothippo-home',
-      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796188984/shopify-app/work/spothippo-home.jpg',
+      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796190460/shopify-app/work/spothippo-home.jpg',
       title: 'Spot Hippo',
       url: 'https://spothippo.com/',
       category: 'Wellness · Homepage',
@@ -106,6 +106,10 @@ export default function HeroVCards() {
     },
   ];
 
+  // Hero strip shows 8 stores; the other four (and all of them) are in the Case Studies section below.
+  // Fewer cards = fewer large screenshots to download on first load.
+  const marqueeCards = row1Cards.slice(0, 8);
+
   return (
     <section id="work" className="w-full pt-10 md:pt-14 pb-12 md:pb-16 bg-cream text-ink font-sans overflow-hidden relative z-10">
 
@@ -145,11 +149,13 @@ export default function HeroVCards() {
       {/* Marquee */}
       <AutoMarquee speed={45} direction="right" className="py-2">
         <div className="flex gap-4 md:gap-6 w-max ps-[max(1.25rem,calc((100vw-1280px)/2))] sm:ps-[max(2rem,calc((100vw-1280px)/2))] pe-5">
-          {[...row1Cards, ...row1Cards].map((card, idx) => {
+          {[...marqueeCards, ...marqueeCards].map((card, idx) => {
             const Card = card.url ? 'a' : 'div'
+            const isCopy = idx >= marqueeCards.length // 2nd copy only exists for the seamless loop
             return (
             <Card
               key={idx}
+              {...(isCopy ? { 'aria-hidden': true, tabIndex: -1 } : {})}
               {...(card.url ? { href: card.url, target: '_blank', rel: 'noopener noreferrer' } : {})}
               className="w-[221px] sm:w-[272px] md:w-[323px] shrink-0 flex flex-col overflow-hidden bg-paper border border-line shadow-[0_10px_30px_-18px_rgba(20,18,16,0.35)]"
             >

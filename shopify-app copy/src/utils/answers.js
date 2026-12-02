@@ -8,13 +8,23 @@ export const slugify = (q) =>
 
 // All topics with their questions. The first topic is the company FAQ already published on the home page;
 // the others come from data/answers.js.
+// Slugs are cut at 70 chars, so two long questions can collide. The first keeps its slug; later ones get -2, -3...
+const usedSlugs = new Set();
+const uniqueSlug = (q) => {
+  const base = slugify(q);
+  let slug = base;
+  for (let i = 2; usedSlugs.has(slug); i++) slug = `${base.slice(0, 70 - String(i).length - 1).replace(/-+$/, '')}-${i}`;
+  usedSlugs.add(slug);
+  return slug;
+};
+
 export const topics = topicsData.map((t) => {
   const raw = t.items === 'faq' ? faqs.map((f) => [f.q, f.a]) : t.items;
   return {
     id: t.id,
     title: t.title,
     blurb: t.blurb,
-    items: raw.map(([q, a]) => ({ q, a, more: more[q] || null, slug: slugify(q), topicId: t.id, topicTitle: t.title })),
+    items: raw.map(([q, a]) => ({ q, a, more: more[q] || null, slug: uniqueSlug(q), topicId: t.id, topicTitle: t.title })),
   };
 });
 

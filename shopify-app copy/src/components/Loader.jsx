@@ -17,12 +17,21 @@ const rand = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
 const randRain = () => RAIN[Math.floor(Math.random() * RAIN.length)];
 
 // ~1s "Matrix rain" intro that resolves into the scaloMATRIX logo
-export default function Loader({ duration = 900 }) {
+export default function Loader({ duration = 550 }) {
   const canvasRef = useRef(null);
   const [phase, setPhase] = useState('on'); // on → out → done
   const [text, setText] = useState(LOGO); // fixed first value (same on server and client): real logo before JS, no hydration mismatch
 
   useEffect(() => {
+    // Show the intro once per browser session: repeat page loads go straight to the content.
+    try {
+      if (sessionStorage.getItem('loader-seen')) {
+        const skip = setTimeout(() => setPhase('done'), 0);
+        return () => clearTimeout(skip);
+      }
+      sessionStorage.setItem('loader-seen', '1');
+    } catch (e) { /* storage blocked: just play the intro */ }
+
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const root = document.documentElement;
     root.style.overflow = 'hidden';
