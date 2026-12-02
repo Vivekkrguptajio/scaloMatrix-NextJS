@@ -12,7 +12,6 @@ import SmoothScroll from '../components/SmoothScroll'
 import Faq from '../components/Faq'
 import Loader from '../components/Loader'
 import StickyAudit from '../components/StickyAudit'
-import JsonLd from '../components/JsonLd'
 
 // Dynamic imports for below-the-fold components — reduces initial JS bundle by ~60-70%
 const Partners = dynamic(() => import('../components/Partners'))
@@ -31,7 +30,6 @@ function App() {
     <SmoothScroll>
     <Loader />
     <div className="relative min-h-screen bg-[#0a0a0a] font-sans overflow-x-clip">
-      <JsonLd />
       <ScrollProgressBar />
       <CustomCursor />
       <ScrollToTop />
