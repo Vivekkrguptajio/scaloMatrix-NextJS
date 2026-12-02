@@ -1,86 +1,8 @@
 "use client";
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { createPortal } from 'react-dom';
-
-const storesData = [
-  {
-    id: 'hellosunshine',
-    name: 'Hello Sunshine',
-    category: 'Ethnic Wear',
-    url: 'https://hellosunshinecollections.com/',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158523/shopify-app/work/hellosunshine-home.jpg',
-  },
-  {
-    id: 'gameforge',
-    name: 'GameForge',
-    category: 'Gaming PCs',
-    url: 'https://gamingpc-rouge.vercel.app/',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158524/shopify-app/work/gameforge-home.png',
-    canEmbed: true,
-  },
-  {
-    id: 'drapescorner',
-    name: 'Drapes Corner',
-    category: 'Home Decor',
-    url: 'https://www.drapescorner.com',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509485/shopify-app/photsWork/Drapes.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509479/shopify-app/phoneView/Drapes_phone_view.webp',
-  },
-  {
-    id: 'veeyuu',
-    name: 'Veeyuu',
-    category: 'Ethnic Wear',
-    url: 'https://veeyuu.com',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639406/shopify-app/work/veeyuu-home.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639408/shopify-app/work/veeyuu-mobile.webp',
-  },
-  {
-    id: 'houseofnada',
-    name: 'House of Nada',
-    category: 'Fashion',
-    url: 'https://www.houseofnada.com',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509488/shopify-app/photsWork/Nada.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509482/shopify-app/phoneView/Nada%20_phone_view.webp',
-  },
-  {
-    id: 'velmukha',
-    name: 'Velmukha',
-    category: 'Jewellery',
-    url: 'https://www.velmukha.com/',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509490/shopify-app/photsWork/Velmukha.webp',
-  },
-  {
-    id: 'nutraphyll',
-    name: 'Nutraphyll',
-    category: 'Wellness',
-    url: 'https://www.nutraphyll.com',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509489/shopify-app/photsWork/Nutraphyll.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509483/shopify-app/phoneView/Nutraphyll_phone_view.webp',
-  },
-  {
-    id: 'wayora-natural',
-    name: 'Wayora Natural',
-    category: 'Food & Spices',
-    url: 'https://www.wayoranatural.com',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639403/shopify-app/work/wayora-home.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/v1794639405/shopify-app/work/wayora-mobile.webp',
-  },
-  {
-    id: 'wayora-styleverse',
-    name: 'Wayora Styleverse',
-    category: 'Clothing',
-    url: 'https://wayorastyleverse.com/en-in',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796158525/shopify-app/work/wayorastyleverse-home.jpg',
-  },
-  {
-    id: 'judex',
-    name: 'Judex Fragrance',
-    category: 'Fragrance',
-    url: 'https://www.judex.in',
-    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509486/shopify-app/photsWork/Judex.webp',
-    mobileImg: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509480/shopify-app/phoneView/judex_phone_view.webp',
-  },
-];
+import Link from 'next/link';
+import { storesData } from '../data/stores';
 
 const CATEGORIES = ['All', ...Array.from(new Set(storesData.map((s) => s.category)))];
 
@@ -259,12 +181,12 @@ export default function StoresShowcase() {
               <DeviceFrame store={store} device="laptop" />
             </button>
 
-            <div className="p-5 flex items-center justify-between gap-4">
-              <div className="min-w-0">
+            <div className="p-4 sm:p-5 flex flex-col gap-3.5">
+              <div className="flex items-baseline justify-between gap-2">
                 <h2 className="h-card text-lg text-ink truncate">{store.name}</h2>
-                <p className="font-mono text-[10px] tracking-[0.12em] uppercase text-muted mt-1">{store.category}</p>
+                <p className="font-mono text-[10px] tracking-[0.12em] uppercase text-muted shrink-0">{store.category}</p>
               </div>
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex items-center gap-2 pt-3 border-t border-line">
                 <button
                   type="button"
                   onClick={() => openPreview(store)}
@@ -272,11 +194,17 @@ export default function StoresShowcase() {
                 >
                   Preview
                 </button>
+                <Link
+                  href={`/stores/${store.id}`}
+                  className="px-3 py-1.5 border border-line font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink hover:border-ink transition-colors"
+                >
+                  Case Study
+                </Link>
                 <a
                   href={store.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-3 py-1.5 bg-brand text-white font-mono text-[10.5px] uppercase tracking-[0.1em] hover:bg-ink transition-colors"
+                  className="ml-auto px-3 py-1.5 bg-brand text-white font-mono text-[10.5px] uppercase tracking-[0.1em] hover:bg-ink transition-colors"
                 >
                   Live ↗
                 </a>

@@ -5,93 +5,78 @@ const guests = [
     name: 'Hello Sunshine',
     category: 'Ethnic Wear',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/hellosunshine.png',
-    bg: '#FDF3F7',
     url: 'https://hellosunshinecollections.com/',
   },
   {
     name: 'GameForge',
     category: 'Gaming PCs',
-    bg: '#FFFFFF',
     url: 'https://gamingpc-rouge.vercel.app/',
   },
   {
     name: 'Drapes Corner',
     category: 'Home Decor',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509469/shopify-app/logo/drapes.png',
-    bg: '#FFFFFF',
     url: 'https://www.drapescorner.com',
   },
   {
     name: 'Veeyuu',
     category: 'Ethnic Wear',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/veeyuu.png',
-    bg: '#FFFBF5',
     url: 'https://veeyuu.com',
   },
   {
     name: 'House of Nada',
     category: 'Fashion',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509471/shopify-app/logo/Nada.png',
-    bg: '#FFFFFF',
     url: 'https://www.houseofnada.com',
   },
   {
     name: 'Velmukha',
     category: 'Jewellery',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509473/shopify-app/logo/velmukha.png',
-    bg: '#FFF4DC',
     url: 'https://www.velmukha.com/',
   },
   {
     name: 'Nutraphyll',
     category: 'Wellness',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509472/shopify-app/logo/Nutraphyll.png',
-    bg: '#0F2E1A',
-    dark: true,
     url: 'https://www.nutraphyll.com',
   },
   {
     name: 'Wayora Natural',
     category: 'Food & Spices',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509474/shopify-app/logo/Wayora.png',
-    bg: '#FFFFFF',
     url: 'https://www.wayoranatural.com',
   },
   {
     name: 'Wayora Styleverse',
     category: 'Clothing',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509474/shopify-app/logo/Wayora.png',
-    bg: '#FFFFFF',
     url: 'https://wayorastyleverse.com/en-in',
   },
   {
     name: 'Judex',
     category: 'Fragrance',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509470/shopify-app/logo/Judex.png',
-    bg: '#000310',
-    dark: true,
     url: 'https://www.judex.in',
   },
 ];
 
-function GuestSquare({ brand, className = '' }) {
+function GuestCell({ brand, className = '' }) {
   return (
     <li
-      style={{ backgroundColor: brand.bg }}
-      className={`group relative aspect-square overflow-hidden ${className}`}
+      className={`group relative aspect-[16/10] bg-white overflow-hidden ${className}`}
     >
       <a
         href={brand.url}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`${brand.name} — ${brand.category}`}
-        className="flex h-full w-full flex-col items-center justify-between p-3.5 sm:p-4 text-center transition-colors duration-300"
+        className="flex h-full w-full flex-col items-center justify-between px-3.5 py-2.5 sm:px-4 sm:py-3 text-center transition-colors duration-300"
       >
         <span
           aria-hidden="true"
-          className={`self-end font-mono text-[11px] leading-none opacity-0 transition-opacity duration-200 group-hover:opacity-100 ${
-            brand.dark ? 'text-white/75' : 'text-[#141210]/60'
-          }`}
+          className="self-end font-mono text-[10px] leading-none opacity-0 transition-opacity duration-200 group-hover:opacity-100 text-[#141210]/60"
         >
           ↗
         </span>
@@ -103,20 +88,16 @@ function GuestSquare({ brand, className = '' }) {
               alt={`${brand.name} logo`}
               width={240}
               height={120}
-              className="h-auto w-auto max-h-[68%] max-w-[84%] object-contain transition-transform duration-300 group-hover:scale-105"
+              className="h-auto w-auto max-h-[72%] max-w-[80%] object-contain transition-transform duration-300 group-hover:scale-105"
             />
           ) : (
-            <span className="font-display font-extrabold text-base sm:text-lg tracking-tight leading-tight text-[#141210] transition-transform duration-300 group-hover:scale-105">
+            <span className="font-display font-extrabold text-sm sm:text-base tracking-tight leading-tight text-[#141210] transition-transform duration-300 group-hover:scale-105">
               {brand.name.toUpperCase()}
             </span>
           )}
         </span>
 
-        <span
-          className={`font-mono text-[9.5px] sm:text-[10px] tracking-[0.12em] uppercase whitespace-nowrap ${
-            brand.dark ? 'text-white/75' : 'text-[#5C564E]'
-          }`}
-        >
+        <span className="font-mono text-[9px] sm:text-[9.5px] tracking-[0.12em] uppercase whitespace-nowrap text-[#5C564E]">
           {brand.category}
         </span>
       </a>
@@ -144,25 +125,25 @@ export default function GuestList() {
           </p>
         </div>
 
-        {/* Mobile & Tablet: all cards joined in a 2-col / 3-col hairline grid */}
+        {/* Mobile & Tablet: all rectangular cards joined in a 2-col / 3-col hairline grid */}
         <ul className="grid grid-cols-2 sm:grid-cols-3 lg:hidden gap-px bg-line border border-line">
           {guests.map((brand) => (
-            <GuestSquare key={brand.name} brand={brand} />
+            <GuestCell key={brand.name} brand={brand} />
           ))}
         </ul>
 
-        {/* Desktop: 7 joined squares on top, remaining squares joined & centered below */}
+        {/* Desktop: 7 joined rectangles on top, 3 joined rectangles centered below */}
         <div className="hidden lg:block @container w-full">
           <ul className="grid grid-cols-7 gap-px bg-line border border-line">
             {topRow.map((brand) => (
-              <GuestSquare key={brand.name} brand={brand} />
+              <GuestCell key={brand.name} brand={brand} />
             ))}
           </ul>
 
           {bottomRow.length > 0 && (
             <ul className="mx-auto -mt-px flex w-fit gap-px bg-line border border-line">
               {bottomRow.map((brand) => (
-                <GuestSquare
+                <GuestCell
                   key={brand.name}
                   brand={brand}
                   className="w-[calc((100cqw-8px)/7)] shrink-0"
