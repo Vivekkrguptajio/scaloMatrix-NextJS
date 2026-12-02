@@ -47,7 +47,7 @@ const graph = {
       alternateName: 'Scalomatrix',
       legalName: 'Kraffic Enterprises',
       url: SITE_URL,
-      logo: `${SITE_URL}/icon.png`,
+      logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_512,h_512,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
       image: `${SITE_URL}/opengraph-image`,
       description:
         'Shopify design, development and conversion-focused redesign for D2C brands in India.',
@@ -68,33 +68,6 @@ const graph = {
       priceRange: '₹₹',
       currenciesAccepted: 'INR, USD',
       paymentAccepted: 'Credit Card, Debit Card, UPI, Net Banking, Wire Transfer',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '50',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: { '@type': 'Person', name: 'Agarwal' },
-          reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-          reviewBody: 'One of the pages we made with the scaloMATRIX team resulted in a 44% increase in conversion rate.',
-        },
-        {
-          '@type': 'Review',
-          author: { '@type': 'Person', name: 'Ujjwal' },
-          reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-          reviewBody: 'The strategic approach they brought to the project resulted in a revenue jump of 35%.',
-        },
-        {
-          '@type': 'Review',
-          author: { '@type': 'Person', name: 'Ahsan' },
-          reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
-          reviewBody: 'The improved user experience has led to higher engagement and a more satisfied customer base.',
-        },
-      ],
       parentOrganization: { '@type': 'Organization', name: 'Kraffic Enterprises', legalName: 'Kraffic Enterprises' },
       sameAs: ['https://www.instagram.com/scalomatrix/', 'https://www.youtube.com/@scalomatrix'],
       knowsAbout: ['Shopify', 'Shopify development', 'Shopify store design', 'Shopify redesign', 'Conversion rate optimization', 'D2C ecommerce', 'Landing page design'],

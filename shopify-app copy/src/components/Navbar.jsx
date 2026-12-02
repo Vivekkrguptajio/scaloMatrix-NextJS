@@ -1,7 +1,10 @@
 "use client";
 import { useState, useCallback, useEffect, useRef } from 'react'
+import Image from 'next/image'
 import { flushSync } from 'react-dom'
 import { scrollToId } from '../utils/smoothScroll'
+
+const BRAND_ICON_SRC = 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_96,h_96,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png'
 
 // On other pages (e.g. /answers) the section isn't there: go to the home page section instead
 const goTo = (id) => {
@@ -198,9 +201,18 @@ export default function Navbar() {
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
           style={{ x: logoX, y: logoY }}
-          className={`group flex items-center gap-3 font-semibold tracking-tight select-none whitespace-nowrap z-10 ${isDark ? 'text-white' : 'text-ink'}`}
+          className={`group flex items-center gap-2.5 sm:gap-3 font-semibold tracking-tight select-none whitespace-nowrap z-10 ${isDark ? 'text-white' : 'text-ink'}`}
         >
-          <span className="text-[1.65rem] md:text-[1.85rem] font-display font-extrabold transition-colors duration-300 tracking-tight">
+          <Image
+            src={BRAND_ICON_SRC}
+            alt="scaloMATRIX"
+            width={34}
+            height={34}
+            unoptimized
+            priority
+            className="w-7 h-7 sm:w-8 sm:h-8 md:w-[34px] md:h-[34px] shrink-0 object-contain drop-shadow-[0_1px_3px_rgba(20,18,16,0.14)]"
+          />
+          <span className="text-[1.45rem] sm:text-[1.65rem] md:text-[1.85rem] font-display font-extrabold transition-colors duration-300 tracking-tight">
             <span className="text-[#FD5800]">scalo</span>
             <span className={isDark ? 'text-white' : 'text-ink'}>MATRIX</span>
           </span>

@@ -24,6 +24,18 @@ const nextConfig = {
       { source: '/answer/:slug', destination: '/answers/:slug', permanent: true },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: '/icon.png',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_512,h_512,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+      {
+        source: '/favicon.ico',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_48,h_48,c_fit,f_ico/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -21,9 +21,37 @@ export default function OpengraphImage() {
           fontFamily: 'sans-serif',
         }}
       >
-        <div style={{ display: 'flex', fontSize: 44, fontWeight: 800, letterSpacing: -1 }}>
-          <span style={{ color: '#FD5800' }}>scalo</span>
-          <span>MATRIX</span>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+          <div
+            style={{
+              display: 'flex',
+              width: 56,
+              height: 56,
+              borderRadius: 14,
+              background: '#FFFFFF',
+              padding: 9,
+              alignItems: 'flex-end',
+              justifyContent: 'space-between',
+              gap: 3,
+            }}
+          >
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+              <div style={{ width: 10, height: 10, borderRadius: 2.5, background: '#FD3502' }} />
+            </div>
+          </div>
+          <div style={{ display: 'flex', fontSize: 44, fontWeight: 800, letterSpacing: -1 }}>
+            <span style={{ color: '#FD5800' }}>scalo</span>
+            <span>MATRIX</span>
+          </div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column' }}>
