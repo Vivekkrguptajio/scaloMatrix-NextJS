@@ -93,6 +93,22 @@ export const storesData = [
     ],
   },
   {
+    id: 'simonraks',
+    name: 'Simon Raks',
+    category: 'Coffee & Beverage',
+    url: 'https://www.simonraks.com/',
+    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796189389/shopify-app/work/simonraks-home.jpg',
+    summary: 'High-energy specialty D2C coffee storefront built around bold visual storytelling, shoppable video feeds, and an interactive homepage buy-box.',
+    challenge: 'Specialty instant and filter coffee brands need to quickly convey roast quality, flavor variety, and daily ritual value while turning curious visitors into first-time buyers without friction.',
+    solution: 'Structured a conversion-focused storefront featuring impactful hero banners, a direct Add-to-Cart product grid (The Masterpiece), Watch & Buy vertical video commerce, an inline featured product buy-box, sourcing pillars, reviews, and FAQs.',
+    deliverables: [
+      'Custom specialty coffee D2C theme & bold orange-led art direction',
+      'The Masterpiece collection grid + inline single-SKU featured buy-box',
+      'Watch and Buy shoppable short-video integration & editorial story sections',
+      'Quality callouts, farmer sourcing blocks, customer reviews & FAQ architecture',
+    ],
+  },
+  {
     id: 'houseofnada',
     name: 'House of Nada',
     category: 'Fashion',

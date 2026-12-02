@@ -50,6 +50,13 @@ export default function HeroVCards() {
       url: 'https://spothippo.com/',
       category: 'Wellness · Homepage',
     },
+    {
+      id: 'simonraks-home',
+      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796189389/shopify-app/work/simonraks-home.jpg',
+      title: 'Simon Raks',
+      url: 'https://www.simonraks.com/',
+      category: 'Coffee & Beverage · Homepage',
+    },
     { 
       id: 1, 
       img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509488/shopify-app/photsWork/Nada.webp', 
