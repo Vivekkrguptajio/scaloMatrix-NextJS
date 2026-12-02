@@ -338,7 +338,7 @@ const CroBrandExercise = () => {
             <div className="bg-panel text-white overflow-hidden grid grid-cols-1 lg:grid-cols-2">
               <div className="p-7 sm:p-10 border-b lg:border-b-0 lg:border-r border-white/10">
                 <p className="font-mono text-[11px] tracking-[0.14em] text-white/50 uppercase mb-4">The discount fix</p>
-                <h4 className="h-card text-2xl mb-6">A spike that fades.</h4>
+                <h3 className="h-card text-2xl mb-6">A spike that fades.</h3>
                 <ul>
                   {discountFix.map((t) => (
                     <li key={t} className="py-3 border-t border-dashed border-white/15 text-[14px] text-white/60">{t}</li>
@@ -348,9 +348,9 @@ const CroBrandExercise = () => {
 
               <div className="p-7 sm:p-10 bg-white/[0.04]">
                 <p className="font-mono text-[11px] tracking-[0.14em] text-brand uppercase mb-4">The store fix</p>
-                <h4 className="h-card text-2xl mb-6">
+                <h3 className="h-card text-2xl mb-6">
                   Growth that keeps <span className="text-brand">compounding</span>.
-                </h4>
+                </h3>
                 <ul>
                   {storeFix.map((t) => (
                     <li key={t} className="py-3 border-t border-dashed border-white/15 text-[14px] text-white">{t}</li>

@@ -269,6 +269,8 @@ export default function Navbar() {
         {/* Mobile menu button */}
         <button 
           onClick={() => setMobileMenu(!mobileMenu)}
+          aria-label={mobileMenu ? 'Close menu' : 'Open menu'}
+          aria-expanded={mobileMenu}
           className="flex flex-col gap-1.5 p-3 z-20 min-w-[44px] min-h-[44px] items-center justify-center active:scale-90 transition-transform duration-150"
         >
           <span className={`block w-5 h-[2px] transition-all duration-300 bg-[#FD5800] ${mobileMenu ? 'rotate-45 translate-y-[5px]' : ''}`}></span>
@@ -289,7 +291,7 @@ export default function Navbar() {
         className={`lg:hidden fixed inset-0 z-40 bg-paper transition-opacity duration-300 ${
           mobileMenu ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
-        aria-hidden={!mobileMenu}
+        inert={!mobileMenu}
       >
         <div className="absolute -top-24 -right-24 w-[272px] h-[272px] bg-brand/[0.12] blur-3xl pointer-events-none" />
 

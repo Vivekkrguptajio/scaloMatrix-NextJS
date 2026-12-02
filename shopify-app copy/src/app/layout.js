@@ -109,7 +109,11 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.fontshare.com" crossOrigin="anonymous" />
         {/* General Sans (Fontshare) — the one font used across the whole site */}
-        <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+        {/* Loaded as media="print" so it does not block first paint (Lighthouse: ~800 ms render-blocking),
+            then switched to "all" once it arrives. display=swap keeps text visible meanwhile. */}
+        <link id="gs-font" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" media="print" suppressHydrationWarning />
+        <script dangerouslySetInnerHTML={{ __html: "var l=document.getElementById('gs-font');if(l){if(l.sheet){l.media='all'}else{l.addEventListener('load',function(){l.media='all'})}}" }} />
+        <noscript><link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" /></noscript>
       </head>
       <body className="min-h-full">
         {children}

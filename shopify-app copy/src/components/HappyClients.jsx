@@ -84,7 +84,7 @@ const HappyClients = () => {
         <div className="flex gap-4 md:gap-6 w-max ps-[max(1.25rem,calc((100vw-1280px)/2))] sm:ps-[max(2rem,calc((100vw-1280px)/2))] pe-5">
           {[...testimonials, ...testimonials].map((client, idx) => (
             <figure key={idx} className="w-[238px] sm:w-[323px] flex flex-col shrink-0 bg-paper border border-line p-6 sm:p-8">
-              <div className="flex gap-[3px] mb-5" aria-label="5 out of 5 stars">
+              <div className="flex gap-[3px] mb-5" role="img" aria-label="5 out of 5 stars">
                 {[1, 2, 3, 4, 5].map((star) => (
                   <svg key={star} width="16" height="16" viewBox="0 0 24 24" fill="#FD5800" aria-hidden="true">
                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />

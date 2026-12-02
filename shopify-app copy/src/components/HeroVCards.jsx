@@ -132,7 +132,7 @@ export default function HeroVCards() {
               ))}
             </div>
             <div className="flex flex-col">
-              <div className="flex items-center gap-0.5" aria-label="Rated 4.9 out of 5">
+              <div className="flex items-center gap-0.5" role="img" aria-label="Rated 4.9 out of 5">
                 {[1,2,3,4,5].map(star => (
                   <span key={star} className="text-brand text-sm max-sm:text-[10px]" aria-hidden="true">★</span>
                 ))}
