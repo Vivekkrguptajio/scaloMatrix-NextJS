@@ -301,7 +301,8 @@ const ServicesAndPricing = () => {
             <div
               ref={calendlyRef}
               className="w-full flex items-center justify-center"
-              style={{ minWidth: '320px', height: '680px' }}
+              // minHeight: while loading, Calendly reports heights like 26px and 2px, which squashed the box to a line
+              style={{ minWidth: '320px', height: '680px', minHeight: '680px' }}
             >
               <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">
                 Loading calendar… or open the booking page →
