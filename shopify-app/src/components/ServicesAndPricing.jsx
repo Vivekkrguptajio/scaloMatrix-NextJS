@@ -252,18 +252,30 @@ const ServicesAndPricing = () => {
     const el = calendlyRef.current;
     if (!el) return;
 
-    if (window.Calendly?.initInlineWidget) {
+    // Calendly's script + iframe are heavy and set third-party cookies, so they load only when
+    // the visitor scrolls near this section, not on first page load.
+    const init = () => {
+      if (!window.Calendly?.initInlineWidget) return;
       el.innerHTML = '';
       window.Calendly.initInlineWidget({ url: CALENDLY_URL, parentElement: el, resize: true });
-      return;
-    }
+    };
+    const load = () => {
+      if (window.Calendly?.initInlineWidget) { init(); return; }
+      let script = document.querySelector(`script[src="${CALENDLY_SCRIPT}"]`);
+      if (!script) {
+        script = document.createElement('script');
+        script.src = CALENDLY_SCRIPT;
+        script.async = true;
+        document.body.appendChild(script);
+      }
+      script.addEventListener('load', init, { once: true });
+    };
 
-    if (!document.querySelector(`script[src="${CALENDLY_SCRIPT}"]`)) {
-      const script = document.createElement('script');
-      script.src = CALENDLY_SCRIPT;
-      script.async = true;
-      document.body.appendChild(script);
-    }
+    const io = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { io.disconnect(); load(); }
+    }, { rootMargin: '400px' });
+    io.observe(el);
+    return () => io.disconnect();
   }, []);
 
   if (!SHOW_PRICING) {
@@ -284,13 +296,17 @@ const ServicesAndPricing = () => {
           </div>
 
           <div className="w-full bg-paper border border-line rounded-none overflow-hidden">
+            {/* No `calendly-inline-widget` class / data-url here: that would make Calendly's script start
+                on its own. The effect above starts it when this block is near the viewport. */}
             <div
               ref={calendlyRef}
-              className="calendly-inline-widget w-full"
-              data-url={CALENDLY_URL}
-              data-resize="true"
+              className="w-full flex items-center justify-center"
               style={{ minWidth: '320px', height: '680px' }}
-            />
+            >
+              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">
+                Loading calendar… or open the booking page →
+              </a>
+            </div>
           </div>
         </div>
       </section>

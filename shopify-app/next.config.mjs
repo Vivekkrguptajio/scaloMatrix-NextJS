@@ -39,6 +39,18 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Safe security headers. A full Content-Security-Policy is left out on purpose: the site uses
+        // inline scripts plus Calendly, Cloudinary and Fontshare, so a CSP needs testing before it ships.
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Content-Security-Policy', value: "frame-ancestors 'self'" },
+          { key: 'Cross-Origin-Opener-Policy', value: 'same-origin-allow-popups' },
+        ],
+      },
+      {
         source: '/fonts/:path*',
         headers: [
           {

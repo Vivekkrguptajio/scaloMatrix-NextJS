@@ -99,7 +99,7 @@ const Calculator = () => {
 
 
                 <div className="flex items-center gap-2">
-                  <button type="button" aria-label={`Decrease ${sl.label}`} onClick={() => bump(sl, -1)} className="w-5 h-5 shrink-0 border border-ink flex items-center justify-center text-[11px] leading-none active:bg-brand active:text-white active:border-brand">−</button>
+                  <button type="button" aria-label={`Decrease ${sl.label}`} onClick={() => bump(sl, -1)} className="w-6 h-6 shrink-0 border border-ink flex items-center justify-center text-[11px] leading-none active:bg-brand active:text-white active:border-brand">−</button>
                   <input
                     type="range"
                     min={sl.min} max={sl.max} step={sl.step}
@@ -108,9 +108,9 @@ const Calculator = () => {
                     className="custom-slider custom-slider-sm flex-1"
                     aria-label={sl.label}
                   />
-                  <button type="button" aria-label={`Increase ${sl.label}`} onClick={() => bump(sl, 1)} className="w-5 h-5 shrink-0 border border-ink flex items-center justify-center text-[11px] leading-none active:bg-brand active:text-white active:border-brand">+</button>
+                  <button type="button" aria-label={`Increase ${sl.label}`} onClick={() => bump(sl, 1)} className="w-6 h-6 shrink-0 border border-ink flex items-center justify-center text-[11px] leading-none active:bg-brand active:text-white active:border-brand">+</button>
                 </div>
-                <div className="flex justify-between mt-1.5 font-mono text-[7.5px] text-muted/70 px-[28px]">
+                <div className="flex justify-between mt-1.5 font-mono text-[7.5px] text-muted px-[32px]">
                   <span>{sl.lo}</span>
                   <span>{sl.hi}</span>
                 </div>

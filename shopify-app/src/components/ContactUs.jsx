@@ -188,6 +188,7 @@ export default function ContactUs() {
               >
                 <select 
                   name="service"
+                  aria-label="What are you looking for?"
                   value={formData.service}
                   onChange={handleChange}
                   className={`${inputClasses} appearance-none cursor-pointer ${!formData.service ? 'text-muted/70' : 'text-ink'}`}

@@ -13,10 +13,24 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const item = findAnswer(slug);
   if (!item) return {};
+  // Cut at a word boundary so the snippet never ends mid-word
+  const description =
+    item.a.length <= 155 ? item.a : `${item.a.slice(0, 155).replace(/\s+\S*$/, '').replace(/[,;:\s]+$/, '')}…`;
   return {
     title: item.q,
-    description: item.a.slice(0, 155),
+    description,
     alternates: { canonical: `/answers/${item.slug}` },
+    openGraph: {
+      title: `${item.q} | Scalomatrix`,
+      description,
+      url: `/answers/${item.slug}`,
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary',
+      title: `${item.q} | Scalomatrix`,
+      description,
+    },
   };
 }
 
@@ -27,12 +41,28 @@ export default async function AnswerDetailPage({ params }) {
 
   const topic = topics.find((t) => t.id === item.topicId);
   const moreInTopic = topic.items.filter((a) => a.slug !== item.slug);
-  const alsoAsked = allAnswers.filter((a) => a.topicId !== item.topicId).slice(0, 5);
+  // Rotate through other topics per page, so internal links are spread across the whole answers library
+  // instead of every page linking to the same five questions.
+  const otherTopics = allAnswers.filter((a) => a.topicId !== item.topicId);
+  const start = (allAnswers.indexOf(item) * 7) % Math.max(otherTopics.length, 1);
+  const alsoAsked = Array.from({ length: Math.min(5, otherTopics.length) }, (_, i) => otherTopics[(start + i * 3) % otherTopics.length]);
 
   const url = `${SITE_URL}/answers/${item.slug}`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        headline: item.q.slice(0, 110),
+        description: item.a,
+        url,
+        mainEntityOfPage: url,
+        articleSection: topic.title,
+        inLanguage: 'en-IN',
+        author: { '@type': 'Organization', name: 'scaloMATRIX', url: SITE_URL },
+        publisher: { '@type': 'Organization', name: 'scaloMATRIX', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon.png` } },
+      },
       {
         '@type': 'FAQPage',
         mainEntity: [{ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } }],
@@ -50,7 +80,7 @@ export default async function AnswerDetailPage({ params }) {
 
   return (
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <Navbar />
 
       <main className="page-frame main-curve relative z-20 bg-cream pt-[66px]">
@@ -97,8 +127,10 @@ export default async function AnswerDetailPage({ params }) {
                     costing you sales and give you quick wins in order of priority.
                   </p>
                   <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-                    <Link href="/#contact" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
-                    <Link href="/#services" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">See pricing →</Link>
+                    <Link href="/#services" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
+                    <Link href="/pricing" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">See pricing →</Link>
+                    <Link href="/services/shopify-store-creation" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">Shopify store creation →</Link>
+                    <Link href="/services/shopify-store-redesign" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">Shopify store redesign →</Link>
                   </div>
                 </div>
 
