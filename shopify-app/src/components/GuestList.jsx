@@ -1,3 +1,5 @@
+"use client";
+import { useState } from 'react';
 import Image from 'next/image';
 
 const guests = [
@@ -23,6 +25,18 @@ const guests = [
     category: 'Ethnic Wear',
     logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796158528/shopify-app/logo/veeyuu.png',
     url: 'https://veeyuu.com',
+  },
+  {
+    name: 'Spot Hippo',
+    category: 'Wellness',
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796190973/shopify-app/logo/spothippo.png',
+    url: 'https://spothippo.com/',
+  },
+  {
+    name: 'Simon Raks',
+    category: 'Coffee & Beverage',
+    logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1796191218/shopify-app/logo/simonraks.png',
+    url: 'https://www.simonraks.com/',
   },
   {
     name: 'House of Nada',
@@ -105,7 +119,12 @@ function GuestCell({ brand, className = '' }) {
   );
 }
 
+// On phones/tablets only the first few brands show; "Show all" reveals the rest.
+// The extra cards are hidden with CSS, so all brands stay in the page HTML for search engines.
+const INITIAL_VISIBLE = 6;
+
 export default function GuestList() {
+  const [showAll, setShowAll] = useState(false);
   const topRow = guests.slice(0, 7);
   const bottomRow = guests.slice(7);
 
@@ -125,12 +144,25 @@ export default function GuestList() {
           </p>
         </div>
 
-        {/* Mobile & Tablet: all rectangular cards joined in a 2-col / 3-col hairline grid */}
-        <ul className="grid grid-cols-2 sm:grid-cols-3 lg:hidden gap-px bg-line border border-line">
-          {guests.map((brand) => (
-            <GuestCell key={brand.name} brand={brand} />
+        {/* Mobile & Tablet: rectangular cards joined in a 2-col / 3-col hairline grid; first 6, then "Show all" */}
+        <ul id="guestlist-grid" className="grid grid-cols-2 sm:grid-cols-3 lg:hidden gap-px bg-line border border-line">
+          {guests.map((brand, i) => (
+            <GuestCell key={brand.name} brand={brand} className={!showAll && i >= INITIAL_VISIBLE ? 'hidden' : ''} />
           ))}
         </ul>
+        {guests.length > INITIAL_VISIBLE && (
+          <div className="lg:hidden mt-6 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAll((v) => !v)}
+              aria-expanded={showAll}
+              aria-controls="guestlist-grid"
+              className="btn-ghost"
+            >
+              {showAll ? 'Show less' : `Show all ${guests.length} brands`}
+            </button>
+          </div>
+        )}
 
         {/* Desktop: 7 joined rectangles on top, 3 joined rectangles centered below */}
         <div className="hidden lg:block @container w-full">
