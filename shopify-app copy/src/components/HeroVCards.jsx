@@ -43,6 +43,13 @@ export default function HeroVCards() {
       stat: '+24% revenue',
       category: 'Women\'s Ethnic Wear · Homepage',
     },
+    {
+      id: 'spothippo-home',
+      img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796188984/shopify-app/work/spothippo-home.jpg',
+      title: 'Spot Hippo',
+      url: 'https://spothippo.com/',
+      category: 'Wellness · Homepage',
+    },
     { 
       id: 1, 
       img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509488/shopify-app/photsWork/Nada.webp', 

@@ -142,6 +142,16 @@ const CaseStudiesGrid = () => {
       link: 'https://veeyuu.com'
     },
     {
+      id: 'spothippo',
+      mockup: (
+        <div className="relative w-full h-full overflow-hidden bg-paper border-t border-l border-r border-gray-200">
+          <Image src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796188984/shopify-app/work/spothippo-home.jpg" alt="Spot Hippo - Novel Wellness & Intimate Care Shopify store by Scalomatrix" fill className="object-cover object-top" sizes="(max-width: 768px) 80vw, 440px" />
+        </div>
+      ),
+      badge: <span className="font-display font-extrabold text-lg md:text-xl tracking-tight text-[#141210] whitespace-nowrap">SPOT HIPPO</span>,
+      link: 'https://spothippo.com/'
+    },
+    {
       id: 'houseofnada',
       mockup: <DesktopMobileMockup src="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509466/shopify-app/lap_view/Nada.webp" mobileSrc="https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto/v1787509482/shopify-app/phoneView/Nada%20_phone_view.webp" alt="House of Nada - Shopify theme development by Scalomatrix" />,
       badge: (

@@ -77,6 +77,22 @@ export const storesData = [
     ],
   },
   {
+    id: 'spothippo',
+    name: 'Spot Hippo',
+    category: 'Wellness',
+    url: 'https://spothippo.com/',
+    img: 'https://res.cloudinary.com/dqtzchlqj/image/upload/q_auto,f_auto,w_1200/v1796188984/shopify-app/work/spothippo-home.jpg',
+    summary: 'Novel intimate wellness and body-care Shopify storefront crafted around warm storytelling, clean collection discovery, and educational PDP trust blocks.',
+    challenge: 'First-time shoppers exploring intimate wellness and body care need calm, clarity-first navigation, ingredient transparency, and educational proof before buying.',
+    solution: 'Built a cohesive dark-olive and cream D2C storefront featuring hero benefit storytelling, structured category navigation (Skin & Wellness, Body Candles, Body Polishing Oils), focused product highlight blocks, reviews, and an interactive FAQ.',
+    deliverables: [
+      'Custom D2C wellness storefront hierarchy & visual identity',
+      'Category-led navigation across intimate care & body polishing oils',
+      'Benefit-driven product cards, customer reviews & FAQ architecture',
+      'Conversion-ready mobile shopping experience with prepaid bundle prompts',
+    ],
+  },
+  {
     id: 'houseofnada',
     name: 'House of Nada',
     category: 'Fashion',
