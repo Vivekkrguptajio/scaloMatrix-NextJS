@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function StoresPage() {
   return (
-    <SiteShell tab="Stores">
+    <SiteShell tab="Case studies">
       <StoresShowcase />
     </SiteShell>
   );

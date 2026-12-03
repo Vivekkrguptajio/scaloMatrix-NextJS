@@ -1,20 +1,26 @@
 'use client';
 import { useEffect } from 'react';
 
-// Microsoft Clarity + Meta Pixel, with automatic click tracking for every link, button and clickable card.
-// New buttons are picked up on their own; nothing has to be tagged by hand.
+// Microsoft Clarity + Meta Pixel, with automatic click tracking for links, buttons, and WhatsApp CTAs.
 const CLARITY_ID = 'zmvsru4w63';
-const META_PIXEL_ID = '1579529926801442';
+const META_PIXEL_ID = '1495112688836778';
 // Only the real site reports, so local and preview visits never pollute the data
 const LIVE_HOST = /(^|\.)scalomatrix\.com$/;
 
 const CHECKOUT_WORDS = /\b(buy|order|pay|purchase)\b/i;
-const LEAD_WORDS = /\b(sign[\s-]?up|submit|contact|get started|book)\b/i;
 // Keywords only count on short, button-like labels, so an FAQ question or a long article title
 // containing "pay" or "order" is not mistaken for buying intent
 const MAX_ACTION_LABEL = 40;
 
 const CLICKABLE = 'a, button, summary, [role="button"], input[type="button"], input[type="submit"], [data-track]';
+const WHATSAPP_HREF = /^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i;
+
+/** Fire a standard Meta Pixel event safely when running on the live domain. */
+export function trackMetaEvent(eventName, params) {
+  if (typeof window === 'undefined' || typeof window.fbq !== 'function') return;
+  if (params && Object.keys(params).length > 0) window.fbq('track', eventName, params);
+  else window.fbq('track', eventName);
+}
 
 function findClickable(target) {
   if (!(target instanceof Element)) return null;
@@ -45,14 +51,18 @@ function labelOf(el) {
 function trackClick(event) {
   const el = findClickable(event.target);
   if (!el) return;
+  const href = el.getAttribute?.('href') || '';
   const buttonText = labelOf(el);
   const data = { button_text: buttonText, page_url: window.location.pathname };
-  const isAction = buttonText.length <= MAX_ACTION_LABEL;
 
-  // A click on "Buy" is intent, not a paid order, so it is InitiateCheckout. Send Purchase only
-  // from a payment success page, otherwise Meta optimises ads on sales that never happened.
+  if (WHATSAPP_HREF.test(href)) {
+    window.fbq('track', 'Contact', data);
+    return;
+  }
+
+  // Only fire standard Lead on verified form submission (ContactUs.jsx); generic CTA clicks stay custom.
+  const isAction = buttonText.length <= MAX_ACTION_LABEL;
   if (isAction && CHECKOUT_WORDS.test(buttonText)) window.fbq('track', 'InitiateCheckout', data);
-  else if (isAction && LEAD_WORDS.test(buttonText)) window.fbq('track', 'Lead', data);
   else window.fbq('trackCustom', 'AutoButtonClick', data);
 }
 

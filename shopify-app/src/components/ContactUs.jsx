@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappUrl } from './WhatsAppButton';
+import { trackMetaEvent } from './Analytics';
 
 
 
@@ -36,6 +37,7 @@ export default function ContactUs() {
       }
 
       setStatus('success');
+      trackMetaEvent('Lead', formData.service ? { content_name: formData.service } : undefined);
       setFormData({ name: '', email: '', service: '', message: '' });
       setTimeout(() => setStatus('idle'), 5000);
     } catch (error) {

@@ -83,7 +83,7 @@ export default function Navbar() {
     { name: 'Why CRO', href: '#why-cro' },
     { name: 'Our approach', href: '#approach' },
     { name: 'Brand', href: '#case-studies' },   // "Real stores. Real numbers."
-    { name: 'Stores', href: '/stores' },
+    { name: 'Case Studies', href: '/stores' },
   ]
 
   // Scroll-spy: the orange square follows the section that is on screen.
@@ -97,7 +97,7 @@ export default function Navbar() {
     const update = () => {
       ticking = false
       const line = window.innerHeight * 0.35
-      let found = null
+      let found = window.location.pathname.startsWith('/stores') ? 'Case Studies' : null
       for (const [id, name] of map) {
         const el = document.getElementById(id)
         if (!el) continue
@@ -219,9 +219,9 @@ export default function Navbar() {
         </motion.a>
         
         {/* Contact Button (Right Side) */}
-        <div className="hidden lg:flex items-center gap-3 z-10">
+        <div className="hidden lg:flex items-center gap-2 xl:gap-3 z-10">
           {/* Desktop Nav Links (right side, next to the theme toggle + CTA) */}
-          <div className="flex items-center gap-1 h-full mr-3">
+          <div className="flex items-center gap-0 xl:gap-1 h-full xl:mr-3">
             {navLinks.map((link) => (
               <div key={link.name} className="relative h-full flex items-center">
                 <a 
@@ -233,7 +233,7 @@ export default function Navbar() {
                       goTo(link.href.substring(1));
                     }
                   }}
-                  className={`nav-link flex items-center gap-1.5 text-[16px] font-normal font-sans transition-colors duration-300 ease-out relative px-3 py-2 ${
+                  className={`nav-link flex items-center gap-1.5 whitespace-nowrap text-[14px] xl:text-[16px] font-normal font-sans transition-colors duration-300 ease-out relative px-2 xl:px-3 py-2 ${
                     isDark ? 'text-white hover:text-[#FD5800]' : 'text-ink hover:text-[#FD5800]'
                   }`}
                 >
@@ -254,7 +254,7 @@ export default function Navbar() {
               e.preventDefault();
               goTo('services');
             }}
-            className="btn-slide group flex items-center gap-2 text-[14px] font-semibold px-5 h-[40px] text-white bg-brand border border-brand hover:border-ink"
+            className="btn-slide group flex items-center gap-2 whitespace-nowrap text-[14px] font-semibold px-5 h-[40px] text-white bg-brand border border-brand hover:border-ink"
           >
             <span>Book a free audit</span>
             <svg className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">

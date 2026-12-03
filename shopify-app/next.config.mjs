@@ -27,8 +27,24 @@ const nextConfig = {
   async rewrites() {
     return [
       {
+        source: '/icon-48.png',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_48,h_48,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+      {
+        source: '/icon-96.png',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_96,h_96,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+      {
+        source: '/icon-192.png',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_192,h_192,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+      {
         source: '/icon.png',
         destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_512,h_512,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      },
+      {
+        source: '/apple-icon.png',
+        destination: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_180,h_180,c_fit,b_rgb:ffffff,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
       },
       {
         source: '/favicon.ico',

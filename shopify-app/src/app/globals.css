@@ -381,12 +381,11 @@ html[data-theme='dark'] main {
 }
 
 /* Firefox only: with a fixed footer behind the page, Firefox can leave a 1px trail of the page's bottom
-   edge across the footer on every scroll frame (white lines). So there the footer scrolls with the page:
-   same place at the bottom, no reveal effect. The spacer keeps its size, and its shadow fills the
-   page's curved corners with the footer colour. */
+   edge across the footer on every scroll frame (white lines). Giving the page and the footer their own
+   compositor layers keeps the reveal effect while each frame is redrawn cleanly. */
 @supports (-moz-appearance: none) {
-  #contact-footer { position: absolute; }
-  #footer-spacer { box-shadow: 0 -40px 0 0 var(--color-panel); }
+  main.main-curve { will-change: opacity; }
+  #contact-footer { will-change: transform; }
 }
 
 /* ═══════ HIDE SCROLLBAR ═══════ */

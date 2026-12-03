@@ -59,7 +59,7 @@ export default async function StoreCaseStudyPage({ params }) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'Stores', item: `${SITE_URL}/stores` },
+          { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${SITE_URL}/stores` },
           { '@type': 'ListItem', position: 3, name: store.name, item: `${SITE_URL}/stores/${store.id}` },
         ],
       },
@@ -77,7 +77,7 @@ export default async function StoreCaseStudyPage({ params }) {
       <nav aria-label="Breadcrumb" className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-muted mb-6">
         <Link href="/" className="hover:text-brand">Home</Link>{' '}
         <span aria-hidden="true">/</span>{' '}
-        <Link href="/stores" className="hover:text-brand">Stores</Link>{' '}
+        <Link href="/stores" className="hover:text-brand">Case Studies</Link>{' '}
         <span aria-hidden="true">/</span>{' '}
         <span className="text-ink">{store.name}</span>
       </nav>
@@ -106,7 +106,7 @@ export default async function StoreCaseStudyPage({ params }) {
             Visit live store <span aria-hidden="true">↗</span>
           </a>
           <Link href="/stores" className="btn-ghost">
-            ← All stores
+            ← All case studies
           </Link>
         </div>
       </div>

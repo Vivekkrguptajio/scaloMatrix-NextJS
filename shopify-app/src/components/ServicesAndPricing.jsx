@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { scrollToId } from '../utils/smoothScroll'
 import { motion } from 'framer-motion';
+import { trackMetaEvent } from './Analytics';
 
 // Pricing cards hidden — set to true to show pricing plans again
 const SHOW_PRICING = false;
@@ -246,6 +247,17 @@ const ServiceCard = ({ service }) => {
 
 const ServicesAndPricing = () => {
   const calendlyRef = useRef(null);
+
+  useEffect(() => {
+    const onMessage = (e) => {
+      if (e.origin !== 'https://calendly.com') return;
+      if (e.data?.event === 'calendly.event_scheduled') {
+        trackMetaEvent('Schedule', { content_name: 'Free 30-min Audit' });
+      }
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, []);
 
   useEffect(() => {
     if (SHOW_PRICING) return;

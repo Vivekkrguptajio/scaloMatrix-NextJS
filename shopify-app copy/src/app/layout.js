@@ -5,8 +5,6 @@ import { SITE_URL } from "../utils/site";
 const TITLE = "Shopify Development Company in India | scaloMATRIX";
 const DESCRIPTION =
   "Shopify development company in India. We design & build custom Shopify stores, CRO redesigns and high-converting landing pages for D2C brands. Get a free store audit.";
-const BRAND_ICON_CDN = "https://res.cloudinary.com/dqtzchlqj/image/upload";
-const BRAND_ICON_ID = "v1796189829/shopify-app/brand/scalomatrix-icon.png";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -15,13 +13,14 @@ export const metadata = {
   applicationName: "Scalomatrix",
   icons: {
     icon: [
-      { url: `${BRAND_ICON_CDN}/w_32,h_32,c_fit,f_png/${BRAND_ICON_ID}`, sizes: "32x32", type: "image/png" },
-      { url: `${BRAND_ICON_CDN}/w_192,h_192,c_fit,f_png/${BRAND_ICON_ID}`, sizes: "192x192", type: "image/png" },
-      { url: `${BRAND_ICON_CDN}/w_512,h_512,c_fit,f_png/${BRAND_ICON_ID}`, sizes: "512x512", type: "image/png" },
+      { url: "/icon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon.png", sizes: "512x512", type: "image/png" },
     ],
-    shortcut: `${BRAND_ICON_CDN}/w_48,h_48,c_fit,f_ico/${BRAND_ICON_ID}`,
+    shortcut: "/favicon.ico",
     apple: [
-      { url: `${BRAND_ICON_CDN}/w_180,h_180,c_fit,b_rgb:ffffff,f_png/${BRAND_ICON_ID}`, sizes: "180x180", type: "image/png" },
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   keywords: [

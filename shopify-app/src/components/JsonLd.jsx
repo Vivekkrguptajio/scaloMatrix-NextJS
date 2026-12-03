@@ -47,7 +47,7 @@ const graph = {
       alternateName: 'Scalomatrix',
       legalName: 'Kraffic Enterprises',
       url: SITE_URL,
-      logo: 'https://res.cloudinary.com/dqtzchlqj/image/upload/w_512,h_512,c_fit,f_png/v1796189829/shopify-app/brand/scalomatrix-icon.png',
+      logo: `${SITE_URL}/icon.png`,
       image: `${SITE_URL}/opengraph-image`,
       description:
         'Shopify design, development and conversion-focused redesign for D2C brands in India.',
