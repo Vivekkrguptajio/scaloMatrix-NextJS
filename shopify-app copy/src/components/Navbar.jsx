@@ -206,7 +206,7 @@ export default function Navbar() {
           transition={{ type: 'spring', stiffness: 200, damping: 15 }}
           className="relative z-20 flex items-center group cursor-pointer"
         >
-          <span className="font-display font-black text-[22px] tracking-[-0.03em] uppercase transition-colors">
+          <span className="font-display font-black text-[22px] tracking-[-0.03em] transition-colors">
             <span className="text-[#FD5800]">scalo</span>
             <span className={darkNav ? 'text-white' : 'text-ink'}>MATRIX</span>
           </span>
