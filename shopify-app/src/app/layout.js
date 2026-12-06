@@ -1,16 +1,17 @@
 import "./globals.css";
 import Analytics from "../components/Analytics";
+import { GlobalJsonLd } from "../components/JsonLd";
 import { SITE_URL } from "../utils/site";
 
-const TITLE = "Shopify Development Company in India | scaloMATRIX";
+const TITLE = "scaloMATRIX | Shopify CRO & Amazon Growth Agency";
 const DESCRIPTION =
-  "Shopify development company in India. We design & build custom Shopify stores, CRO redesigns and high-converting landing pages for D2C brands. Get a free store audit.";
+  "scaloMATRIX is a Shopify CRO & Amazon Growth Agency helping D2C brands build high-converting Shopify stores, CRO redesigns, and scalable growth systems.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: TITLE, template: "%s | Scalomatrix" },
+  title: { default: TITLE, template: "%s | scaloMATRIX" },
   description: DESCRIPTION,
-  applicationName: "Scalomatrix",
+  applicationName: "scaloMATRIX",
   icons: {
     icon: [
       { url: "/icon-48.png", sizes: "48x48", type: "image/png" },
@@ -38,19 +39,23 @@ export const metadata = {
     "Shopify speed optimization",
     "Shopify Plus agency India",
     "Shopify store audit",
+    "scaloMATRIX",
     "Scalomatrix",
+    "Scalo Matrix",
+    "Shopify CRO agency",
+    "Amazon Growth Agency",
   ],
-  authors: [{ name: "Scalomatrix", url: SITE_URL }],
-  creator: "Scalomatrix",
-  publisher: "Scalomatrix",
+  authors: [{ name: "scaloMATRIX", url: SITE_URL }],
+  creator: "scaloMATRIX",
+  publisher: "scaloMATRIX",
   category: "ecommerce",
-  classification: "Shopify Development & CRO Agency",
+  classification: "Shopify CRO & Amazon Growth Agency",
   alternates: { canonical: "/" },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
     url: "/",
-    siteName: "Scalomatrix",
+    siteName: "scaloMATRIX",
     locale: "en_IN",
     type: "website",
     images: [
@@ -58,7 +63,7 @@ export const metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "Scalomatrix - Shopify Development Company in India",
+        alt: "scaloMATRIX — Shopify CRO & Amazon Growth Agency",
         type: "image/png",
       },
     ],
@@ -102,6 +107,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en-IN" suppressHydrationWarning>
       <head>
+        <GlobalJsonLd />
         <meta name="facebook-domain-verification" content="5gbwuuz13w7ko052s19rfrzpqwvzqf" />
         <script dangerouslySetInnerHTML={{ __html: "var d=false;try{d=localStorage.getItem('theme-v3')==='dark'}catch(e){}if(d)document.documentElement.setAttribute('data-theme','dark')" }} />
         {/* Preconnect: fonts + image CDN (faster first paint / LCP) */}

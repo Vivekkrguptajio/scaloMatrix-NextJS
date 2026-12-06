@@ -8,6 +8,17 @@ export const metadata = {
   title: 'Shopify Questions Answered: Development, Design, SEO, CRO, Payments & Apps in India',
   description: 'Straight answers about Shopify for Indian D2C brands: store creation, themes, speed, SEO, CRO, COD, payments, GST, apps, and migration. Browse questions.',
   alternates: { canonical: '/answers' },
+  openGraph: {
+    title: 'Shopify Questions Answered | scaloMATRIX',
+    description: 'Straight answers about Shopify for Indian D2C brands: store creation, themes, speed, SEO, CRO, COD, payments, GST, apps, and migration.',
+    url: '/answers',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Shopify Questions Answered | scaloMATRIX',
+    description: 'Straight answers about Shopify for Indian D2C brands: store creation, themes, speed, SEO, CRO, COD, payments, GST, apps, and migration.',
+  },
 };
 
 export default function AnswerPage() {

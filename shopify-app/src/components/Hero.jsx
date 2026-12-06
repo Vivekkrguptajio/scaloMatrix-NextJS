@@ -150,7 +150,7 @@ export default function Hero() {
                   <div className="relative w-full h-[239px] sm:h-[279px] lg:h-[320px] xl:h-[386px]">
                     <Image
                       src={src}
-                      alt={`${name} — Shopify store by Scalomatrix`}
+                      alt={`${name} — Shopify store by scaloMATRIX`}
                       fill
                       className="object-cover object-top"
                       sizes="(max-width: 640px) 200px, (max-width: 1280px) 280px, 330px"

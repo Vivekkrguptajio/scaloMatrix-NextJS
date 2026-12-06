@@ -3,8 +3,19 @@ import LegalLayout from '../../components/LegalLayout';
 
 export const metadata = {
   title: 'Legal & Policies',
-  description: 'Company information, disclaimer, refund policy, confidentiality and dispute resolution for Scalomatrix services.',
+  description: 'Company information, disclaimer, refund policy, confidentiality and dispute resolution for scaloMATRIX services.',
   alternates: { canonical: '/legal' },
+  openGraph: {
+    title: 'Legal & Policies | scaloMATRIX',
+    description: 'Company information, disclaimer, refund policy, confidentiality and dispute resolution for scaloMATRIX services.',
+    url: '/legal',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Legal & Policies | scaloMATRIX',
+    description: 'Company information, disclaimer, refund policy and confidentiality for scaloMATRIX.',
+  },
 };
 
 const sections = [

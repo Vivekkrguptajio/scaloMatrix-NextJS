@@ -1,24 +1,27 @@
 import { SITE_URL } from '../utils/site';
 import { allAnswers } from '../utils/answers';
 import { storesData } from '../data/stores';
+import { blogPosts } from '../data/blog';
 
-// No lastModified on purpose: stamping every URL with "now" on each build is not a real
-// modification date, and Google learns to ignore lastmod when it is unreliable.
-// Add a real date per URL here once content has a tracked update date.
+// Deterministic update date so builds stay reproducible without fake "now" timestamps.
+const SITE_UPDATED = '2026-12-06';
+
 export default function sitemap() {
   return [
-    { url: `${SITE_URL}/`, changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${SITE_URL}/services/shopify-store-creation`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${SITE_URL}/services/shopify-store-redesign`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${SITE_URL}/work`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${SITE_URL}/stores`, changeFrequency: 'weekly', priority: 0.9 },
-    ...storesData.map((s) => ({ url: `${SITE_URL}/stores/${s.id}`, changeFrequency: 'monthly', priority: 0.8 })),
-    { url: `${SITE_URL}/pricing`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${SITE_URL}/answers`, changeFrequency: 'weekly', priority: 0.8 },
-    ...allAnswers.map((a) => ({ url: `${SITE_URL}/answers/${a.slug}`, changeFrequency: 'monthly', priority: 0.6 })),
-    { url: `${SITE_URL}/terms`, changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${SITE_URL}/refund-policy`, changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${SITE_URL}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${SITE_URL}/legal`, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${SITE_URL}/services/shopify-store-creation`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${SITE_URL}/services/shopify-store-redesign`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${SITE_URL}/work`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${SITE_URL}/stores`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.9 },
+    ...storesData.map((s) => ({ url: `${SITE_URL}/stores/${s.id}`, lastModified: SITE_UPDATED, changeFrequency: 'monthly', priority: 0.8 })),
+    { url: `${SITE_URL}/pricing`, lastModified: SITE_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/answers`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.8 },
+    ...allAnswers.map((a) => ({ url: `${SITE_URL}/answers/${a.slug}`, lastModified: SITE_UPDATED, changeFrequency: 'monthly', priority: 0.6 })),
+    { url: `${SITE_URL}/blog`, lastModified: SITE_UPDATED, changeFrequency: 'weekly', priority: 0.8 },
+    ...blogPosts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: p.updatedAt, changeFrequency: 'monthly', priority: 0.7 })),
+    { url: `${SITE_URL}/terms`, lastModified: SITE_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/refund-policy`, lastModified: SITE_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/privacy`, lastModified: SITE_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/legal`, lastModified: SITE_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
   ];
 }

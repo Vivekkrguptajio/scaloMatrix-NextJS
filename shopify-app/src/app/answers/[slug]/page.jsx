@@ -21,14 +21,14 @@ export async function generateMetadata({ params }) {
     description,
     alternates: { canonical: `/answers/${item.slug}` },
     openGraph: {
-      title: `${item.q} | Scalomatrix`,
+      title: `${item.q} | scaloMATRIX`,
       description,
       url: `/answers/${item.slug}`,
       type: 'article',
     },
     twitter: {
       card: 'summary',
-      title: `${item.q} | Scalomatrix`,
+      title: `${item.q} | scaloMATRIX`,
       description,
     },
   };

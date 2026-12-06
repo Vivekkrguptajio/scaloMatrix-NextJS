@@ -5,6 +5,17 @@ export const metadata = {
   title: 'Refund & Cancellation Policy',
   description: 'When fees are and are not refundable at scaloMATRIX (Kraffic Enterprises): advances, stage payments, retainers, cancellations and chargebacks.',
   alternates: { canonical: '/refund-policy' },
+  openGraph: {
+    title: 'Refund & Cancellation Policy | scaloMATRIX',
+    description: 'When fees are and are not refundable at scaloMATRIX (Kraffic Enterprises): advances, stage payments, retainers, cancellations and chargebacks.',
+    url: '/refund-policy',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Refund & Cancellation Policy | scaloMATRIX',
+    description: 'When fees are and are not refundable at scaloMATRIX (Kraffic Enterprises).',
+  },
 };
 
 const sections = [

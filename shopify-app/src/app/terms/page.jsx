@@ -5,6 +5,17 @@ export const metadata = {
   title: 'Terms & Conditions',
   description: 'The terms that govern every engagement with scaloMATRIX (Kraffic Enterprises): scope, fees and payment, ownership, liability and dispute resolution.',
   alternates: { canonical: '/terms' },
+  openGraph: {
+    title: 'Terms & Conditions | scaloMATRIX',
+    description: 'The terms that govern every engagement with scaloMATRIX (Kraffic Enterprises): scope, fees and payment, ownership, liability and dispute resolution.',
+    url: '/terms',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms & Conditions | scaloMATRIX',
+    description: 'The terms that govern every engagement with scaloMATRIX (Kraffic Enterprises).',
+  },
 };
 
 // Registered office. Add the full street address here once confirmed (shown in the Contact line at the end).

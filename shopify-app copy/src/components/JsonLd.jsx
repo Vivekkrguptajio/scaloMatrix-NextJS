@@ -11,46 +11,29 @@ const offer = (name, description, price) => ({
   itemOffered: { '@type': 'Service', name, description },
 });
 
-const graph = {
+const globalGraph = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: 'Scalomatrix',
+      name: 'scaloMATRIX',
+      alternateName: ['Scalomatrix', 'Scalo Matrix', 'scalomatrix.com'],
       inLanguage: 'en-IN',
       publisher: { '@id': `${SITE_URL}/#org` },
-    },
-    {
-      '@type': 'WebPage',
-      '@id': `${SITE_URL}/#webpage`,
-      url: SITE_URL,
-      name: 'Shopify Development Company in India | scaloMATRIX',
-      isPartOf: { '@id': `${SITE_URL}/#website` },
-      about: { '@id': `${SITE_URL}/#org` },
-      inLanguage: 'en-IN',
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${SITE_URL}/#faq`,
-      mainEntity: faqs.map((f) => ({
-        '@type': 'Question',
-        name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
-      })),
     },
     {
       '@type': ['ProfessionalService', 'Organization'],
       '@id': `${SITE_URL}/#org`,
       name: 'scaloMATRIX',
-      alternateName: 'Scalomatrix',
+      alternateName: ['Scalomatrix', 'Scalo Matrix'],
       legalName: 'Kraffic Enterprises',
       url: SITE_URL,
       logo: `${SITE_URL}/icon.png`,
       image: `${SITE_URL}/opengraph-image`,
       description:
-        'Shopify design, development and conversion-focused redesign for D2C brands in India.',
+        'scaloMATRIX is a Shopify CRO & Amazon Growth Agency helping D2C brands scale revenue through custom Shopify design, conversion rate optimization, and marketplace growth.',
       email: 'info@krafficgroup.com',
       telephone: '+91-92177-28977',
       address: {
@@ -69,9 +52,14 @@ const graph = {
       currenciesAccepted: 'INR, USD',
       paymentAccepted: 'Credit Card, Debit Card, UPI, Net Banking, Wire Transfer',
       parentOrganization: { '@type': 'Organization', name: 'Kraffic Enterprises', legalName: 'Kraffic Enterprises' },
-      sameAs: ['https://www.linkedin.com/company/scalomatrix/', 'https://www.instagram.com/scalomatrix/', 'https://www.youtube.com/@scalomatrix'],
-      knowsAbout: ['Shopify', 'Shopify development', 'Shopify store design', 'Shopify redesign', 'Conversion rate optimization', 'D2C ecommerce', 'Landing page design'],
-      keywords: 'Shopify development company India, Shopify developer, Shopify agency, Shopify store design, Shopify redesign',
+      sameAs: [
+        'https://www.instagram.com/scalomatrix/',
+        'https://www.linkedin.com/company/scalomatrix/',
+        'https://www.youtube.com/@scalomatrix',
+        'https://x.com/scalomatrix',
+      ],
+      knowsAbout: ['Shopify CRO', 'Amazon Growth', 'Shopify development', 'Shopify store design', 'Shopify redesign', 'Conversion rate optimization', 'D2C ecommerce', 'Landing page design'],
+      keywords: 'scaloMATRIX, Scalo Matrix, Shopify CRO Agency, Amazon Growth Agency, Shopify development company India',
       slogan: 'Shopify stores built to turn more visitors into buyers',
       contactPoint: {
         '@type': 'ContactPoint',
@@ -83,7 +71,7 @@ const graph = {
       },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Shopify services',
+        name: 'Shopify & Growth services',
         itemListElement: [
           offer('Custom Shopify Build', 'Ground-up custom-coded Shopify theme, built to scale.'),
           offer('Shopify Website Creation', 'A brand-new Shopify store, designed, developed and ready to take orders.', 64999),
@@ -95,12 +83,44 @@ const graph = {
   ],
 };
 
-export default function JsonLd() {
+const homeGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/#webpage`,
+      url: SITE_URL,
+      name: 'scaloMATRIX | Shopify CRO & Amazon Growth Agency',
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      about: { '@id': `${SITE_URL}/#org` },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITE_URL}/#faq`,
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
+
+function SchemaScript({ data }) {
   return (
     <script
       type="application/ld+json"
       // "<" is escaped so the JSON can never close the script tag
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, '\\u003c') }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
     />
   );
+}
+
+export function GlobalJsonLd() {
+  return <SchemaScript data={globalGraph} />;
+}
+
+export default function HomeJsonLd() {
+  return <SchemaScript data={homeGraph} />;
 }

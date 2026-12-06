@@ -1597,6 +1597,30 @@ export const topicsData = [
       [
         "How does customer tier segmentation improve marketing profitability?",
         "Segment your customer base by recency, frequency, and monetary value (RFM). Target VIPs with exclusive previews and send re-engagement offers to one-time buyers without discounting across the board."
+      ],
+      [
+        "How does post-purchase unboxing education boost customer lifetime value?",
+        "Including a quick QR tutorial card and a next-step care guide inside the box helps first-time buyers get visible results early, lifting second-order repeat conversion naturally."
+      ],
+      [
+        "What referral mechanics actually generate profitable new D2C customers?",
+        "Double-sided referral perks (\"Give ₹200, Get ₹200\") unlocked only after an existing customer receives their verified order drive trusted word-of-mouth referrals without abuse."
+      ],
+      [
+        "When should you invite a buyer to join your brand community or WhatsApp club?",
+        "Invite customers right on the order confirmation screen or delivery-day message when excitement is highest—never as an aggressive gate blocking guest checkout."
+      ],
+      [
+        "How do expiry reminders improve loyalty point redemption rates?",
+        "Sending an automated friendly reminder 7 days before earned store credits or reward points expire nudges warm inactive shoppers back into a repeat checkout cleanly."
+      ],
+      [
+        "Why do anniversary and birthday perk flows perform well for lifestyle brands?",
+        "A thoughtful annual store credit valid for 14 days feels personal rather than salesy and regularly re-engages past buyers across skincare, coffee and apparel."
+      ],
+      [
+        "How can personalized reorder landing pages convert returning buyers faster?",
+        "Routing repeat links to a focused \"Reorder your favorites\" page pre-filtered to top consumables saves logged-in shoppers from re-browsing the full store catalog."
       ]
     ]
   },
@@ -1644,6 +1668,26 @@ export const topicsData = [
       [
         "How does localized currency display build trust with global shoppers?",
         "Showing prices in the shopper’s domestic currency (e.g. $49 USD instead of ₹4,000 INR) eliminates mental math, reduces purchase friction, and significantly increases international conversion rates."
+      ],
+      [
+        "Should Indian D2C brands launch US or UAE storefronts on subdirectories or separate domains?",
+        "Starting with Shopify Markets subfolders like `/en-us` or `/en-ae` on your primary domain consolidates domain authority while serving localized currencies and regional hreflang signals cleanly."
+      ],
+      [
+        "How do Shopify Markets Pro or third-party exporters simplify international HS codes?",
+        "Mapping clean 6-digit to 8-digit HSN/HS codes onto every SKU before enabling global markets prevents customs holds and unexpected border delays at destination airports."
+      ],
+      [
+        "What international payment methods do NRI and global buyers expect on Shopify?",
+        "Alongside Visa, Mastercard and Amex, enabling Apple Pay, Google Pay and PayPal where supported speeds up cross-border checkouts noticeably on overseas mobile devices."
+      ],
+      [
+        "How should sizing and skincare labels adapt when selling outside India?",
+        "Display dual US/UK/EU garment size conversions and English-standardized INCI ingredient lists with clear ounce/ml conversions so international shoppers buy confidently on call one."
+      ],
+      [
+        "Why does transparent customs duty disclosure prevent cross-border chargebacks?",
+        "Showing estimated import duties upfront—either calculated at checkout under DDP or stated transparently beside shipping tiers—eliminates surprise courier fees that trigger payment disputes."
       ]
     ]
   },
@@ -2072,6 +2116,862 @@ export const topicsData = [
       [
         "What is the biggest operational benefit of making Shopify your central brand hub?",
         "Marketplaces, ad algorithms and quick-commerce commissions shift constantly, whereas your Shopify storefront keeps 100% control over pricing, customer relationships, margins and brand identity."
+      ]
+    ]
+  },
+  {
+    "id": "amazon-seo-growth",
+    "title": "Amazon SEO, A+ Content & Marketplace Growth",
+    "blurb": "Ranking Amazon listings, A+ modules, Brand Storefronts and Shopify-Amazon synergy.",
+    "items": [
+      [
+        "How does Amazon SEO differ from Shopify Google SEO?",
+        "Google SEO focuses on informational intent, backlinks, technical speed and structured schema, whereas Amazon A9/COSMO search prioritizes keyword relevance in titles/bullets, click-through rate, conversion velocity and clean fulfillment metrics."
+      ],
+      [
+        "Should Indian D2C brands sell on both Shopify and Amazon India?",
+        "Yes, for most consumer categories. Amazon captures high-intent marketplace shoppers comparing options, while your Shopify store builds brand equity, owns customer relationships and retains higher repeat margins."
+      ],
+      [
+        "What goes into a high-converting Amazon product title?",
+        "Put brand name first, followed by core product type, primary benefit or active ingredient, pack size or shade, and top search terms buyers type—kept scannable without keyword stuffing."
+      ],
+      [
+        "How important are Amazon backend search terms for ranking?",
+        "Backend search terms let you capture synonyms, regional spellings, use cases and misspellings without cluttering visible copy, expanding indexed keyword coverage cleanly."
+      ],
+      [
+        "What is Amazon A+ Content and does it lift conversion rates?",
+        "Amazon A+ Content lets Brand Registered sellers replace plain text descriptions with visual comparison charts, brand story banners and lifestyle modules, reducing hesitation and pre-purchase questions."
+      ],
+      [
+        "What is the difference between Basic A+ Content and Premium A+ Content?",
+        "Basic A+ covers standard image-and-text modules and comparison tables, while Premium A+ adds interactive hotspots, wider full-bleed visuals, carousels and embedded video blocks once eligibility requirements are met."
+      ],
+      [
+        "How should your Amazon Brand Storefront complement your Shopify site?",
+        "Mirror your Shopify category hierarchy, visual identity and hero collections inside your Amazon Brand Store so ad traffic and branded searches see a cohesive D2C brand rather than isolated listings."
+      ],
+      [
+        "How do Amazon product images impact click-through and conversion?",
+        "The main white-background image drives search CTR, while secondary infographics should answer dimensions, usage steps, ingredients and comparison objections without forcing buyers to read paragraphs."
+      ],
+      [
+        "Should pricing match between Shopify and Amazon India?",
+        "Keep core MRP and base selling price consistent to protect trust, while differentiating via Shopify-exclusive bundles, early-access drops, sample sizes or loyalty perks rather than undercutting price."
+      ],
+      [
+        "How do you handle marketplace cannibalization of your Shopify store?",
+        "Use Amazon for single hero SKUs and discovery packs, keep multi-SKU bundles, customizable gifts and full shade ranges on Shopify, and include clean brand storytelling inserts in every order."
+      ],
+      [
+        "What causes an Amazon listing to lose Buy Box eligibility?",
+        "Authorized resellers undercutting price, stockouts, late dispatch defects, high order defect rates or inconsistent SKU pricing compared to external websites can suppress or rotate the Buy Box."
+      ],
+      [
+        "How do variations (parent-child ASINs) help Amazon CRO?",
+        "Grouping sizes, flavors or colors under one parent listing consolidates review count and keeps shoppers comparing variants on your page instead of bouncing back to competitor search results."
+      ],
+      [
+        "Why do high return rates hurt Amazon organic ranking?",
+        "Frequent returns signal an expectation mismatch to Amazon’s algorithm and can trigger Voice of the Customer warnings or suppressed listings, making accurate imagery and size guidance critical."
+      ],
+      [
+        "How can you reduce returns on Amazon fashion and skincare listings?",
+        "Add clear measurement charts or texture/finish callouts in secondary images, clarify quantity/ml sizes upfront and avoid overselling unrealistic before-and-after expectations."
+      ],
+      [
+        "What is Amazon Brand Registry and why do D2C founders need it early?",
+        "Brand Registry unlocks A+ Content, Sponsored Brands ads, Brand Analytics search query data, counterfeit protection and Brand Storefronts—turning generic listings into a defensible brand channel."
+      ],
+      [
+        "How do you use Amazon Brand Analytics for Shopify SEO and CRO?",
+        "Search Query Performance shows exact terms driving impressions, clicks and purchases on Amazon; high-converting queries there can guide your Shopify collection titles, PDP copy and Meta ad hooks."
+      ],
+      [
+        "When should a Shopify brand consider Amazon FBA vs Easy Ship?",
+        "Easy Ship works well early on when managing one centralized warehouse inventory, whereas FBA improves Prime badge visibility, delivery speed across zones and Buy Box competitiveness once SKU velocity stabilizes."
+      ],
+      [
+        "How do product inserts work safely within Amazon policies?",
+        "Inserts may thank the buyer, provide QR-linked usage tutorials or support instructions, and invite honest feedback—without offering incentives for positive reviews or directly diverting marketplace orders unfairly."
+      ],
+      [
+        "How does Subscribe & Save on Amazon affect repeat economics?",
+        "Eligible consumables gain automated recurring orders through Subscribe & Save, though brands must budget for subscription discounts and ensure inventory never stocks out mid-cycle."
+      ],
+      [
+        "What metrics indicate an Amazon listing has a traffic problem vs a CRO problem?",
+        "Low impressions with healthy conversion points to weak keyword indexing or bids, whereas strong sessions with low unit session percentage points to main image appeal, pricing, review rating or weak A+ clarity."
+      ],
+      [
+        "Should you launch all Shopify SKUs on Amazon on day one?",
+        "Usually no. Launch top-margin, broad-appeal hero SKUs with clean unit economics first so ad spend and review velocity concentrate instead of spreading thin across slow-moving variants."
+      ],
+      [
+        "How do Amazon vine or early reviewer strategies help new ASIN launches?",
+        "Verified initial reviews establish baseline social proof before scaling Sponsored Products bids, preventing wasted ad clicks on zero-review listings."
+      ],
+      [
+        "Can Brand Referral Bonus help Shopify brands driving external traffic to Amazon?",
+        "Yes, if you run external ads or creator links directly to Amazon listings, proper attribution tags let Brand Registered sellers track external conversions and earn referral fee credits."
+      ],
+      [
+        "What role do bullet points play above the fold on Amazon mobile vs desktop?",
+        "On mobile, shoppers often see A+ imagery before scrolling through full bullets, so visual callout graphics must carry the same core benefits written in your first three bullet points."
+      ],
+      [
+        "How can an agency align Shopify CRO and Amazon Growth under one strategy?",
+        "Sharing creative winners, customer objection data, review insights and inventory planning across both channels ensures ad hooks, product positioning and merchandising lift total brand revenue together."
+      ]
+    ]
+  },
+  {
+    "id": "amazon-ads-ppc",
+    "title": "Amazon PPC, Sponsored Ads & Marketplace CRO",
+    "blurb": "Sponsored Products, Sponsored Brands, TACoS optimization and marketplace funnel efficiency.",
+    "items": [
+      [
+        "What is the difference between ACOS and TACoS on Amazon?",
+        "ACOS measures ad spend divided by ad-attributed sales, while TACoS divides ad spend by total marketplace revenue (organic plus paid)—showing whether ads are actually lifting organic rank and profitability."
+      ],
+      [
+        "Why do Sponsored Products campaigns form the base of Amazon PPC?",
+        "Sponsored Products appear natively inside search results and competitor product pages on high-intent keywords, capturing buyers already actively searching to buy your category."
+      ],
+      [
+        "When should you run Sponsored Brands instead of Sponsored Products?",
+        "Use Sponsored Brands once core hero listings have solid reviews and ratings, to defend branded search terms at top-of-search or showcase three complementary SKUs linking to your Brand Store."
+      ],
+      [
+        "How do Sponsored Display ads recover lost shoppers on Amazon?",
+        "Sponsored Display retargets shoppers who viewed your listing or similar category pages without buying, helping close longer consideration cycles across beauty, wellness and electronics."
+      ],
+      [
+        "How should you structure Auto vs Manual campaigns in Amazon PPC?",
+        "Run Auto campaigns to harvest real converting customer search terms and ASINs, then promote winners into Exact and Phrase manual campaigns while adding non-converting terms as negative exact matches."
+      ],
+      [
+        "Why is negative keyword hygiene essential for Indian Amazon ad accounts?",
+        "Broad and auto campaigns frequently spend budget on irrelevant competitor names or mismatched attributes; regular negative keyword harvesting protects margin without shrinking winning keyword volume."
+      ],
+      [
+        "Should D2C brands bid on their own brand name on Amazon?",
+        "Yes, lightly. Competitors routinely bid on your brand terms to steal ready buyers right at search; low-CPC branded defense keeps your own hero SKU in the top sponsored slots."
+      ],
+      [
+        "How do you choose between Fixed Bids, Down Only and Up & Down?",
+        "Dynamic Bids – Down Only suits mature profitability control, Fixed Bids works well during controlled rank-push tests, and Up & Down fits high-converting exact keywords where top-of-search converts meaningfully better."
+      ],
+      [
+        "Why does Top of Search placement often justify a bid modifier?",
+        "First-row search placements earn dramatically higher click share and faster conversion velocity on mobile screens, though you should verify placement-level ACOS before raising multipliers."
+      ],
+      [
+        "How does inventory health impact Amazon PPC performance?",
+        "Pushing PPC aggressively on a SKU with under two weeks of stock triggers stockouts, resetting sales velocity and wiping out organic rank gained from that ad spend."
+      ],
+      [
+        "What causes Amazon PPC clicks to spike with zero sales?",
+        "Broad match drift, mismatched price compared to adjacent top-row ASINs, lower star rating than neighbors, or a confusing main image that attracts curious clicks rather than qualified buyers."
+      ],
+      [
+        "How do you target competitor ASINs profitably with Product Targeting ads?",
+        "Focus product targeting on competitor listings where you hold a clearer value edge—such as better review rating, cleaner formulation, sharper price per unit or higher pack value."
+      ],
+      [
+        "Can Amazon video ads inside search results improve CTR?",
+        "Yes. Short, muted-friendly Sponsored Brands Video ads showing product texture, size scale and main benefit stand out visually in mobile feeds compared to static thumbnails."
+      ],
+      [
+        "How frequently should you optimize Amazon PPC bids?",
+        "Avoid knee-jerk daily changes while attribution settles over 48–72 hours; review search term waste weekly and adjust keyword bids on meaningful click volume thresholds rather than single-click noise."
+      ],
+      [
+        "What is search term isolation in Amazon advertising?",
+        "Moving high-converting search terms into dedicated exact-match campaigns with clear budgets while negating them from discovery campaigns prevents internal bidding overlap and gives strict bid control."
+      ],
+      [
+        "How do Prime Day and Great Indian Festival affect Amazon bid strategy?",
+        "CPCs and traffic surge weeks ahead as shoppers window-shop; shift budget toward top-converting hero ASINs, active deals and remarketing rather than untested discovery keywords during peak sale days."
+      ],
+      [
+        "Why should pricing and coupon badges work together with PPC?",
+        "A visible percentage or rupee coupon badge directly in search results lifts click-through rate on sponsored placements, lowering effective customer acquisition cost per conversion."
+      ],
+      [
+        "How do you calculate break-even ACOS for an Amazon SKU?",
+        "Subtract COGS, Amazon referral fees, shipping/FBA fees, GST impact and expected return allowance from selling price to know your true contribution margin ceiling before scaling bids."
+      ],
+      [
+        "Should you pause a high-ACOS keyword if it drives organic rank?",
+        "Check unit session percentage and organic rank movement first; for strategic core head terms, judge performance by blended TACoS rather than isolating ad-only ACOS prematurely."
+      ],
+      [
+        "How does Amazon Attribution connect Meta Ads or influencers to marketplace sales?",
+        "Creating unique Amazon Attribution tags for Meta, YouTube or Instagram campaigns reveals click-throughs, detail page views and checkouts occurring on Amazon from off-platform traffic."
+      ],
+      [
+        "What role do customer Q&As on the listing play in ad conversion?",
+        "Unanswered or vague buyer questions near the bottom of the fold stall hesitant buyers arriving from paid clicks; monitoring and answering common questions directly improves ad efficiency."
+      ],
+      [
+        "Why do single-keyword campaigns sometimes outperform mixed ad groups?",
+        "Isolating a top hero keyword into its own campaign guarantees daily budget goes strictly to that term instead of being consumed by lower-priority keywords sharing the same pool."
+      ],
+      [
+        "How do restock delays disrupt Amazon Sponsored Brands Store campaigns?",
+        "If a linked hero product goes out of stock inside a three-slot Sponsored Brands banner, remaining slots carry weaker relevance or reduced conversion—require active inventory checks before peak promos."
+      ],
+      [
+        "How do you coordinate Meta campaigns when running big Amazon sale events?",
+        "Brands with strong Amazon conversion often point festive deal creatives to Amazon deals for marketplace-loyal shoppers while keeping full-price evergreen funnels directed to Shopify."
+      ],
+      [
+        "What reporting cadence keeps Amazon Growth accountable?",
+        "Track weekly blended TACoS, organic vs ad sales split, top 10 ASIN unit session percentages and top converting search terms alongside Shopify contribution margin."
+      ]
+    ]
+  },
+  {
+    "id": "shopify-bundling-aov",
+    "title": "Shopify Bundles, Tiered Discounts & AOV Growth",
+    "blurb": "Raising average order value through native bundles, volume tiers and cart drawer upsells.",
+    "items": [
+      [
+        "Why is raising AOV often faster than chasing lower Meta CPAs?",
+        "When customer acquisition cost is fixed per order, lifting average order value expands net profit per transaction immediately without requiring extra ad budget or higher checkout volume."
+      ],
+      [
+        "What is the difference between a curated combo bundle and Build-Your-Own Bundle?",
+        "Curated combos sell pre-paired routines in one click with minimal decision fatigue, whereas Build-Your-Own Bundles let shoppers pick scents, shades or flavors while hitting a savings threshold."
+      ],
+      [
+        "Should bundles be separate Shopify products or Shopify Bundles app compositions?",
+        "Using inventory-linked Shopify Bundles keeps child SKU stock accurate in real time, preventing overselling when an individual item sells out independently while keeping bundle URLs indexable."
+      ],
+      [
+        "Where should bundle options appear on a high-converting PDP?",
+        "Show a simple single-vs-routine or single-vs-pack selector right above the Add to Cart button so visitors notice per-unit savings before scrolling past the buy box."
+      ],
+      [
+        "How do tiered volume discounts work best for consumables and wellness?",
+        "Tiered offers like Buy 2 Save 10% or Buy 3 Save 15% match natural multi-month consumption cycles in skincare, coffee, supplements and home care without cheapening single-unit MRP."
+      ],
+      [
+        "How do free shipping thresholds raise average order value cleanly?",
+        "Set your free-shipping bar slightly above your current median order value—for example, ₹799 when single SKUs price at ₹599—so adding one small companion item unlocks free delivery."
+      ],
+      [
+        "What makes an in-cart upsell feel helpful instead of pushy?",
+        "Recommend low-friction add-ons priced at 15%–30% of the cart value that genuinely complete the order—such as travel minis, applicators, filters or gift packaging."
+      ],
+      [
+        "Should upsell popups interrupt buyers before the slide-out cart?",
+        "Avoid full-screen interstitial popups between Add to Cart and cart open on mobile; keep cross-sells inline inside the slide-out cart drawer where buyers naturally review totals."
+      ],
+      [
+        "How do gift-with-purchase tiers outperform flat storewide discounts?",
+        "Offering a complimentary mini or accessory above a spend threshold preserves perceived full value of hero products while giving shoppers a tangible reward for adding one more item."
+      ],
+      [
+        "What happens to conversion when too many upsell widgets crowd the cart drawer?",
+        "Stacking progress bars, 5 upsell cards, timers and badge walls pushes the Checkout button off the phone screen; keep the cart drawer scannable with one clear reward bar and 1–2 relevant add-ons."
+      ],
+      [
+        "How do you handle bundle discounts when a customer uses a first-order coupon code?",
+        "Clarify stacking rules upfront inside cart and checkout using Shopify automatic discounts or native bundle pricing so buyers do not hit frustrating \"code not valid\" errors."
+      ],
+      [
+        "Why do Starter Kits convert cold ad traffic better than individual SKUs?",
+        "First-time buyers rarely know which variants pair together; a well-named starter kit simplifies choice, increases initial cart size and creates faster product results."
+      ],
+      [
+        "How should bundle inventory sync with Indian shipping ERPs and WMS tools?",
+        "Verify before scaling paid ads that your fulfillment tool (Shiprocket, Unicommerce, EasyEcom) properly expands parent bundle SKUs into individual warehouse pick-list components."
+      ],
+      [
+        "Do post-purchase one-click upsells work on Indian COD orders?",
+        "Post-purchase checkout upsells work smoothly on prepaid card/Shopify Checkout flows; if using third-party COD/UPI wrappers, verify whether the wrapper supports order-edit add-ons before relying on them."
+      ],
+      [
+        "What copywriting framing sells multi-packs better than generic percentages?",
+        "Pairing percentage savings with concrete unit cost—like per-jar savings or free extra refills—is easier for mobile shoppers to grasp quickly than abstract discount rules."
+      ],
+      [
+        "How do you price sample or discovery packs without hurting core SKU margins?",
+        "Recover fulfillment cost either through smart pack pricing or store credit vouchers redeemable toward full-size reorders within 30 days."
+      ],
+      [
+        "Where should \"Frequently Bought Together\" sit relative to reviews?",
+        "Place lightweight routine pairings right below the main PDP fold or above reviews, keeping variant switching simple in one tap."
+      ],
+      [
+        "How do you measure if a bundle strategy truly improved profit?",
+        "Track contribution margin per order (revenue minus COGS, bundle discount, shipping and payment fee) rather than gross AOV alone, ensuring heavy discounts do not erode net cash."
+      ],
+      [
+        "Why should gift sets highlight packaging quality visually?",
+        "Buyers purchasing gifts care deeply about presentation; showing the actual outer box or sleeve inside PDP photos increases willingness to upgrade to higher-ticket sets."
+      ],
+      [
+        "Can category pages highlight \"Best Value\" or \"Combo\" badges cleanly?",
+        "Yes—one restrained badge on true multipack cards guides value-seekers without turning the whole collection grid into visual noise."
+      ],
+      [
+        "How do Shopify Functions handle custom tiered cart logic reliably?",
+        "Shopify Functions execute native discount rules server-side at checkout speed without brittle draft-order workarounds or broken coupon scripts."
+      ],
+      [
+        "Should you offer tiered gifts to repeat customers differently from cold visitors?",
+        "Yes—cold visitors respond to starter kits and prepaid perks, while returning logged-in customers respond well to refill packs and exclusive loyalty bundles."
+      ],
+      [
+        "What is an ideal number of products inside a build-your-own bundle?",
+        "Three to five slots strikes the right balance between customization excitement and quick checkout completion on mobile phones."
+      ],
+      [
+        "How do you track which upsell slot converts best inside the cart drawer?",
+        "Tag cart upsell buttons with clean GA4 and Meta event attributes so you can remove low-performing cross-sells and double down on high-attach items."
+      ],
+      [
+        "When should a brand test raising its free shipping threshold?",
+        "Review order distribution quarterly; if over 80% of orders already pass the threshold effortlessly, nudging it up modestly with companion minis captures incremental AOV."
+      ]
+    ]
+  },
+  {
+    "id": "subscriptions-replenishment",
+    "title": "Shopify Subscriptions & Replenishment Playbooks",
+    "blurb": "Turning one-time D2C buyers into recurring subscribers with frictionless portals.",
+    "items": [
+      [
+        "Which Indian D2C categories actually succeed with Shopify subscriptions?",
+        "Daily consumables with predictable exhaustion cycles—coffee, pet food, supplements, daily skincare, protein and personal hygiene—retain well compared to fashion or occasional gifting items."
+      ],
+      [
+        "Why does subscription adoption struggle on Indian COD-heavy storefronts?",
+        "Standard automated Shopify subscriptions require supported prepaid mandate methods (cards or UPI AutoPay via compatible gateways); forcing subscriptions on COD shoppers causes friction unless positioned as easy one-click reorders."
+      ],
+      [
+        "Should \"Subscribe & Save\" be pre-selected by default on product pages?",
+        "In most markets, making One-Time Purchase the honest default while framing Subscribe & Save as a clear opt-in avoids accidental sign-ups, chargebacks and immediate Day-1 cancellations."
+      ],
+      [
+        "What frequency options should appear in a subscription widget?",
+        "Match actual usage cadence—such as every 30, 45 or 60 days—with plain labels like \"Every 30 days (Most popular)\" so buyers do not feel locked into excess inventory."
+      ],
+      [
+        "How do subscription cancellation flows reduce involuntary churn?",
+        "Offer a prominent one-click Skip Next Delivery, Pause, Swap Flavor or Delay by 2 Weeks option right inside the portal before showing final cancel confirmation."
+      ],
+      [
+        "Can a lightweight Shopify subscription app work without slowing down the PDP?",
+        "Yes—choose native Shopify Selling Plan apps that avoid heavy render-blocking script bundles and load portal logic only on account or widget interaction."
+      ],
+      [
+        "How does WhatsApp replenishment compare to automated billing in India?",
+        "For buyers reluctant to enable auto-debit, sending a timed WhatsApp reminder with a pre-filled one-tap checkout link (\"Reorder your 2nd jar\") achieves strong repeat conversion without mandate friction."
+      ],
+      [
+        "What is the biggest UX flaw in subscription landing pages?",
+        "Hiding renewal cadence, cancellation terms or next billing date in tiny grey fine print creates distrust; clearly stating \"Skip, swap or cancel anytime\" boosts first-time opt-ins."
+      ],
+      [
+        "How do free gifts on the 2nd or 3rd renewal reduce early churn?",
+        "Rewarding loyalty milestones—such as a bonus accessory or higher tier perk on renewal order #2—gives subscribers a tangible reason to stay past their first replenishment cycle."
+      ],
+      [
+        "How does Shopify New Customer Accounts handle subscriber portals?",
+        "Passwordless one-time-code email login lets returning subscribers manage upcoming deliveries, addresses and skips quickly without struggling to remember old passwords."
+      ],
+      [
+        "How should failed subscription renewals be handled automatically?",
+        "Configure gentle multi-step dunning emails and WhatsApp fallback payment links over 7–10 days rather than hard-cancelling after a single expired card or bank timeout."
+      ],
+      [
+        "What metric matters most for evaluating a subscription program?",
+        "Track Month-2 and Month-3 active cohort retention alongside Lifetime Contribution Margin rather than total initial sign-up rate inflated by aggressive first-order discounts."
+      ],
+      [
+        "Why should you avoid offering a massive 40% first-order subscription discount?",
+        "Steep introductory cuts attract one-and-done bargain hunters who cancel immediately after delivery #1; moderate recurring savings (10%–15%) paired with convenience attracts genuine repeat users."
+      ],
+      [
+        "How do \"Subscribe & Save\" incentives work alongside Shopify prepaid discounts?",
+        "Ensure checkout discount stacking rules clearly reward recurring prepaid billing without breaking order totals when both recurring and sitewide promos exist."
+      ],
+      [
+        "Can subscribers swap flavors or fragrances inside their recurring plan?",
+        "Yes—flavor swaps keep boredom low on coffee, nutrition and body-care subscriptions, noticeably extending subscriber lifespan."
+      ],
+      [
+        "How do you forecast inventory for active recurring subscribers?",
+        "Include upcoming 30-day scheduled renewals inside procurement buffers so loyal subscribers never suffer out-of-stock delay emails."
+      ],
+      [
+        "Where should the replenishment prompt appear in post-purchase emails?",
+        "Place personalized usage education early after delivery first, then send replenishment reminders 5–7 days before average finish time instead of pushing a second sale immediately after checkout."
+      ],
+      [
+        "Do subscription badges work well in collection grids?",
+        "Keep subscription details cleanly on the PDP and inside cart/dedicated subscription builders so collection thumbnails stay uncluttered."
+      ],
+      [
+        "How does a dedicated \"Refill Club\" landing page help retention?",
+        "Explaining subscriber perks, flexible cadence, member savings and transparent management in one place gives paid and email traffic a persuasive destination."
+      ],
+      [
+        "What happens if a subscribed SKU is temporarily out of stock?",
+        "Set clear customer communication and smart automated fallback notifications inviting the subscriber to swap to an available variant instead of silently skipping orders."
+      ],
+      [
+        "How do prepaid multi-month passes compare to monthly subscriptions?",
+        "A 3-month or 6-month prepaid wellness pack captures upfront cash flow and guarantees multi-month usage habit without monthly payment failure risks."
+      ],
+      [
+        "Should B2B / salon wholesale customers use the same subscription mechanism?",
+        "No—B2B accounts benefit more from Shopify B2B net payment terms, quick-order bulk matrices and negotiated catalog pricing than retail consumer selling plans."
+      ],
+      [
+        "How do you track subscription vs one-time revenue separately in analytics?",
+        "Tag selling-plan orders cleanly in GA4 and Shopify reports so ad teams know true blended CAC payback across one-time vs subscriber cohorts."
+      ],
+      [
+        "What makes mobile checkout smoother for UPI-first replenishment buyers?",
+        "Pre-filling shipping address via Shop/Customer accounts or verified phone autofill cuts checkout steps down to a single confirmation tap."
+      ],
+      [
+        "When is a brand ready to launch Shopify subscriptions?",
+        "Launch once at least 15%–20% of customers naturally reorder your hero product organically—prove product habit first, then automate convenience."
+      ]
+    ]
+  },
+  {
+    "id": "email-sms-flows",
+    "title": "Email Flows, Klaviyo & Lifecycle Retention",
+    "blurb": "Welcome flows, browse/cart abandonment recovery, post-purchase education and winbacks.",
+    "items": [
+      [
+        "Does email marketing still convert for Indian D2C brands alongside WhatsApp?",
+        "Yes. While WhatsApp wins instant immediacy for delivery alerts and conversational nudges, email delivers rich storytelling, editorial guides, higher-margin lookbooks and zero per-message template fees at scale."
+      ],
+      [
+        "What are the five foundational automated email flows every Shopify store needs?",
+        "Set up a Welcome Series, Browse Abandonment, Abandoned Cart/Checkout Recovery, Post-Purchase Education & Review flow, and a 60–90 day Winback sequence before sending manual blasts."
+      ],
+      [
+        "How should an abandoned checkout email flow differ from an abandoned cart flow?",
+        "Abandoned checkout triggers when a visitor already entered email/shipping details near payment, so focus on payment reassurance and direct resume links, whereas earlier cart triggers reinforce product benefits and social proof."
+      ],
+      [
+        "Why is sending a discount in the very first email often a mistake?",
+        "Shoppers quickly learn to abandon checkouts just to trigger instant coupon codes; reserve small incentives for email #2 or #3 for undecided first-time buyers."
+      ],
+      [
+        "How does a post-purchase onboarding email reduce product returns?",
+        "A clear \"How to use / brew / style\" guide arriving before or on delivery day helps buyers get great results immediately, reducing buyer remorse and support tickets."
+      ],
+      [
+        "What sender domain setup is mandatory for Shopify email deliverability today?",
+        "Authenticate a dedicated branded sending subdomain with valid SPF, DKIM and DMARC records, plus one-click unsubscribe headers, so Gmail and Outlook do not route flows to Spam."
+      ],
+      [
+        "When should you clean unengaged subscribers from your Shopify email list?",
+        "Suppress profiles that have not opened or clicked across 90–120 days of campaigns (after one final sunset check) to protect inbox placement for active engaged buyers."
+      ],
+      [
+        "How do SMS transactional updates fit alongside email and WhatsApp?",
+        "Short OTP, dispatch and out-for-delivery SMS confirmations remain essential fallback infrastructure for buyers who disable mobile data or do not actively open inbox promotions."
+      ],
+      [
+        "What goes into a high-converting Welcome Email #1?",
+        "Deliver any promised intro benefit cleanly at the top, introduce the founder or brand philosophy concisely, and highlight 3–4 clickable best sellers without overwhelming readers with a catalog dump."
+      ],
+      [
+        "How do you segment VIP vs one-time shoppers in lifecycle campaigns?",
+        "Separate first-time single-SKU buyers, multi-order VIPs (giving early access to drops rather than heavy discounts) and churn-risk cohorts so messaging feels relevant."
+      ],
+      [
+        "Why do plain-text founder emails often outperform image-heavy HTML templates?",
+        "Personal plain-text letters feel authentic, never suffer clipped dark-mode rendering or blocked remote images, and consistently earn strong reply and click rates in Retention/Winback steps."
+      ],
+      [
+        "What triggers a Browse Abandonment email cleanly on Shopify?",
+        "Trigger browse flows when a logged-in or cookied visitor views a specific SKU multiple times without adding to cart—showing that exact viewed item plus 1–2 customer reviews."
+      ],
+      [
+        "How do you avoid over-messaging customers across Email and WhatsApp simultaneously?",
+        "Coordinate timing windows across your CRM so a buyer does not receive a cart email, a WhatsApp nudge and an SMS alert at the exact same minute."
+      ],
+      [
+        "How should dark-mode rendering be tested in Shopify email templates?",
+        "Use transparent PNGs cleanly or test Gmail/Apple Mail dark-mode overrides so logos and white-background product cutouts do not form jarring harsh boxes or invisible black text."
+      ],
+      [
+        "What is the ideal cadence between abandoned cart reminders?",
+        "Send reminder #1 within 1–2 hours while intent is warm, reminder #2 at ~24 hours answering common FAQs, and an optional final nudge around 48–72 hours."
+      ],
+      [
+        "How can post-purchase flows capture higher-quality photo reviews?",
+        "Trigger review requests 5–10 days after actual courier delivery confirmation (never after order placement!) so customers have already opened and used the product."
+      ],
+      [
+        "What is a replenishment flow and how should timing be set?",
+        "Calculate the median days between Order 1 and Order 2 for a specific SKU—for instance 35 days—and schedule a helpful restock reminder 5 days ahead of that average cycle."
+      ],
+      [
+        "Should popups capture email alone or email + WhatsApp phone number?",
+        "A clean two-step popup (email first, optional phone/WhatsApp step second) maintains high completion rates while enriching multi-channel reach for interested visitors."
+      ],
+      [
+        "How do you prevent fake email addresses in discount popups?",
+        "Reveal the welcome discount inside the inbox email itself (\"Check your inbox for code...\")—or verify phone OTP—rather than displaying the code instantly onscreen after typing dummy text."
+      ],
+      [
+        "What KPI measures true email retention health beyond Open Rate?",
+        "Because Apple Mail privacy inflates open rates, evaluate Click-Through Rate, Placed Order Rate per flow recipient, Unsubscribe Rate and Revenue per Recipient."
+      ],
+      [
+        "How do zero-party data quizzes supercharge email segmentation?",
+        "Asking 2–3 quick routine or concern questions in an onboarding quiz lets follow-up emails spotlight the exact relevant collection rather than sending generic mass newsletters."
+      ],
+      [
+        "Can back-in-stock email alerts recover high-intent traffic on sold-out sizes?",
+        "Yes—replacing dead out-of-stock buttons with an automated \"Notify me when available\" capture turns temporary inventory gaps into queued high-converting launches."
+      ],
+      [
+        "How do you coordinate seasonal campaign sends with email deliverability?",
+        "Send major launch previews to engaged 30–60 day active openers first to generate high positive engagement signals before broadening to wider warm segments."
+      ],
+      [
+        "What role do customer support tickets play in improving retention flows?",
+        "Recurring post-purchase questions in support tickets highlight exact missing guidance that belongs inside Email #1 post-purchase onboarding or PDP FAQs."
+      ],
+      [
+        "Why should lifecycle links preserve clean UTM parameters on every CTA?",
+        "Clean UTMs let you separate genuine retention revenue from organic or direct traffic inside Shopify Analytics and GA4 cleanly."
+      ]
+    ]
+  },
+  {
+    "id": "ugc-social-proof",
+    "title": "Reviews, UGC Videos & Social Proof CRO",
+    "blurb": "Watch & Buy video feeds, verified reviews, trust badges and authentic credibility signals.",
+    "items": [
+      [
+        "Why do short UGC videos often convert better than polished studio renders?",
+        "Real customers holding, pouring, swatching or styling a product show honest texture, scale and realistic results that polished 3D studio photos cannot communicate alone."
+      ],
+      [
+        "What is the best way to place \"Watch and Buy\" video reels on Shopify without killing speed?",
+        "Lazy-load video streams only when scrolled into view, use lightweight poster thumbnails first, and avoid autoplaying multiple unmuted MP4s simultaneously on initial page load."
+      ],
+      [
+        "Where on the product page should customer reviews sit?",
+        "Show the star summary badge and review count cleanly near the product title above the fold, linking straight down to a full filterable review gallery further down the PDP."
+      ],
+      [
+        "What filters make a Shopify review widget genuinely useful to shoppers?",
+        "Filtering reviews by skin/hair type, garment fit (\"True to size\"), shade purchased or verified photo/video reviews lets hesitant shoppers find buyers just like them."
+      ],
+      [
+        "Why do overly polished fake-looking 5-star reviews hurt conversion?",
+        "Savvy D2C shoppers recognize copy-pasted generic praise; authentic 4.7–4.9 average ratings with real photos and thoughtful 4-star nuance feel far more trustworthy than sterile perfection."
+      ],
+      [
+        "How should a brand respond publicly to negative or 3-star reviews?",
+        "Reply politely, clarify usage tips or sizing context, and mention your support resolution path—showing future buyers that the brand stands behind orders honestly."
+      ],
+      [
+        "What is the difference between site-wide store reviews and SKU-specific reviews?",
+        "Show SKU-specific reviews on product pages so buyers evaluate the exact flavor/variant they are buying, while keeping general brand delivery praise for the homepage."
+      ],
+      [
+        "Should trust icons sit above the Add to Cart button or right below it?",
+        "Placing 3 concise trust points (e.g., Prepaid Savings, Fast Dispatch, Secure Checkout) right below the CTA reassures hesitant mobile buyers right at decision time without pushing the button down."
+      ],
+      [
+        "How does press or founder credibility help higher-ticket Shopify brands?",
+        "A restrained \"As featured in\" strip or a concise founder craftsmanship block works well further down the homepage for premium wellness, tech or jewelry brands priced above ₹1,500."
+      ],
+      [
+        "Can Instagram UGC grids stay fast on mobile?",
+        "Yes—serve compressed static thumbnails or short hover/tap-to-play reels rather than heavy full Instagram iframe embeds that tank mobile Core Web Vitals."
+      ],
+      [
+        "What makes \"Before & After\" visual proof credible without feeling gimmicky?",
+        "Consistent lighting, clear usage duration captions (\"After 4 weeks of consistent use\") and transparent disclaimers prevent ad-compliance rejections and earn genuine buyer confidence."
+      ],
+      [
+        "How should you moderate photo reviews containing blurry unboxing pics?",
+        "Keep honest customer photos live rather than curating only studio-pretty UGC; genuine living-room packaging shots validate real nationwide deliveries for cautious first-time buyers."
+      ],
+      [
+        "Why do \"Recently Bought\" fake popups often hurt premium brand perception?",
+        "Artificial bottom-left countdown/toast popups feel spammy to modern D2C buyers and distract on small 375px phone viewports—authentic review counts and live stock notes convert cleaner."
+      ],
+      [
+        "How do Review Schema markup and Google Rich Snippets work together?",
+        "Publishing genuine AggregateRating JSON-LD matching visible on-page product reviews makes star ratings eligible to appear inside organic search snippets (note: schema must strictly reflect real visible reviews)."
+      ],
+      [
+        "What role do unboxing reels play in reducing COD nervousness?",
+        "Showing real protective packaging, sealed bottles and authentic courier arrivals reassures first-time Indian shoppers considering prepaid UPI payments."
+      ],
+      [
+        "How can Q&A sections inside product pages act as proactive social proof?",
+        "Answering common customer doubts directly below reviews lets visitors read verified brand responses without leaving the page to DM Instagram support."
+      ],
+      [
+        "Why should Watch & Buy carousels link directly to quick-add variants?",
+        "Tapping a video reel should let the viewer inspect or add that exact featured SKU inside a quick drawer rather than forcing them back out to search the catalog."
+      ],
+      [
+        "How do certification badges (Dermatologically Tested, Lab Tested, BIS, FSSAI) belong on a PDP?",
+        "Group certifications cleanly inside an \"Ingredients & Standards\" tab or visual strip with factual explanations rather than dumping unlabeled clip-art icons everywhere."
+      ],
+      [
+        "What is the ideal length for a shoppable PDP explainer video?",
+        "Keep feature/unboxing clips concise at 15–35 seconds with clear visual captions so mobile viewers watching without audio understand the value in the first 3 seconds."
+      ],
+      [
+        "How do creator testimonial ads connect back to landing page CRO?",
+        "Mirror the exact creator hook and visual proof at the top of your landing page so ad clicks feel seamless rather than landing on an unrelated generic catalog."
+      ],
+      [
+        "How do you maintain high review collection rates across both COD and prepaid buyers?",
+        "Send review request triggers via WhatsApp + Email shortly after confirmed courier delivery with a simple one-tap star prompt embedded directly inside the flow."
+      ],
+      [
+        "Can pinned customer quotes inside checkout or cart drawer reassure drop-offs?",
+        "A single subtle trust line (\"Trusted by 10,000+ customers\" or crisp star rating) below the Checkout CTA helps without adding distracting card bloat."
+      ],
+      [
+        "Should you delete mildly critical fit/taste reviews?",
+        "Never hide honest constructive feedback (like \"runs slightly slim, size up\" or \"strong dark roast\")—those details guide right-fit shoppers and actually cut return rates."
+      ],
+      [
+        "How do comparison charts serve as visual social proof against alternatives?",
+        "A clean comparison grid comparing your formulation, purity or warranty against generic options helps buyers justify your price point logically."
+      ],
+      [
+        "What analytics confirm whether shoppers actually engage with your reviews and videos?",
+        "Monitor video play rates, review pagination clicks and scroll-depth conversion differences between visitors who interact with UGC versus those who bounce earlier."
+      ]
+    ]
+  },
+  {
+    "id": "festive-sale-readiness",
+    "title": "Festive Sales, Flash Drops & Peak Traffic CRO",
+    "blurb": "Preparing Shopify storefronts for Diwali sales, BFCM, influencer spikes and flash launches.",
+    "items": [
+      [
+        "How early should Indian D2C brands prepare their Shopify store for festive sale events?",
+        "Lock theme layouts, bundle pricing, creative banners and app stress-tests at least 2–3 weeks before sale go-live rather than pushing untested Liquid edits on launch morning."
+      ],
+      [
+        "Why do heavy countdown banners and popups crash conversion during flash drops?",
+        "Intrusive overlapping popups, auto-playing video heroes and slow third-party timers delay mobile first-paint when ad traffic spikes simultaneously—keep flash pages crisp and fast."
+      ],
+      [
+        "Should you build a dedicated Sale Collection landing page instead of sending ads to the homepage?",
+        "Yes. Paid traffic clicking a \"Diwali 25% Off\" ad converts significantly better on a fast, filtered Sale Collection page highlighting best sellers and tiered combos right at the top."
+      ],
+      [
+        "How does Shopify scale under sudden influencer or Shark-Tank-style traffic spikes?",
+        "Shopify’s global CDN and checkout infrastructure handle huge concurrent traffic naturally—provided your theme avoids uncached external API calls, heavy client-side app bloat or unoptimized images."
+      ],
+      [
+        "What should you audit in your checkout and payment gateways before a big sale?",
+        "Run live test orders across UPI Intent, Razorpay/Cashfree/PayU fallbacks, COD OTP verification and discount codes 48 hours ahead to catch broken webhooks early."
+      ],
+      [
+        "How do automated Shopify Discounts simplify peak-season UX compared to promo codes?",
+        "Auto-applied tiered discounts or clearly displayed sale prices remove coupon-typing errors on mobile keyboards and cut support chats asking why a code failed."
+      ],
+      [
+        "How do you prevent overselling hot sizes during simultaneous flash-drop checkouts?",
+        "Verify real inventory reservation settings, avoid manual draft-order hacks, and ensure multi-warehouse sync apps do not overwrite Shopify stock with stale numbers mid-sale."
+      ],
+      [
+        "What copy updates matter on shipping bars during festive carrier delays?",
+        "Update dispatch and estimated delivery timelines honestly before and during Diwali/peak week so buyers know realistic arrival dates instead of filing frustrated tickets later."
+      ],
+      [
+        "How can a VIP Early Access window maximize festive margins?",
+        "Open the sale 12–24 hours early via password link or hidden VIP collection exclusively for loyal Email/WhatsApp subscribers—locking in high-margin sales before heavy peak ad CPCs hit."
+      ],
+      [
+        "What is the smartest way to merchandise out-of-stock variants during a sale?",
+        "Push sold-out SKUs down toward the bottom of collection grids or cross-link similar in-stock shades so paid clicks do not dead-end on empty cards."
+      ],
+      [
+        "Why do gift cards and ready-to-ship Gift Boxes convert well during Q3/Q4 festive season?",
+        "Festive shoppers buying for friends and family value ready-to-gift packaging, preset price tiers (Under ₹999, Under ₹1,999) and clear delivery cutoffs."
+      ],
+      [
+        "How should you handle urgent storefront freezes during an active sale week?",
+        "Freeze non-essential app installs and theme code deploys once ads scale up; keep a clean duplicate backup theme ready in Shopify Admin for instant rollback if needed."
+      ],
+      [
+        "What role does cart abandonment recovery play during a 72-hour flash sale?",
+        "Shorten abandoned checkout follow-up timing during flash events (e.g., 30 minutes and 6 hours before deal end) so fence-sitters return before pricing reverts."
+      ],
+      [
+        "How do you preserve normal post-sale conversion after festive discounts end?",
+        "Avoid extending \"Last Day!\" banners endlessly—honor real end dates cleanly, archive temporary sale collections and transition smoothly into New Arrivals or starter bundles."
+      ],
+      [
+        "Can sticky \"Shop the Sale\" collection filters reduce mobile bounce rates?",
+        "Yes—quick one-tap pill filters (All, Combos, Under ₹999, Bestsellers) right under a compact header help festive browsers find deals without endless vertical scrolling."
+      ],
+      [
+        "How do you stress-test third-party cart drawer apps before peak volume?",
+        "Test concurrent Add-to-Cart additions, quantity updates, bundle removals and discount recalculations on slow 4G mobile networks prior to launch."
+      ],
+      [
+        "Should you temporarily pause heavy low-ROI popups during a flash drop?",
+        "When visitors arrive specifically for an active public sale offer, removing extra lead-capture popups eliminates one more hurdle between ad click and checkout."
+      ],
+      [
+        "How should prepaid incentives be tuned during high-RTO sale spikes?",
+        "Offer clear instant UPI convenience or modest prepaid perks to steer festive impulse buyers away from casual high-cancellation COD checkouts."
+      ],
+      [
+        "What post-sale customer data should you review once peak traffic settles?",
+        "Compare festive-acquired cohort repeat rates and net contribution margin against evergreen buyers to refine next season’s offer structure and SKU focus."
+      ],
+      [
+        "Why do lightweight static hero images outperform heavy Hero carousels during peak ad traffic?",
+        "A single crisp headline, clear offer badge and instant CTA renders faster on crowded mobile networks than multi-megabyte slider libraries."
+      ],
+      [
+        "How can live WhatsApp/support hours be communicated clearly during peak order volume?",
+        "Show expected support response windows cleanly in the Contact footer and order confirmation page so shoppers feel supported even during high ticket days."
+      ],
+      [
+        "Should seasonal sale pages remain live year-round for SEO equity?",
+        "Keeping an evergreen `/collections/deals` or `/collections/value-sets` URL active (updated cleanly off-season instead of 404ing) preserves accumulated links and search equity."
+      ],
+      [
+        "How do you manage gift notes and custom messages at scale during festive peaks?",
+        "Keep optional gift notes behind a clean single checkbox inside the cart drawer so non-gifting buyers breeze straight through without extra mandatory form fields."
+      ],
+      [
+        "What backup checks protect against payment gateway outages during big launches?",
+        "Maintain secondary active payment router/gateway options inside Shopify Payments/Indian gateways so single-provider UPI downtime does not stall live revenue."
+      ],
+      [
+        "What is the quickest post-sale cleanup checklist after a campaign ends?",
+        "Remove expired sale announcement bars, revert temporary discount prices cleanly, restore normal shipping SLAs and verify redirect/canonical cleanliness across seasonal landing pages."
+      ]
+    ]
+  },
+  {
+    "id": "ga4-unit-economics",
+    "title": "Ecommerce Analytics, Unit Economics & Attribution",
+    "blurb": "GA4 setup, funnel drop-off diagnostics, MER, contribution margin and clean attribution.",
+    "items": [
+      [
+        "What ecommerce funnel steps should GA4 track cleanly on every Shopify store?",
+        "Verify `view_item`, `add_to_cart`, `begin_checkout`, `add_shipping_info`, `add_payment_info` and deduplicated `purchase` events using Shopify’s native Google & YouTube integration or GTM datalayer."
+      ],
+      [
+        "Why do Shopify Revenue and Meta Ads Manager or GA4 numbers never match 100%?",
+        "Each tool uses different attribution windows, view-through vs click-through credit, browser ad-blockers, iOS privacy limits and order-cancellation adjustments—use Shopify Net Sales as your source of truth for cash."
+      ],
+      [
+        "What is MER (Marketing Efficiency Ratio) and why do growing D2C brands track it?",
+        "MER equals total store revenue divided by total paid ad spend across all platforms; it captures blended cross-channel impact accurately even when individual platform attribution gets noisy."
+      ],
+      [
+        "How do you find where your Shopify funnel leaks most visitors?",
+        "Inspect drop-offs between Product View → Add to Cart (merchandising/value issue), Add to Cart → Checkout (cart/shipping/upsell friction) and Checkout → Purchase (payment/COD/trust barrier)."
+      ],
+      [
+        "What does high Add-to-Cart rate with low Checkout Completion usually point to?",
+        "Surprise shipping charges, missing popular UPI/wallet payment methods, slow third-party checkout redirects or clunky OTP/address validation are typical checkout blockers."
+      ],
+      [
+        "How do Microsoft Clarity heatmaps and session recordings help Shopify CRO?",
+        "Clarity reveals dead clicks on non-clickable design elements, rage taps on broken filters, mobile scroll depth and exact form fields where shoppers hesitate or exit."
+      ],
+      [
+        "What is Contribution Margin (CM2/CM3) and why track it alongside ROAS?",
+        "Contribution margin measures net revenue left after COGS, shipping/RTO costs, payment gateway fees, packaging and ad spend—showing true scalable profitability rather than inflated top-line ROAS."
+      ],
+      [
+        "Why is tracking Net Sales vs Gross Sales critical in Indian D2C reporting?",
+        "Returns, COD cancellations and RTO orders distort top-line gross revenue; measuring net delivered revenue prevents over-scaling unprofitable high-RTO ad sets."
+      ],
+      [
+        "How do you prevent duplicate Meta or GA4 Purchase events on thank-you pages?",
+        "Pass consistent unique `transaction_id` / `event_id` values and avoid running legacy `additional scripts` alongside Shopify Customer Events pixels at the same time."
+      ],
+      [
+        "What are Shopify Customer Events (Web Pixels) and why upgrade to them?",
+        "Shopify’s sandboxed Web Pixels run safely across the modern Checkout Extensibility and Thank You pages—replacing deprecated `checkout.liquid` and fragile order-status scripts reliably."
+      ],
+      [
+        "How do cohort analysis reports guide ad spend vs retention investment?",
+        "Cohort LTV curves show whether Month-1 buyers naturally come back organically by Month 3 or Month 6, determining how aggressively you can afford to bid for first-order acquisition."
+      ],
+      [
+        "How does clean UTM parameter naming improve cross-channel reporting?",
+        "Consistent lowercase `utm_source`, `utm_medium`, `utm_campaign` and `utm_content` tags across Meta, Google, Email, WhatsApp and creators keep GA4 traffic sources tidy instead of dumping clicks into \"Unassigned\"."
+      ],
+      [
+        "Should you fire Meta `Lead` events on navigation clicks or real completions?",
+        "Fire conversion events strictly on verified intent—such as successful form submission, booked calendar confirmation (`Schedule`), or WhatsApp engagement (`Contact`)—so ad algorithms train on real prospects."
+      ],
+      [
+        "How do you diagnose mobile vs desktop conversion disparities on Shopify?",
+        "Segment GA4 and Shopify conversion rates by device weekly; because most Indian D2C traffic arrives on mobile phones, even a 0.5% mobile checkout friction costs the majority of revenue."
+      ],
+      [
+        "What is a realistic way to run A/B tests on a mid-stage Shopify store?",
+        "If weekly order volume is modest, avoid micro-testing tiny button colors for months; prioritize bold hypothesis changes on hero clarity, pricing/bundle structure or landing page templates using meaningful sample windows."
+      ],
+      [
+        "Why should you avoid running analytics scripts synchronously inside `<head>`?",
+        "Render-blocking tracking scripts slow down first paint and hurt Core Web Vitals; load non-critical behavioral tools cleanly after page load or via deferred Customer Events."
+      ],
+      [
+        "How does COD-to-Prepaid ratio directly impact unit economics?",
+        "Every shift from COD toward verified UPI/card prepaid orders cuts two-way courier RTO loss, lowers cash-flow lockup delays and raises realized net contribution margin per order."
+      ],
+      [
+        "What post-purchase survey question solves attribution blind spots?",
+        "Adding a fast one-question \"How did you first hear about us?\" prompt on the Thank You page uncovers podcast, creator, word-of-mouth and offline discovery invisible to cookies."
+      ],
+      [
+        "How do you evaluate landing page speed impact on Meta CPA?",
+        "Compare Bounce Rate, Landing Page View to Session ratio (in Meta Ads), and LCP timing on real mid-range Android devices—faster pages keep more paid clicks alive past the initial 2 seconds."
+      ],
+      [
+        "When should a brand inspect 404 errors and broken redirect links?",
+        "Check Google Search Console and GA4 page-title reports monthly for 404 hits from discontinued products or changed handles, adding clean 301 redirects so backlinks and ad clicks never hit dead ends."
+      ],
+      [
+        "How do server-side Meta Conversions API (CAPI) events complement browser pixels?",
+        "CAPI sends verified server-side purchase and checkout events matched via deduplicated `event_id`, recovering signal accuracy lost to strict browser tracking prevention and iOS privacy rules."
+      ],
+      [
+        "What metrics belong on a weekly founder Shopify CRO dashboard?",
+        "Review Sessions, Conversion Rate by Device, Add-to-Cart %, Reached Checkout %, AOV, Prepaid vs COD %, RTO %, Blended MER and Top 5 Landing Page bounce rates weekly."
+      ],
+      [
+        "Why does discounting across the entire catalog obscure true CRO gains?",
+        "Constant steep flash sales inflate temporary conversion spikes while eroding average margin and training shoppers to wait—measure evergreen non-promo conversion baselines cleanly."
+      ],
+      [
+        "How do you isolate whether traffic quality changed vs storefront performance changed?",
+        "Check whether drop-offs started right after a new Meta campaign/broad audience launched (traffic mix shift) or across Direct/Organic cohorts as well (site/checkout/payment regression)."
+      ],
+      [
+        "What makes scaloMATRIX’s analytics-first CRO process different from generic redesigns?",
+        "Every layout, copy, speed and funnel recommendation starts with real store drop-off data, Clarity behavior insights and contribution-margin math before changing a single line of theme code."
       ]
     ]
   }

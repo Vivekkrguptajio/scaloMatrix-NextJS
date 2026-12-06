@@ -4,7 +4,7 @@ export const heroData = {
   badge2: 'Built to sell',
   rotatingWords: ['Shopify Stores', 'Landing Pages', 'Custom Themes', 'Product Pages'],
   headlineSuffix: 'that turn visitors into buyers.',
-  description: "From custom Shopify themes to high-converting landing pages — we build stores designed to out-sell the one you have today. Our target is a 20% lift.",
+  description: "At scaloMATRIX, we build custom Shopify themes and high-converting landing pages to out-sell what you have today. Our target is a 20% lift.",
   descriptionHighlight: 'Our target is a 20% lift.',
   stats: [
     { value: 20, prefix: '+', suffix: '%', label: 'Target sales lift' },

@@ -205,7 +205,7 @@ export default function Navbar() {
         >
           <Image
             src={BRAND_ICON_SRC}
-            alt="scaloMATRIX"
+            alt="scaloMATRIX Logo"
             width={34}
             height={34}
             unoptimized

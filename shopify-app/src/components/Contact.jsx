@@ -59,6 +59,7 @@ export default function Contact({ reveal = false }) {
             <Link href="/services/shopify-store-redesign" className="hover:text-brand transition-colors">Shopify Store Redesign</Link>
             <Link href="/services/shopify-store-creation" className="hover:text-brand transition-colors">Shopify Store Creation</Link>
             <Link href="/answers" className="hover:text-brand transition-colors">100 Shopify Answers</Link>
+            <Link href="/blog" className="hover:text-brand transition-colors">Blog</Link>
           </nav>
 
         {/* Bottom Row */}
@@ -96,7 +97,7 @@ export default function Contact({ reveal = false }) {
 
           {/* Copyright text */}
           <div className="text-center lg:text-right lg:pr-16 text-white/80 leading-relaxed text-xs md:text-sm">
-            <p>Proudly created in India.</p>
+            <p>&copy; 2026 scaloMATRIX. Proudly created in India.</p>
             <p>All Right Reserved, All Wrong Reversed.</p>
             <p className="mt-2 text-white/50">Powered by <span className="text-white/70 font-semibold">Kraffic Enterprises</span></p>
           </div>
