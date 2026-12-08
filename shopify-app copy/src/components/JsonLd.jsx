@@ -33,7 +33,7 @@ const globalGraph = {
       logo: `${SITE_URL}/icon.png`,
       image: `${SITE_URL}/opengraph-image`,
       description:
-        'scaloMATRIX is a Shopify CRO & Amazon Growth Agency helping D2C brands scale revenue through custom Shopify design, conversion rate optimization, and marketplace growth.',
+        'scaloMATRIX is a Shopify website design, development and CRO agency in India helping D2C brands scale revenue through custom Shopify stores, conversion rate optimization, and Amazon growth.',
       email: 'info@krafficgroup.com',
       telephone: '+91-92177-28977',
       address: {
@@ -60,6 +60,7 @@ const globalGraph = {
         'https://x.com/scalomatrix',
       ],
       knowsAbout: [
+        'Shopify website design',
         'Shopify CRO',
         'Amazon Growth',
         'Shopify development',
@@ -71,7 +72,7 @@ const globalGraph = {
         'D2C ecommerce',
         'Landing page design',
       ],
-      keywords: 'scaloMATRIX, Scalo Matrix, Shopify CRO Agency, Amazon Growth Agency, Shopify development company India',
+      keywords: 'scaloMATRIX, Scalo Matrix, Shopify website design company in India, Shopify development company India, Shopify CRO Agency',
       slogan: 'Shopify stores built to turn more visitors into buyers',
       contactPoint: {
         '@type': 'ContactPoint',
@@ -103,7 +104,7 @@ const homeGraph = {
       '@id': `${SITE_URL}/#webpage`,
       url: SITE_URL,
       mainEntityOfPage: SITE_URL,
-      name: 'scaloMATRIX | Shopify CRO & Amazon Growth Agency',
+      name: 'Shopify Website Design & Development Company in India | scaloMATRIX',
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': `${SITE_URL}/#org` },
       inLanguage: 'en-IN',

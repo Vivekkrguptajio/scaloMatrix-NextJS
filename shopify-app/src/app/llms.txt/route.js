@@ -10,7 +10,7 @@ export function GET() {
   const lines = [
     '# scaloMATRIX',
     '',
-    '> scaloMATRIX (operated by Kraffic Enterprises) is a Shopify CRO & Amazon Growth Agency based in Patel Nagar, Delhi - 110008, India, serving D2C brands across India, the United States, and the United Arab Emirates. We build custom-coded Shopify stores, conversion-focused store redesigns, and D2C growth systems.',
+    '> scaloMATRIX (operated by Kraffic Enterprises) is a Shopify Website Design, Development & CRO Agency based in Patel Nagar, Delhi - 110008, India, serving D2C brands across India, the United States, and the United Arab Emirates. We build custom-coded Shopify stores, conversion-focused store redesigns, landing pages, and D2C growth systems.',
     '',
     `- Website: ${SITE_URL}`,
     '- Legal Entity: Kraffic Enterprises (GSTIN: 20GHGPD8892E1ZC)',

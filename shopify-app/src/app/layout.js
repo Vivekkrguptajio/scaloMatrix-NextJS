@@ -3,9 +3,9 @@ import Analytics from "../components/Analytics";
 import { GlobalJsonLd } from "../components/JsonLd";
 import { SITE_URL } from "../utils/site";
 
-const TITLE = "scaloMATRIX | Shopify CRO & Amazon Growth Agency";
+const TITLE = "Shopify Website Design & Development Company in India | scaloMATRIX";
 const DESCRIPTION =
-  "scaloMATRIX is a Shopify CRO & Amazon Growth Agency helping D2C brands build high-converting Shopify stores, CRO redesigns, and scalable growth systems.";
+  "Shopify website design & development company in India. We build custom Shopify stores, CRO redesigns & high-converting landing pages. Book a free audit.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,6 +25,9 @@ export const metadata = {
     ],
   },
   keywords: [
+    "Shopify website design company in India",
+    "Shopify website design India",
+    "Shopify website designers",
     "Shopify development company in India",
     "Shopify developer India",
     "Shopify agency India",
@@ -49,7 +52,7 @@ export const metadata = {
   creator: "scaloMATRIX",
   publisher: "scaloMATRIX",
   category: "ecommerce",
-  classification: "Shopify CRO & Amazon Growth Agency",
+  classification: "Shopify Website Design, Development & CRO Agency",
   alternates: { canonical: "/" },
   openGraph: {
     title: TITLE,
@@ -63,7 +66,7 @@ export const metadata = {
         url: `${SITE_URL}/opengraph-image`,
         width: 1200,
         height: 630,
-        alt: "scaloMATRIX — Shopify CRO & Amazon Growth Agency",
+        alt: "scaloMATRIX — Shopify Website Design & Development Company in India",
         type: "image/png",
       },
     ],

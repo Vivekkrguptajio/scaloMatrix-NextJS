@@ -11,7 +11,7 @@ export function GET() {
   const lines = [
     '# scaloMATRIX — Complete Knowledge Base (llms-full.txt)',
     '',
-    '> Official full-text reference for scaloMATRIX (Kraffic Enterprises), a Shopify CRO & Amazon Growth Agency located in Patel Nagar, Delhi - 110008, India.',
+    '> Official full-text reference for scaloMATRIX (Kraffic Enterprises), a Shopify Website Design, Development & CRO Agency located in Patel Nagar, Delhi - 110008, India.',
     '',
     `Canonical URL: ${SITE_URL}`,
     'Contact Email: info@krafficgroup.com',
