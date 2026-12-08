@@ -55,10 +55,11 @@ export default function Contact({ reveal = false }) {
           {/* Explore: standalone pages (also helps search engines find them) */}
           <nav aria-label="Explore" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-white/70 text-xs md:text-sm mb-8">
             <Link href="/work" className="hover:text-brand transition-colors">Work</Link>
+            <Link href="/stores" className="hover:text-brand transition-colors">Case Studies</Link>
             <Link href="/pricing" className="hover:text-brand transition-colors">Pricing</Link>
             <Link href="/services/shopify-store-redesign" className="hover:text-brand transition-colors">Shopify Store Redesign</Link>
             <Link href="/services/shopify-store-creation" className="hover:text-brand transition-colors">Shopify Store Creation</Link>
-            <Link href="/answers" className="hover:text-brand transition-colors">100 Shopify Answers</Link>
+            <Link href="/answers" className="hover:text-brand transition-colors">700 Shopify Answers</Link>
             <Link href="/blog" className="hover:text-brand transition-colors">Blog</Link>
           </nav>
 

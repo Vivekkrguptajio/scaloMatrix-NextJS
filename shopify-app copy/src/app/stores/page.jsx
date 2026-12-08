@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import SiteShell from '../../components/SiteShell';
 import StoresShowcase from '../../components/StoresShowcase';
+import { storesData } from '../../data/stores';
+import { SITE_URL } from '../../utils/site';
 
 export const metadata = {
   title: { absolute: 'Shopify Stores Showcase by Category | scaloMATRIX' },
@@ -20,8 +22,44 @@ export const metadata = {
 };
 
 export default function StoresPage() {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': `${SITE_URL}/stores#webpage`,
+        url: `${SITE_URL}/stores`,
+        name: 'Shopify Stores Showcase & D2C Case Studies',
+        description: metadata.description,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        about: { '@id': `${SITE_URL}/#org` },
+        inLanguage: 'en-IN',
+      },
+      {
+        '@type': 'ItemList',
+        itemListElement: storesData.map((s, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: `${s.name} (${s.category})`,
+          url: `${SITE_URL}/stores/${s.id}`,
+        })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${SITE_URL}/stores` },
+        ],
+      },
+    ],
+  };
+
   return (
     <SiteShell tab="Case studies">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
+      />
       <nav aria-label="Breadcrumb" className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-muted mb-5">
         <Link href="/" className="hover:text-brand">Home</Link> <span aria-hidden="true">/</span>{' '}
         <span className="text-ink">Case studies</span>

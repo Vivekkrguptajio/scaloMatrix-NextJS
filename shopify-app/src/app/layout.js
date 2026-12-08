@@ -108,6 +108,8 @@ export default function RootLayout({ children }) {
     <html lang="en-IN" suppressHydrationWarning>
       <head>
         <GlobalJsonLd />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt summary" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-full.txt knowledge base" />
         <meta name="facebook-domain-verification" content="5gbwuuz13w7ko052s19rfrzpqwvzqf" />
         <script dangerouslySetInnerHTML={{ __html: "var d=false;try{d=localStorage.getItem('theme-v3')==='dark'}catch(e){}if(d)document.documentElement.setAttribute('data-theme','dark')" }} />
         {/* Preconnect: fonts + image CDN (faster first paint / LCP) */}

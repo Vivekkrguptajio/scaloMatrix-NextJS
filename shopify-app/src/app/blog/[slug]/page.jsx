@@ -46,11 +46,17 @@ export default async function BlogPostPage({ params }) {
         '@id': `${url}#article`,
         headline: post.title,
         description: post.description,
+        articleSection: post.category,
+        inLanguage: 'en-IN',
         datePublished: post.publishedAt,
         dateModified: post.updatedAt,
         mainEntityOfPage: url,
         author: { '@id': `${SITE_URL}/#org` },
         publisher: { '@id': `${SITE_URL}/#org` },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '.blog-summary'],
+        },
       },
       {
         '@type': 'BreadcrumbList',
@@ -85,7 +91,7 @@ export default async function BlogPostPage({ params }) {
         <h1 className="h-display !font-medium text-[32px] !leading-[1.12] !tracking-[-0.03em] md:text-[46px] md:!leading-[52px]">
           {post.title}
         </h1>
-        <p className="faq-answer text-[17px] leading-[1.65] mt-5">{post.description}</p>
+        <p className="blog-summary faq-answer text-[17px] leading-[1.65] mt-5">{post.description}</p>
 
         <div className="mt-10 divide-y divide-line border-t border-line">
           {post.sections.map((section) => (

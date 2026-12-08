@@ -19,13 +19,13 @@ export const metadata = {
 };
 
 // Registered office. Add the full street address here once confirmed (shown in the Contact line at the end).
-const REGISTERED_OFFICE = 'Dhanbad, Jharkhand, India';
+const REGISTERED_OFFICE = 'Patel Nagar, Delhi - 110008, India';
 
 const sections = [
   {
     title: 'Who we are',
     body: (
-      <p>scaloMATRIX is a brand of <strong>Kraffic Enterprises</strong>, GSTIN 20GHGPD8892E1ZC, with its registered office at Dhanbad, Jharkhand, India (&ldquo;scaloMATRIX&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). All services are provided and invoiced by Kraffic Enterprises. &ldquo;Client&rdquo; or &ldquo;you&rdquo; means the person or business that engages us.</p>
+      <p>scaloMATRIX is a brand of <strong>Kraffic Enterprises</strong>, GSTIN 20GHGPD8892E1ZC, with its office at Patel Nagar, Delhi - 110008, India (&ldquo;scaloMATRIX&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). All services are provided and invoiced by Kraffic Enterprises. &ldquo;Client&rdquo; or &ldquo;you&rdquo; means the person or business that engages us.</p>
     ),
   },
   {
@@ -212,7 +212,7 @@ const sections = [
       <>
         <p>21.1 These Terms are governed by the laws of India.</p>
         <p>21.2 Either party must first raise a dispute in writing. Both parties will try to settle it in good faith within 15 days.</p>
-        <p>21.3 If it is not settled, it will be referred to a sole arbitrator appointed by mutual agreement, under the Arbitration and Conciliation Act, 1996. The seat and venue of arbitration is <strong>Dhanbad, Jharkhand</strong>, the language is English, and the award is final and binding. Subject to this, courts at Dhanbad have exclusive jurisdiction.</p>
+        <p>21.3 If it is not settled, it will be referred to a sole arbitrator appointed by mutual agreement, under the Arbitration and Conciliation Act, 1996. The seat and venue of arbitration is <strong>New Delhi, Delhi</strong>, the language is English, and the award is final and binding. Subject to this, courts at Delhi have exclusive jurisdiction.</p>
         <p>21.4 Nothing in this section prevents us from recovering unpaid amounts through MSME Samadhaan or the Micro and Small Enterprises Facilitation Council under the MSMED Act, 2006, or from seeking urgent interim relief from a court.</p>
       </>
     ),

@@ -44,16 +44,23 @@ export default async function StoreCaseStudyPage({ params }) {
   const prev = storesData[(idx - 1 + storesData.length) % storesData.length];
   const next = storesData[(idx + 1) % storesData.length];
 
+  const url = `${SITE_URL}/stores/${store.id}`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'Article',
+        '@id': `${url}#article`,
         headline: `${store.name} Case Study — ${store.category}`,
         description: store.summary,
-        url: `${SITE_URL}/stores/${store.id}`,
+        url,
+        mainEntityOfPage: url,
         image: store.img,
-        author: { '@id': `${SITE_URL}/#organization` },
+        inLanguage: 'en-IN',
+        datePublished: '2026-12-06',
+        dateModified: '2026-12-08',
+        author: { '@id': `${SITE_URL}/#org` },
+        publisher: { '@id': `${SITE_URL}/#org` },
       },
       {
         '@type': 'BreadcrumbList',

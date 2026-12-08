@@ -4,7 +4,7 @@ import { storesData } from '../data/stores';
 import { blogPosts } from '../data/blog';
 
 // Deterministic update date so builds stay reproducible without fake "now" timestamps.
-const SITE_UPDATED = '2026-12-06';
+const SITE_UPDATED = '2026-12-08';
 
 export default function sitemap() {
   return [

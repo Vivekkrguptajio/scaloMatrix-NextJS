@@ -131,7 +131,7 @@ export default function PricingPage() {
       <div className="mt-12 flex flex-wrap gap-3">
         <Link href="/#services" className="btn-primary">Book a free audit <span aria-hidden="true">→</span></Link>
         <Link href="/work" className="btn-ghost">See our work</Link>
-        <Link href="/answers" className="btn-ghost">Read 100 Shopify answers</Link>
+        <Link href="/answers" className="btn-ghost">Read 700 Shopify answers</Link>
       </div>
     </SiteShell>
   );

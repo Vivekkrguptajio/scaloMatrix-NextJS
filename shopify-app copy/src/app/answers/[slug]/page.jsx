@@ -60,8 +60,14 @@ export default async function AnswerDetailPage({ params }) {
         mainEntityOfPage: url,
         articleSection: topic.title,
         inLanguage: 'en-IN',
-        author: { '@type': 'Organization', name: 'scaloMATRIX', url: SITE_URL },
-        publisher: { '@type': 'Organization', name: 'scaloMATRIX', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon.png` } },
+        datePublished: '2026-12-06',
+        dateModified: '2026-12-08',
+        author: { '@id': `${SITE_URL}/#org` },
+        publisher: { '@id': `${SITE_URL}/#org` },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '.short-answer-box'],
+        },
       },
       {
         '@type': 'FAQPage',
@@ -103,7 +109,7 @@ export default async function AnswerDetailPage({ params }) {
                 </h1>
 
                 {/* Short answer */}
-                <div className="mt-8 border border-line border-l-[3px] border-l-brand bg-paper p-6 md:p-7 shadow-[8px_8px_0_0_var(--color-line)] max-w-[820px]">
+                <div className="short-answer-box mt-8 border border-line border-l-[3px] border-l-brand bg-paper p-6 md:p-7 shadow-[8px_8px_0_0_var(--color-line)] max-w-[820px]">
                   <p className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-brand mb-3">Short answer</p>
                   <p className="text-[17px] md:text-[19px] leading-[1.6] text-ink">{item.a}</p>
                 </div>
