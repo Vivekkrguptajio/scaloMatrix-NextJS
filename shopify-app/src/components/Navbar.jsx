@@ -135,8 +135,8 @@ export default function Navbar() {
       const mainEl = document.querySelector('main');
       if (!mainEl) return;
       const mainBottom = mainEl.getBoundingClientRect().bottom;
-      // If the white main section has scrolled above the navbar height (~80px)
-      setIsDark(mainBottom <= 80);
+      // If the white main section has scrolled above the navbar height (~112px)
+      setIsDark(mainBottom <= 112);
       ticking = false;
     };
 
@@ -193,6 +193,44 @@ export default function Navbar() {
             : 'bg-paper/70 border-line'
         }`}
       >
+        {/* Top Announcement Bar: Phone & Email */}
+        <div
+          className={`w-full flex items-center justify-center md:justify-between gap-3 px-[10px] sm:px-[24px] py-[6px] text-[11px] sm:text-[12px] leading-[18px] border-b transition-colors duration-300 ${
+            isDark
+              ? 'bg-white/[0.06] border-white/10 text-white/90'
+              : 'bg-[#141210] border-white/10 text-white/90'
+          }`}
+        >
+          <span className="hidden md:inline-flex items-center gap-2 font-mono text-[10.5px] tracking-[0.12em] uppercase text-white/75">
+            <span className="w-1.5 h-1.5 bg-[#FD5800] rounded-full" aria-hidden="true" />
+            Shopify Website Design &amp; CRO Agency · Delhi
+          </span>
+
+          <div className="flex items-center justify-center flex-wrap gap-x-3 sm:gap-x-5 gap-y-0.5 font-medium">
+            <a
+              href="tel:+919217728977"
+              className="inline-flex items-center gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
+            >
+              <svg className="w-3.5 h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <span>+91 92177 28977</span>
+            </a>
+
+            <span className="text-white/25" aria-hidden="true">|</span>
+
+            <a
+              href="mailto:info@krafficgroup.com"
+              className="inline-flex items-center gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
+            >
+              <svg className="w-3.5 h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span>info@krafficgroup.com</span>
+            </a>
+          </div>
+        </div>
+
         {/* Main Navbar Row */}
         <div className="w-full flex items-center justify-between py-[12.5px] px-[10px] sm:px-[24px]">
         {/* Logo */}
@@ -295,7 +333,7 @@ export default function Navbar() {
       >
         <div className="absolute -top-24 -right-24 w-[272px] h-[272px] bg-brand/[0.12] blur-3xl pointer-events-none" />
 
-        <div data-lenis-prevent className="relative h-full flex flex-col px-6 pt-28 pb-8 overflow-y-auto">
+        <div data-lenis-prevent className="relative h-full flex flex-col px-6 pt-36 pb-8 overflow-y-auto">
           <p className="eyebrow mb-4">Menu</p>
 
           <nav className="flex flex-col">

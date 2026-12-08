@@ -292,7 +292,7 @@ const ServicesAndPricing = () => {
 
   if (!SHOW_PRICING) {
     return (
-      <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-16">
+      <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-28">
         <span className="eyebrow">Book a call</span>
 
         <div className="container-x">
@@ -327,7 +327,7 @@ const ServicesAndPricing = () => {
   }
 
   return (
-    <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-16">
+    <section id="services" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-28">
       {/* Tab sits outside the animated block so it pins to the section's corner */}
       <span className="eyebrow">Services &amp; pricing</span>
 

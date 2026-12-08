@@ -89,7 +89,7 @@ export default async function AnswerDetailPage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <Navbar />
 
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[66px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
         <section className="relative">
           <span className="eyebrow">Answer</span>
           <div className="container-x pt-12 md:pt-16 pb-16 md:pb-24">

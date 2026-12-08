@@ -66,7 +66,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="flex flex-col pt-[84px] md:pt-[11.5rem] pb-12 md:pb-20 bg-cream relative overflow-hidden"
+      className="flex flex-col pt-[112px] md:pt-[12.5rem] pb-12 md:pb-20 bg-cream relative overflow-hidden"
     >
 
       <div className="container-x relative z-10">

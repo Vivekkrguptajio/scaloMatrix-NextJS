@@ -93,7 +93,7 @@ function OrdersCompare() {
 
   return (
     <div ref={wrapRef} className="sm:hidden" style={{ height: '150vh' }}>
-      <div className="sticky top-[84px] bg-paper border border-ink">
+      <div className="sticky top-[112px] bg-paper border border-ink">
         {/* header: flips from Store A to Store B while you scroll, with a progress line under it */}
         <div className="relative px-4 py-3 border-b border-ink flex items-center justify-between">
           <div>

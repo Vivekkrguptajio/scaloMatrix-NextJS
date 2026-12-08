@@ -7,7 +7,7 @@ export default function SiteShell({ tab, children }) {
   return (
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
       <Navbar />
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[66px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
         <section className="relative">
           <span className="eyebrow">{tab}</span>
           <div className="container-x pt-12 md:pt-16 pb-16 md:pb-24">{children}</div>

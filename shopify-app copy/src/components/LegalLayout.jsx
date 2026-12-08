@@ -16,13 +16,13 @@ export default function LegalLayout({ title, intro, current, sections, updated =
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
       <Navbar />
 
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[66px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
         <section className="relative">
           <span className="eyebrow">Policies</span>
 
           <div className="container-x pt-14 md:pt-20 pb-16 md:pb-24 grid lg:grid-cols-[240px_1fr] gap-10 lg:gap-16">
             {/* Side nav */}
-            <aside className="lg:sticky lg:top-24 h-fit">
+            <aside className="lg:sticky lg:top-28 h-fit">
               <p className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-muted mb-4">Documents</p>
               <nav className="flex lg:flex-col gap-2 flex-wrap">
                 {docs.map((d) => (
@@ -49,7 +49,7 @@ export default function LegalLayout({ title, intro, current, sections, updated =
 
               <div className="divide-y divide-line border-t border-line">
                 {sections.map((s, i) => (
-                  <section key={s.title} id={`s${i + 1}`} className="py-8 grid md:grid-cols-[56px_1fr] gap-x-4 gap-y-2 scroll-mt-24">
+                  <section key={s.title} id={`s${i + 1}`} className="py-8 grid md:grid-cols-[56px_1fr] gap-x-4 gap-y-2 scroll-mt-28">
                     <span className="font-mono text-xs text-brand-text pt-2">{String(i + 1).padStart(2, '0')}</span>
                     <div>
                       <h2 className="h-display !font-medium text-[22px] md:text-[26px] !leading-[1.25] !tracking-[-0.02em] mb-3">{s.title}</h2>

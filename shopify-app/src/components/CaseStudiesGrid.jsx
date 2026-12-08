@@ -256,7 +256,7 @@ const CaseStudiesGrid = () => {
   );
 
   return (
-    <section id="case-studies" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-16">
+    <section id="case-studies" className="relative w-full py-16 md:py-24 bg-cream font-sans scroll-mt-28">
       <div className="container-x flex flex-col">
 
         {/* Header */}
