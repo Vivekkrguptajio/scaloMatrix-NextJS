@@ -171,13 +171,13 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
         <div className="text-[15px] text-muted mb-2 font-medium">
           {step === 1 ? 'Step 1 of 2 · Your details' : 'Step 2 of 2 · Business details'}
         </div>
-        <h2 className="text-[20px] sm:text-[21px] font-bold text-ink leading-tight tracking-tight">
+        <h2 className="text-[20px] sm:text-[21px] font-medium text-ink leading-tight tracking-tight">
           {step === 1 ? 'Book a free 30-min brand call' : 'Almost there! Tell us about your brand'}
         </h2>
           </>
         )}
         {status === 'success' && (
-          <div className="text-[15px] text-brand-text mb-1 font-semibold">Request received</div>
+          <div className="text-[15px] text-brand-text mb-1 font-medium">Request received</div>
         )}
         {status !== 'success' && step !== 1 && (
           <p className="text-[14px] text-muted mt-1">
@@ -191,7 +191,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
           <div className="w-16 h-16 bg-brand-soft text-brand flex items-center justify-center mb-4">
             <FaCheckCircle className="w-8 h-8 text-brand" />
           </div>
-          <h3 className="h-display text-[22px] sm:text-[26px] font-semibold text-ink mb-2">
+          <h3 className="h-display text-[22px] sm:text-[26px] font-medium text-ink mb-2">
             Thank you, {formData.name.split(' ')[0]}!
           </h3>
           <p className="text-[14px] text-muted leading-relaxed mb-6 max-w-sm">
@@ -199,8 +199,8 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
           </p>
 
           <ol className="mb-6 w-full max-w-sm space-y-2 text-left text-[13.5px] text-ink">
-            <li className="flex gap-2.5"><span className="mt-[1px] flex h-5 w-5 shrink-0 items-center justify-center bg-brand-soft text-[11px] font-bold text-brand">1</span>We review your brand and launch plan with you.</li>
-            <li className="flex gap-2.5"><span className="mt-[1px] flex h-5 w-5 shrink-0 items-center justify-center bg-brand-soft text-[11px] font-bold text-brand">2</span>It is a free call, with no pitch on call one.</li>
+            <li className="flex gap-2.5"><span className="mt-[1px] flex h-5 w-5 shrink-0 items-center justify-center bg-brand-soft text-[11px] font-medium text-brand">1</span>We review your brand and launch plan with you.</li>
+            <li className="flex gap-2.5"><span className="mt-[1px] flex h-5 w-5 shrink-0 items-center justify-center bg-brand-soft text-[11px] font-medium text-brand">2</span>It is a free call, with no pitch on call one.</li>
           </ol>
 
           <a
@@ -228,7 +228,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                   href={whatsappDeepLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-2 flex items-center gap-2 font-semibold text-[#128C7E] underline underline-offset-2"
+                  className="mt-2 flex items-center gap-2 font-medium text-[#128C7E] underline underline-offset-2"
                 >
                   <FaWhatsapp className="h-4 w-4" /> Send these details on WhatsApp instead
                 </a>
@@ -260,7 +260,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                   Phone number <span className="text-brand">*</span>
                 </label>
                 <div className="flex gap-2.5">
-                  <div className="w-[72px] shrink-0 flex items-center justify-center bg-cream border border-line text-[15px] font-semibold text-ink select-none">
+                  <div className="w-[72px] shrink-0 flex items-center justify-center bg-cream border border-line text-[15px] font-medium text-ink select-none">
                     +91
                   </div>
                   <input
@@ -312,7 +312,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                         onClick={() => handleSelect('gstStatus', opt)}
                         className={`py-2 px-5 text-[14px] text-center border transition-all ${
                           isSelected
-                            ? 'bg-ink text-paper border-ink font-semibold'
+                            ? 'bg-ink text-paper border-ink font-medium'
                             : 'bg-paper text-ink border-line hover:border-ink'
                         }`}
                       >
@@ -384,7 +384,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                         onClick={() => handleSelect('monthlyRevenue', band)}
                         className={`py-1.5 px-1 text-[13px] text-center border transition-all ${
                           isSelected
-                            ? 'bg-brand text-white border-brand font-semibold shadow-[0_2px_8px_rgba(253,88,0,0.25)]'
+                            ? 'bg-brand text-white border-brand font-medium shadow-[0_2px_8px_rgba(253,88,0,0.25)]'
                             : 'bg-cream text-ink border-line hover:border-brand/40 hover:bg-paper'
                         }`}
                       >

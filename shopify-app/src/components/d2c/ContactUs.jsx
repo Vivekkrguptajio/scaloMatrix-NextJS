@@ -8,9 +8,9 @@ import HeroLeadForm from './HeroLeadForm';
 // visitors who read all the way down.
 export default function ContactUs() {
   const rows = [
-    { icon: FaPhoneAlt, label: 'Call / WhatsApp', node: <a href="tel:+919217728977" className="text-base sm:text-lg font-semibold text-ink hover:text-[#FD5800] transition-colors">+91 92177 28977</a> },
-    { icon: FaEnvelope, label: 'Email Support', node: <a href="mailto:info@krafficgroup.com" className="text-base sm:text-lg font-semibold text-ink hover:text-[#FD5800] transition-colors">info@krafficgroup.com</a> },
-    { icon: FaMapMarkerAlt, label: 'Headquarters', node: <p className="text-sm font-semibold text-ink">Patel Nagar, Delhi - 110008</p> },
+    { icon: FaPhoneAlt, label: 'Call / WhatsApp', node: <a href="tel:+919217728977" className="text-base sm:text-lg font-medium text-ink hover:text-[#FD5800] transition-colors">+91 92177 28977</a> },
+    { icon: FaEnvelope, label: 'Email Support', node: <a href="mailto:info@krafficgroup.com" className="text-base sm:text-lg font-medium text-ink hover:text-[#FD5800] transition-colors">info@krafficgroup.com</a> },
+    { icon: FaMapMarkerAlt, label: 'Headquarters', node: <p className="text-sm font-medium text-ink">Patel Nagar, Delhi - 110008</p> },
   ];
 
   return (
@@ -23,7 +23,7 @@ export default function ContactUs() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           {/* Left: header + contact details */}
           <div>
-            <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+            <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
               Get in touch
             </p>
             <h2

@@ -19,7 +19,7 @@ export default function FounderSection() {
       <div className="container-x">
         {/* Header (same pattern as OurModel / FirstNinetyDays) */}
         <div className="mb-6 sm:mb-10">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             Why we built scaloMATRIX
           </p>
           <h2
@@ -49,14 +49,14 @@ export default function FounderSection() {
               <div className="flex flex-wrap items-center gap-2 border-t border-line pt-4 sm:gap-2.5 sm:pt-6">
                 <a
                   href="tel:+919217728977"
-                  className="inline-flex items-center gap-2 border border-line bg-cream px-4 py-2.5 text-[13px] font-semibold text-ink transition-colors hover:border-ink"
+                  className="inline-flex items-center gap-2 border border-line bg-cream px-4 py-2.5 text-[13px] font-medium text-ink transition-colors hover:border-ink"
                 >
                   <FaPhoneAlt className="h-3 w-3 text-brand" />
                   +91 92177 28977
                 </a>
                 <a
                   href="mailto:info@krafficgroup.com"
-                  className="hidden sm:inline-flex items-center gap-2 border border-line bg-cream px-4 py-2.5 text-[13px] font-semibold text-ink transition-colors hover:border-ink"
+                  className="hidden sm:inline-flex items-center gap-2 border border-line bg-cream px-4 py-2.5 text-[13px] font-medium text-ink transition-colors hover:border-ink"
                 >
                   <FaEnvelope className="h-3 w-3 text-brand" />
                   info@krafficgroup.com
@@ -81,7 +81,7 @@ export default function FounderSection() {
                 <span className="mb-2.5 sm:mb-4 flex h-9 w-9 sm:h-11 sm:w-11 items-center justify-center bg-brand-soft">
                   <Icon className="h-[18px] w-[18px] text-brand" />
                 </span>
-                <h3 className="text-[13.5px] sm:text-[18px] font-bold leading-tight sm:leading-snug text-ink">{title}</h3>
+                <h3 className="text-[13.5px] sm:text-[18px] font-medium leading-tight sm:leading-snug text-ink">{title}</h3>
                 <p className="mt-1 sm:mt-1.5 text-[11.5px] sm:text-[14px] leading-snug sm:leading-relaxed text-muted">{text}</p>
               </li>
             ))}

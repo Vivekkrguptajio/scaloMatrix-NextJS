@@ -21,7 +21,7 @@ export default function Hero() {
           <div className="flex-1 w-full lg:max-w-[490px] xl:max-w-[530px] text-center lg:text-left">
             {/* Eyebrow Badge */}
             <div className="flex items-center justify-center lg:justify-start gap-2 mb-5 sm:mb-6 hero-animate-1">
-              <span className="inline-flex items-center gap-2 bg-brand-soft text-brand-text text-[9.5px] sm:text-[12px] font-semibold tracking-[0.06em] sm:tracking-[0.08em] uppercase px-2.5 py-1 sm:px-3.5 sm:py-1.5 font-mono border border-brand/20">
+              <span className="inline-flex items-center gap-2 bg-brand-soft text-brand-text text-[9.5px] sm:text-[12px] font-medium tracking-[0.06em] sm:tracking-[0.08em] uppercase px-2.5 py-1 sm:px-3.5 sm:py-1.5 font-mono border border-brand/20">
                 <span className="w-1.5 h-1.5 bg-brand animate-pulse" />
                 Full-stack D2C partner for Indian sellers
               </span>

@@ -21,7 +21,7 @@ export default function BenefitsStrip() {
               <span className="font-display text-[20px] sm:text-[26px] font-medium leading-tight tracking-tight">
                 {item.value}
               </span>
-              <span className="mt-1.5 sm:mt-2 text-[13px] sm:text-[15px] leading-snug font-semibold">
+              <span className="mt-1.5 sm:mt-2 text-[13px] sm:text-[15px] leading-snug font-medium">
                 {item.label}
               </span>
               <span className="mt-1 text-[11.5px] sm:text-[13px] leading-snug text-muted transition-colors duration-300 group-hover:text-white/85">

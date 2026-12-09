@@ -39,7 +39,7 @@ export default function FirstNinetyDays() {
       <div className="container-x">
         {/* Header (same pattern as OurModel / WhatsIncluded) */}
         <div className="mb-8 sm:mb-10">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             How it works
           </p>
           <h2
@@ -61,7 +61,7 @@ export default function FirstNinetyDays() {
               <span
                 className={`h-4 w-4 border-[3px] border-brand ${i === 0 ? 'bg-brand' : 'bg-paper'}`}
               />
-              <span className="mt-3 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
+              <span className="mt-3 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-brand">
                 {p.when}
               </span>
             </div>
@@ -86,13 +86,13 @@ export default function FirstNinetyDays() {
                 className={`absolute -left-7 top-[18px] h-4 w-4 border-[3px] border-brand sm:hidden ${i === 0 ? 'bg-brand' : 'bg-paper'}`}
               />
               {/* Phase label shown inside the card on phones/tablets (timeline is desktop only) */}
-              <span className="mb-3 inline-flex w-fit items-center gap-2 bg-brand-soft px-3 py-1 font-mono text-[10.5px] font-semibold uppercase tracking-[0.14em] text-brand lg:hidden">
+              <span className="mb-3 inline-flex w-fit items-center gap-2 bg-brand-soft px-3 py-1 font-mono text-[10.5px] font-medium uppercase tracking-[0.14em] text-brand lg:hidden">
                 <span className="text-ink/60">0{i + 1}</span> {p.when}
               </span>
 
-              <h3 className="text-[19px] sm:text-[21px] font-bold leading-snug tracking-tight text-ink">{p.title}</h3>
+              <h3 className="text-[19px] sm:text-[21px] font-medium leading-snug tracking-tight text-ink">{p.title}</h3>
 
-              <p className="mt-4 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink">
+              <p className="mt-4 flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-ink">
                 <FaCheckCircle className="h-4 w-4 text-brand" /> We do
               </p>
               <ul className="mt-2.5 space-y-2">
@@ -107,7 +107,7 @@ export default function FirstNinetyDays() {
               {/* "You do" pinned to the bottom so all cards line up */}
               <div className="mt-auto pt-5">
                 <div className="border-t border-line pt-4">
-                  <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">
+                  <p className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-muted">
                     <FaUserCircle className="h-4 w-4 text-muted" /> You do
                   </p>
                   <p className="mt-2 text-[14px] leading-snug text-ink">{p.youDo}</p>
@@ -123,7 +123,7 @@ export default function FirstNinetyDays() {
             <span className="flex h-11 w-11 shrink-0 items-center justify-center bg-brand-soft">
               <FaBoxOpen className="h-5 w-5 text-brand" />
             </span>
-            <p className="text-[15px] sm:text-[17px] font-bold leading-snug text-ink">
+            <p className="text-[15px] sm:text-[17px] font-medium leading-snug text-ink">
               Your only job: <span className="font-medium text-muted">keep the product ready and hand it to the courier.</span>
             </p>
           </div>

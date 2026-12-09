@@ -26,11 +26,11 @@ function CompactBill() {
   return (
     <div className="overflow-hidden border border-line bg-paper lg:hidden">
       <div className="grid grid-cols-2">
-        <p className="px-3.5 py-3 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">Agency</p>
-        <p className="bg-brand px-3.5 py-3 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-white">scaloMATRIX</p>
+        <p className="px-3.5 py-3 font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Agency</p>
+        <p className="bg-brand px-3.5 py-3 font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-white">scaloMATRIX</p>
       </div>
       {rows.map(([label, agency, scalo], i) => {
-        const valueCls = i === rows.length - 1 ? 'font-display text-[18px] font-bold leading-tight' : 'text-[13px] font-semibold leading-snug';
+        const valueCls = i === rows.length - 1 ? 'font-display text-[18px] font-medium leading-tight' : 'text-[13px] font-medium leading-snug';
         return (
           <div key={label} className="grid grid-cols-2">
             <div className="border-t border-line/70 px-3.5 py-2.5">
@@ -52,7 +52,7 @@ function CompactBill() {
 function CostCard({ title, rows, featured = false }) {
   return (
     <article className={`flex h-full flex-col border p-5 sm:p-6 lg:p-7 ${featured ? 'border-brand bg-brand' : 'border-line bg-paper'}`}>
-      <h3 className={`mb-4 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] ${featured ? 'text-white/85' : 'text-muted'}`}>
+      <h3 className={`mb-4 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.16em] ${featured ? 'text-white/85' : 'text-muted'}`}>
         {title}
       </h3>
 
@@ -60,13 +60,13 @@ function CostCard({ title, rows, featured = false }) {
         {rows.map(([label, value]) => (
           <div key={label} className={`grid grid-cols-1 gap-1.5 border-b py-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-5 ${featured ? 'border-white/25' : 'border-line/70'}`}>
             <dt className={`text-[13px] sm:text-[14px] ${featured ? 'text-white' : 'text-ink'}`}>{label}</dt>
-            <dd className={`text-[13px] sm:text-[14px] font-semibold md:max-w-[230px] md:text-right ${featured ? 'text-white' : 'text-ink'}`}>{value}</dd>
+            <dd className={`text-[13px] sm:text-[14px] font-medium md:max-w-[230px] md:text-right ${featured ? 'text-white' : 'text-ink'}`}>{value}</dd>
           </div>
         ))}
 
         <div className="mt-auto grid grid-cols-1 gap-1.5 pt-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-baseline md:gap-5">
-          <dt className={`text-[13px] sm:text-[14px] font-semibold ${featured ? 'text-white' : 'text-ink'}`}>Before your first order</dt>
-          <dd className={`font-display text-[23px] sm:text-[26px] font-bold leading-tight tracking-tight ${featured ? 'text-white md:text-right' : 'text-ink md:text-right'}`}>
+          <dt className={`text-[13px] sm:text-[14px] font-medium ${featured ? 'text-white' : 'text-ink'}`}>Before your first order</dt>
+          <dd className={`font-display text-[23px] sm:text-[26px] font-medium leading-tight tracking-tight ${featured ? 'text-white md:text-right' : 'text-ink md:text-right'}`}>
             {featured ? 'Just the setup fee' : '₹1 lakh+'}
           </dd>
         </div>
@@ -80,7 +80,7 @@ export default function BrandLaunchBill() {
     <section id="brand-launch-bill" aria-labelledby="brand-launch-bill-title" className="relative w-full border-b border-line bg-cream py-12 md:py-24">
       <div className="container-x">
         <div className="mb-7 sm:mb-9">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             The brand launch bill
           </p>
           <h2 id="brand-launch-bill-title" className="h-display h-section text-ink">

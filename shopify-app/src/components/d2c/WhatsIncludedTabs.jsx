@@ -137,7 +137,7 @@ function PhoneFrame({ children }) {
 function StoreHeader({ right }) {
   return (
     <div className="flex items-center justify-between border-b border-line px-3.5 py-2.5">
-      <span className="text-[12.5px] font-bold text-brand">Your Brand</span>
+      <span className="text-[12.5px] font-medium text-brand">Your Brand</span>
       {right ?? <FaShoppingBag className="h-3.5 w-3.5 text-ink" />}
     </div>
   );
@@ -149,7 +149,7 @@ function WebsiteScreen() {
     <PhoneFrame>
       <StoreHeader />
       <div className="px-3.5 py-3">
-        <p className="text-[12px] font-bold text-ink">Checkout</p>
+        <p className="text-[12px] font-medium text-ink">Checkout</p>
         <div className="mt-2 bg-cream p-2.5 text-[10px] leading-snug text-ink">
           <p><b>Priya S.</b> · +91 98xxx xxx21</p>
           <p className="text-muted">Malviya Nagar, Jaipur 302017</p>
@@ -167,7 +167,7 @@ function WebsiteScreen() {
             </div>
           ))}
         </div>
-        <div className="mt-3 bg-brand py-2 text-center text-[11px] font-semibold text-white">Pay ₹2,374</div>
+        <div className="mt-3 bg-brand py-2 text-center text-[11px] font-medium text-white">Pay ₹2,374</div>
       </div>
     </PhoneFrame>
   );
@@ -177,22 +177,22 @@ function AdsScreen() {
   return (
     <PhoneFrame>
       <div className="flex items-center gap-2 px-3 py-2.5">
-        <span className="flex h-6 w-6 items-center justify-center bg-brand text-[9px] font-bold text-white">YB</span>
+        <span className="flex h-6 w-6 items-center justify-center bg-brand text-[9px] font-medium text-white">YB</span>
         <div className="leading-tight">
-          <p className="text-[10.5px] font-bold text-ink">Your Brand</p>
+          <p className="text-[10.5px] font-medium text-ink">Your Brand</p>
           <p className="text-[9px] text-muted">Sponsored</p>
         </div>
       </div>
       <div className="flex aspect-square items-center justify-center bg-gradient-to-br from-brand-soft to-cream">
         <div className="text-center">
           <FaShoppingBag className="mx-auto h-9 w-9 text-brand" />
-          <p className="mt-2 text-[11px] font-bold text-ink">New collection</p>
+          <p className="mt-2 text-[11px] font-medium text-ink">New collection</p>
           <p className="text-[9.5px] text-muted">Free delivery · COD available</p>
         </div>
       </div>
       <div className="flex items-center justify-between border-b border-line px-3 py-2">
-        <span className="text-[10px] font-semibold text-ink">Shop the collection</span>
-        <span className="bg-brand px-2.5 py-1 text-[9.5px] font-semibold text-white">Shop now</span>
+        <span className="text-[10px] font-medium text-ink">Shop the collection</span>
+        <span className="bg-brand px-2.5 py-1 text-[9.5px] font-medium text-white">Shop now</span>
       </div>
       <div className="flex gap-3 px-3 py-2 text-ink">
         <FaRegHeart className="h-3.5 w-3.5" />
@@ -213,7 +213,7 @@ function ShippingScreen() {
     <PhoneFrame>
       <StoreHeader right={<FaTruck className="h-3.5 w-3.5 text-ink" />} />
       <div className="px-3.5 py-3">
-        <p className="text-[12px] font-bold text-ink">Order #1042</p>
+        <p className="text-[12px] font-medium text-ink">Order #1042</p>
         <p className="text-[10px] text-muted">Address verified ✓</p>
         <ol className="mt-3 space-y-3">
           {steps.map((s) => (
@@ -226,13 +226,13 @@ function ShippingScreen() {
                 {s.done && <FaCheck className="h-2 w-2" />}
               </span>
               <div className="leading-tight">
-                <p className="text-[10.5px] font-semibold text-ink">{s.label}</p>
+                <p className="text-[10.5px] font-medium text-ink">{s.label}</p>
                 <p className="text-[9.5px] text-muted">{s.note}</p>
               </div>
             </li>
           ))}
         </ol>
-        <div className="mt-3.5 border border-line py-2 text-center text-[10.5px] font-semibold text-ink">Track order</div>
+        <div className="mt-3.5 border border-line py-2 text-center text-[10.5px] font-medium text-ink">Track order</div>
       </div>
     </PhoneFrame>
   );
@@ -248,7 +248,7 @@ function GrowthScreen() {
     <PhoneFrame>
       <div className="flex items-center gap-2 border-b border-line px-3 py-2.5">
         <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
-        <span className="text-[11px] font-bold text-ink">Your Brand</span>
+        <span className="text-[11px] font-medium text-ink">Your Brand</span>
       </div>
       <div className="space-y-2 bg-cream px-2.5 py-3">
         {msgs.map((m) => (
@@ -275,16 +275,16 @@ function PaymentsScreen() {
       <StoreHeader right={<FaLock className="h-3.5 w-3.5 text-ink" />} />
       <div className="px-3.5 py-3">
         <p className="text-[10px] text-muted">Payments today</p>
-        <p className="text-[20px] font-bold leading-tight text-ink">₹4,772</p>
+        <p className="text-[20px] font-medium leading-tight text-ink">₹4,772</p>
         <div className="mt-3 space-y-1.5">
           {rows.map((r) => (
             <div key={r.method} className="flex items-center justify-between border border-line px-2.5 py-2">
               <div className="leading-tight">
-                <p className="text-[10.5px] font-semibold text-ink">{r.method}</p>
+                <p className="text-[10.5px] font-medium text-ink">{r.method}</p>
                 <p className="text-[9.5px] text-muted">{r.amount}</p>
               </div>
               <span
-                className={`px-2 py-0.5 text-[9px] font-semibold ${
+                className={`px-2 py-0.5 text-[9px] font-medium ${
                   r.done ? 'bg-brand-soft text-brand' : 'border border-line text-muted'
                 }`}
               >
@@ -314,7 +314,7 @@ function ExpertScreen() {
           <FaUserTie className="h-3.5 w-3.5" />
         </span>
         <div className="leading-tight">
-          <p className="text-[11.5px] font-bold text-ink">Your growth expert</p>
+          <p className="text-[11.5px] font-medium text-ink">Your growth expert</p>
           <p className="text-[9.5px] text-muted">Weekly report · Week 6</p>
         </div>
       </div>
@@ -322,12 +322,12 @@ function ExpertScreen() {
         <div className="grid grid-cols-3 gap-1.5">
           {stats.map((st) => (
             <div key={st.label} className="bg-cream px-2 py-2 text-center">
-              <p className="text-[13px] font-bold leading-tight text-ink">{st.value}</p>
+              <p className="text-[13px] font-medium leading-tight text-ink">{st.value}</p>
               <p className="text-[9px] text-muted">{st.label}</p>
             </div>
           ))}
         </div>
-        <p className="mt-3 text-[10px] font-semibold text-ink">What to do next</p>
+        <p className="mt-3 text-[10px] font-medium text-ink">What to do next</p>
         <ul className="mt-1.5 space-y-1.5 text-[10px] leading-snug text-ink">
           {['Put more budget on the best product', 'Keep 50 pieces of stock ready', 'Approve 2 new ads'].map((t) => (
             <li key={t} className="flex gap-2">
@@ -336,7 +336,7 @@ function ExpertScreen() {
             </li>
           ))}
         </ul>
-        <div className="mt-3 border border-line py-2 text-center text-[10.5px] font-semibold text-ink">Weekly call · Thu 6 pm</div>
+        <div className="mt-3 border border-line py-2 text-center text-[10.5px] font-medium text-ink">Weekly call · Thu 6 pm</div>
       </div>
     </PhoneFrame>
   );
@@ -415,7 +415,7 @@ function StoreShowcase() {
               idx === i ? 'border-ink bg-paper' : 'border-line bg-paper hover:border-ink'
             }`}
           >
-            <span className="block truncate text-[11.5px] font-bold leading-tight text-ink">{c.name}</span>
+            <span className="block truncate text-[11.5px] font-medium leading-tight text-ink">{c.name}</span>
           </button>
         ))}
       </div>
@@ -443,7 +443,7 @@ function DashboardShowcase() {
           <span className="h-2 w-2 bg-line" />
           <span className="h-2 w-2 bg-line" />
           <span className="ml-2 truncate bg-cream px-2.5 py-0.5 text-[10.5px] text-muted"><span className="hidden sm:inline">Real client dashboard · </span>Names hidden</span>
-          <a href={d.img} target="_blank" rel="noopener noreferrer" className="ml-auto shrink-0 text-[10.5px] font-semibold text-ink underline underline-offset-2 hover:text-brand">
+          <a href={d.img} target="_blank" rel="noopener noreferrer" className="ml-auto shrink-0 text-[10.5px] font-medium text-ink underline underline-offset-2 hover:text-brand">
             Zoom ↗
           </a>
         </div>
@@ -470,7 +470,7 @@ function DashboardShowcase() {
               idx === i ? 'border-ink bg-paper' : 'border-line bg-paper hover:border-ink'
             }`}
           >
-            <span className="block text-[11.5px] font-bold leading-tight text-ink">{c.label}</span>
+            <span className="block text-[11.5px] font-medium leading-tight text-ink">{c.label}</span>
             <span className="block text-[10px] leading-tight text-muted">{c.note}</span>
           </button>
         ))}
@@ -495,7 +495,7 @@ export default function WhatsIncludedTabs() {
       <div className="container-x">
         {/* Header (same pattern as OurModel / WhatsIncluded) */}
         <div className="mb-7 sm:mb-9">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             What&apos;s included
           </p>
           <h2
@@ -526,7 +526,7 @@ export default function WhatsIncludedTabs() {
                 aria-selected={selected}
                 aria-controls="wit-panel"
                 onClick={() => setActive(t.key)}
-                className={`shrink-0 whitespace-nowrap border px-5 py-2.5 text-[13.5px] font-semibold transition-colors ${
+                className={`shrink-0 whitespace-nowrap border px-5 py-2.5 text-[13.5px] font-medium transition-colors ${
                   selected ? 'border-brand bg-brand text-white' : 'border-line bg-paper text-ink hover:border-brand hover:bg-brand hover:text-white'
                 }`}
               >
@@ -545,7 +545,7 @@ export default function WhatsIncludedTabs() {
         >
           {/* Copy */}
           <div key={`copy-${tab.key}`} className="animate-[witFade_.35s_ease]">
-            <h3 className="text-[22px] sm:text-[28px] font-bold leading-tight tracking-tight text-ink">{tab.title}</h3>
+            <h3 className="text-[22px] sm:text-[28px] font-medium leading-tight tracking-tight text-ink">{tab.title}</h3>
             <p className="mt-3 text-[14px] sm:text-[15.5px] leading-relaxed text-muted">{tab.text}</p>
             <ul className="mt-5 space-y-3">
               {tab.bullets.map((b) => (
@@ -582,7 +582,7 @@ export default function WhatsIncludedTabs() {
                     <Icon className="h-3.5 w-3.5 text-brand" />
                   </span>
                   <div className="leading-tight">
-                    <p className="text-[13px] font-bold text-ink">{title}</p>
+                    <p className="text-[13px] font-medium text-ink">{title}</p>
                     <p className="mt-0.5 text-[11.5px] text-muted">{text}</p>
                   </div>
                 </div>

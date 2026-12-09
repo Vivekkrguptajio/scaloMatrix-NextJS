@@ -39,7 +39,7 @@ export default function IsThisForYou() {
       <div className="container-x">
         {/* Header */}
         <div className="mb-8 sm:mb-10">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             Is this for you?
           </p>
           <h2 className="h-display h-section text-ink">
@@ -63,23 +63,23 @@ export default function IsThisForYou() {
                   <Icon className="h-5 w-5 text-brand" />
                 </div>
 
-                <h3 className="text-[17px] sm:text-[18px] font-bold leading-snug text-ink">{seg.title}</h3>
+                <h3 className="text-[17px] sm:text-[18px] font-medium leading-snug text-ink">{seg.title}</h3>
                 <p className="mt-1 text-[13px] sm:text-[14px] leading-snug text-muted">{seg.subtitle}</p>
 
-                <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">Your challenge</p>
+                <p className="mt-5 text-[11px] font-medium uppercase tracking-[0.12em] text-muted">Your challenge</p>
                 <p className="mt-1.5 text-[14px] leading-relaxed text-ink">{seg.challenge}</p>
 
                 {/* Pushes the "helps" block to the bottom so all 4 cards line up */}
                 <div className="mt-auto pt-5">
                   <div className="border-t border-line pt-5">
-                    <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink">
+                    <p className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.12em] text-ink">
                       <FaCheckCircle className="h-4 w-4 text-brand" />
                       How scaloMATRIX helps
                     </p>
                     <ul className="mt-3 space-y-2.5">
                       {seg.helps.map((h) => (
                         <li key={h} className="flex items-start gap-2.5 text-[14px] leading-snug text-ink">
-                          <span className="mt-[1px] text-brand font-bold">✓</span>
+                          <span className="mt-[1px] text-brand font-medium">✓</span>
                           <span>{h}</span>
                         </li>
                       ))}

@@ -33,7 +33,7 @@ export default function LaunchRiskSection() {
               <span className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center bg-brand-soft">
                 <Icon className="h-4 w-4 text-brand" aria-hidden="true" />
               </span>
-              <span className="text-[12.5px] sm:text-[15px] font-semibold leading-tight sm:leading-snug text-ink">{title}</span>
+              <span className="text-[12.5px] sm:text-[15px] font-medium leading-tight sm:leading-snug text-ink">{title}</span>
             </li>
           ))}
         </ul>

@@ -17,7 +17,7 @@ export default function TrustBar() {
       <div className="container-x">
         <div className="flex flex-col items-center justify-between gap-6 lg:flex-row">
           <div className="text-center lg:w-[38%] lg:text-left">
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-text mb-1">
+            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-brand-text mb-1">
               Verified Infrastructure
             </p>
             <p className="text-[13px] text-muted">
@@ -38,7 +38,7 @@ export default function TrustBar() {
                     className="h-9 w-9 object-contain"
                   />
                 </div>
-                <span className="min-h-[17px] text-[11px] font-semibold leading-tight text-ink sm:text-[12px]">{partner.name}</span>
+                <span className="min-h-[17px] text-[11px] font-medium leading-tight text-ink sm:text-[12px]">{partner.name}</span>
                 <span className="text-[9px] font-mono leading-tight text-muted/80 sm:text-[10px]">{partner.badge}</span>
               </div>
             ))}

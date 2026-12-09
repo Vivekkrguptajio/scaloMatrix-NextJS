@@ -185,7 +185,7 @@ export default function Navbar() {
 
   return (
     <>
-    <header className={`fixed left-[var(--m)] right-[var(--m)] z-50 flex justify-center transition-[opacity,transform] duration-300 ease-out top-0 ${hidden && !mobileMenu ? '-translate-y-[140%] lg:translate-y-0' : 'translate-y-0'}`}>
+    <header className={`fixed left-[var(--m)] right-[var(--m)] z-50 flex justify-center transition-[opacity,transform] duration-300 ease-out top-0 translate-y-0`}>
       <nav
         ref={navRef}
         className={`relative z-10 w-full flex flex-col transition-all duration-300 backdrop-blur-md backdrop-saturate-200 border-b ${
@@ -196,7 +196,7 @@ export default function Navbar() {
       >
         {/* Top Announcement Bar: Phone & Email */}
         <div
-          className={`w-full flex items-center justify-center md:justify-between gap-3 px-[10px] sm:px-[24px] py-[6px] text-[11px] sm:text-[12px] leading-[18px] border-b transition-colors duration-300 ${
+          className={`w-full flex items-center justify-end md:justify-between gap-3 px-[10px] sm:px-[24px] py-[6px] text-[10.5px] sm:text-[12px] leading-[18px] border-b transition-colors duration-300 ${
             isDark
               ? 'bg-white/[0.06] border-white/10 text-white/90'
               : 'bg-[#141210] border-white/10 text-white/90'
@@ -207,7 +207,7 @@ export default function Navbar() {
             Shopify Website Design &amp; CRO Agency · Delhi
           </span>
 
-          <div className="flex items-center justify-center flex-wrap gap-x-3 sm:gap-x-5 gap-y-0.5 font-medium">
+          <div className="flex items-center justify-end flex-nowrap gap-x-2 sm:gap-x-5 font-medium">
             <a
               href="tel:+919217728977"
               className="inline-flex items-center gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
@@ -233,7 +233,7 @@ export default function Navbar() {
         </div>
 
         {/* Main Navbar Row */}
-        <div className="w-full flex items-center justify-between py-[12.5px] px-[10px] sm:px-[24px]">
+        <div className={`w-full flex items-center justify-between px-[10px] sm:px-[24px] transition-[max-height,opacity,padding] duration-300 ease-out ${hidden && !mobileMenu ? 'max-lg:max-h-0 max-lg:py-0 max-lg:opacity-0 max-lg:overflow-hidden max-lg:pointer-events-none py-[12.5px]' : 'max-lg:max-h-[80px] py-[12.5px]'}`}>
         {/* Logo */}
         <motion.a 
           href="/"

@@ -56,7 +56,7 @@ export default function OurModel() {
     >
       <div className="container-x">
         <div className="mb-6 sm:mb-7">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             Our model
           </p>
           <h2
@@ -81,13 +81,13 @@ export default function OurModel() {
               <div className="mb-2 flex items-center gap-3">
                 <span
                   aria-hidden="true"
-                  className={`flex h-8 w-8 shrink-0 items-center justify-center font-mono text-[12px] font-bold transition-colors duration-300 ${
+                  className={`flex h-8 w-8 shrink-0 items-center justify-center font-mono text-[12px] font-medium transition-colors duration-300 ${
                     step.featured ? 'bg-brand text-white' : 'bg-brand-soft text-brand'
                   } ${on ? 'max-md:!bg-white max-md:!text-brand' : 'max-md:!bg-brand-soft max-md:!text-brand'}`}
                 >
                   {i + 1}
                 </span>
-                <h3 className={`text-[16px] sm:text-[18px] font-bold leading-snug text-ink transition-colors duration-300 ${on ? 'max-md:!text-white' : ''}`}>{step.title}</h3>
+                <h3 className={`text-[16px] sm:text-[18px] font-medium leading-snug text-ink transition-colors duration-300 ${on ? 'max-md:!text-white' : ''}`}>{step.title}</h3>
               </div>
               <p className={`text-[13px] sm:text-[14px] leading-relaxed text-muted transition-colors duration-300 ${on ? 'max-md:!text-white/90' : ''}`}>
                 {step.description}
@@ -98,7 +98,7 @@ export default function OurModel() {
         </ol>
 
         <div className="mt-1 flex flex-col items-start gap-3 border border-line bg-cream p-4 sm:mt-3 sm:gap-4 sm:p-6 lg:mt-5 lg:flex-row lg:items-center lg:justify-between">
-          <p className="h-display !font-semibold text-[clamp(17px,1.8vw,24px)] leading-[1.15] tracking-tight text-ink">
+          <p className="h-display !font-medium text-[clamp(17px,1.8vw,24px)] leading-[1.15] tracking-tight text-ink">
             If you don&apos;t sell, we don&apos;t earn.{' '}
             <span className="text-brand">We only win when you win.</span>
           </p>

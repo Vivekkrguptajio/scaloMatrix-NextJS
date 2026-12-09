@@ -36,7 +36,7 @@ export default function FaqAskBox() {
   if (status === 'sent') {
     return (
       <div className="mt-8 p-5 sm:p-6 bg-cream border border-line text-center">
-        <p className="text-[15px] font-semibold text-ink">Thanks! We got your question.</p>
+        <p className="text-[15px] font-medium text-ink">Thanks! We got your question.</p>
         <p className="mt-1 text-[13.5px] text-muted">For a faster reply, book a free call or message us on WhatsApp.</p>
       </div>
     );

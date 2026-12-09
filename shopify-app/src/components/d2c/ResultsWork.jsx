@@ -45,7 +45,7 @@ export default function ResultsWork() {
       <div className="container-x">
         {/* Header */}
         <div className="mb-8 sm:mb-10">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             Our work
           </p>
           <h2
@@ -91,7 +91,7 @@ export default function ResultsWork() {
                 {/* Content */}
                 <div className="p-5">
                   <div className="mb-3 flex items-center justify-between">
-                    <h3 className="text-[17px] sm:text-[18px] font-bold leading-snug text-ink transition-colors group-hover:text-brand">
+                    <h3 className="text-[17px] sm:text-[18px] font-medium leading-snug text-ink transition-colors group-hover:text-brand">
                       {client.name}
                     </h3>
                     {client.url && (
@@ -110,12 +110,12 @@ export default function ResultsWork() {
                   <div className="flex items-center gap-6 border-t border-line/60 pt-3">
                     <div>
                       <p className="font-mono text-[10px] uppercase tracking-wider text-muted">Revenue Growth</p>
-                      <p className="font-display text-[17px] font-bold text-brand">{client.revenue}</p>
+                      <p className="font-display text-[17px] font-medium text-brand">{client.revenue}</p>
                     </div>
                     {client.aov && (
                       <div>
                         <p className="font-mono text-[10px] uppercase tracking-wider text-muted">AOV Lift</p>
-                        <p className="font-display text-[17px] font-bold text-ink">{client.aov}</p>
+                        <p className="font-display text-[17px] font-medium text-ink">{client.aov}</p>
                       </div>
                     )}
                   </div>
@@ -142,7 +142,7 @@ export default function ResultsWork() {
 
         {/* Bottom CTA */}
         <div className="mt-6 flex flex-col gap-4 border border-line bg-paper p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
-          <p className="text-[15px] sm:text-[17px] font-bold leading-snug text-ink">
+          <p className="text-[15px] sm:text-[17px] font-medium leading-snug text-ink">
             Want to see how your product would look as a brand?
           </p>
           <a

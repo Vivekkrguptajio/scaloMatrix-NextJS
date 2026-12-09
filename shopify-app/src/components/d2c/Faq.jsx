@@ -19,7 +19,7 @@ export default function Faq() {
       <div className="container-x">
         {/* Header (same pattern as OurModel / FirstNinetyDays) */}
         <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
-          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <p className="mb-2 font-mono text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-ink">
             FAQs
           </p>
           <h2 id="faq-title" className="h-display h-section text-ink">
