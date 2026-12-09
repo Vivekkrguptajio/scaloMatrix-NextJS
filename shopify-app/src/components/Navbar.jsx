@@ -196,7 +196,7 @@ export default function Navbar() {
       >
         {/* Top Announcement Bar: Phone & Email */}
         <div
-          className={`w-full flex items-center justify-end md:justify-between gap-3 px-[10px] sm:px-[24px] py-[6px] text-[10.5px] sm:text-[12px] leading-[18px] border-b transition-colors duration-300 ${
+          className={`w-full flex items-center justify-between gap-2 px-[10px] sm:px-[24px] py-[6px] text-[10px] min-[400px]:text-[10.5px] sm:text-[12px] leading-[18px] border-b transition-colors duration-300 ${
             isDark
               ? 'bg-white/[0.06] border-white/10 text-white/90'
               : 'bg-[#141210] border-white/10 text-white/90'
@@ -207,12 +207,12 @@ export default function Navbar() {
             Shopify Website Design &amp; CRO Agency · Delhi
           </span>
 
-          <div className="flex items-center justify-end flex-nowrap gap-x-2 sm:gap-x-5 font-medium">
+          <div className="flex items-center justify-start md:justify-end flex-nowrap gap-x-1.5 sm:gap-x-5 font-medium min-w-0">
             <a
               href="tel:+919217728977"
-              className="inline-flex items-center gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1 sm:gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
             >
-              <svg className="w-3.5 h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <svg className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
               <span>+91 92177 28977</span>
@@ -222,14 +222,23 @@ export default function Navbar() {
 
             <a
               href="mailto:info@krafficgroup.com"
-              className="inline-flex items-center gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1 sm:gap-1.5 text-white hover:text-[#FD5800] transition-colors whitespace-nowrap"
             >
-              <svg className="w-3.5 h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+              <svg className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#FD5800] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
               <span>info@krafficgroup.com</span>
             </a>
           </div>
+
+          {/* Phone only: quick link to the D2C Launch page, on the right */}
+          <a
+            href="/d2c-brand-launch"
+            className="md:hidden inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-white"
+          >
+            <span className="nav-shine">D2C Launch</span>
+            <span className="nav-new-badge" aria-hidden="true">New</span>
+          </a>
         </div>
 
         {/* Main Navbar Row */}
