@@ -1,9 +1,11 @@
 import { SITE_URL } from '../../utils/site';
 import { plans, comparison } from '../../data/pricing';
 import { faqs } from '../../data/faq';
+import { faqs as d2cFaqs } from '../../data/d2c/faq';
 import { storesData } from '../../data/stores';
 import { blogPosts } from '../../data/blog';
 import { topics, allAnswers } from '../../utils/answers';
+import { d2cTopics, allD2CAnswers } from '../../utils/d2cAnswers';
 
 export const dynamic = 'force-static';
 
@@ -19,6 +21,14 @@ export function GET() {
     'Service Areas: India, United States, United Arab Emirates',
     'Accepted Currencies: INR, USD',
     '',
+    '---',
+    '',
+    '## D2C Brand Launch (done-for-you, pay-per-order model)',
+    '',
+    `URL: ${SITE_URL}/d2c-brand-launch`,
+    'For manufacturers, marketplace sellers and D2C founders. scaloMATRIX builds the Shopify store, runs Meta ads and sets up shipping and payments. Pay a one-time setup fee; after launch pay Rs 40 per order (3% of order value for products above Rs 1,300). No monthly retainer and no marketing fee. The store, customer list and ad account stay in the client\'s name.',
+    '',
+    ...d2cFaqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, '']),
     '---',
     '',
     '## 1. Plans & Pricing',
@@ -85,6 +95,21 @@ export function GET() {
         `A: ${item.a}`,
         ...(item.more ? item.more.map((m) => `  - ${m.h}: ${m.p}`) : []),
         `URL: ${SITE_URL}/answers/${item.slug}`,
+        '',
+      ]),
+    ]),
+    '---',
+    '',
+    `## 6. D2C Launch Q&A Knowledge Base (${allD2CAnswers.length} Answers across ${d2cTopics.length} Topics)`,
+    '',
+    ...d2cTopics.flatMap((t) => [
+      `### Topic: ${t.title} (${t.items.length} Questions)`,
+      t.blurb,
+      '',
+      ...t.items.flatMap((item) => [
+        `Q: ${item.q}`,
+        `A: ${item.a}`,
+        `URL: ${SITE_URL}/d2c-answers/${item.slug}`,
         '',
       ]),
     ]),

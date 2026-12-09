@@ -4,7 +4,14 @@ import Link from 'next/link';
 import { FaWhatsapp } from 'react-icons/fa';
 import { whatsappUrl } from './WhatsAppButton';
 
-export default function Contact({ reveal = false }) {
+const MAIN_LEGAL_LINKS = [
+  { href: '/terms', label: 'Terms & Conditions' },
+  { href: '/refund-policy', label: 'Refund & Cancellation' },
+  { href: '/privacy', label: 'Privacy Policy' },
+  { href: '/legal', label: 'Legal & Policies' },
+];
+
+export default function Contact({ reveal = false, legalLinks = MAIN_LEGAL_LINKS }) {
   const footerRef = useRef(null);
   const [footerHeight, setFooterHeight] = useState(0);
 
@@ -87,13 +94,12 @@ export default function Contact({ reveal = false }) {
 
           {/* Navigation Links */}
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-white text-xs md:text-sm">
-            <Link href="/terms" className="hover:text-brand transition-colors">Terms &amp; Conditions</Link>
-            <span className="text-white/40">•</span>
-            <Link href="/refund-policy" className="hover:text-brand transition-colors">Refund &amp; Cancellation</Link>
-            <span className="text-white/40">•</span>
-            <Link href="/privacy" className="hover:text-brand transition-colors">Privacy Policy</Link>
-            <span className="text-white/40">•</span>
-            <Link href="/legal" className="hover:text-brand transition-colors">Legal &amp; Policies</Link>
+            {legalLinks.map((l, i) => (
+              <span key={l.href} className="contents">
+                {i > 0 && <span className="text-white/40">•</span>}
+                <Link href={l.href} className="hover:text-brand transition-colors">{l.label}</Link>
+              </span>
+            ))}
           </div>
 
           {/* Copyright text */}

@@ -3,6 +3,7 @@ import { plans } from '../../data/pricing';
 import { storesData } from '../../data/stores';
 import { blogPosts } from '../../data/blog';
 import { topics, allAnswers } from '../../utils/answers';
+import { d2cTopics, allD2CAnswers } from '../../utils/d2cAnswers';
 
 export const dynamic = 'force-static';
 
@@ -29,10 +30,12 @@ export function GET() {
     `- [Home](${SITE_URL}/): Overview of scaloMATRIX Shopify CRO services, results, calculator, and free 30-minute audit.`,
     `- [Shopify Store Creation](${SITE_URL}/services/shopify-store-creation): Brand-new Shopify store design, development, products, payments, and shipping setup in India.`,
     `- [Shopify Store Redesign](${SITE_URL}/services/shopify-store-redesign): Conversion-first redesign of existing Shopify stores backed by GA4 & Clarity heatmaps.`,
+    `- [D2C Brand Launch](${SITE_URL}/d2c-brand-launch): Done-for-you D2C brand building for manufacturers and sellers: Shopify store, Meta ads, shipping and payments. One-time setup fee, then Rs 40 per order; no monthly retainer.`,
     `- [Pricing](${SITE_URL}/pricing): Transparent INR pricing and deliverables comparison across all plans.`,
     `- [Portfolio / Work](${SITE_URL}/work): Live Shopify stores built and scaled with revenue and AOV metrics.`,
     `- [Store Case Studies](${SITE_URL}/stores): ${storesData.length} interactive D2C storefront case studies with desktop & mobile views.`,
     `- [${allAnswers.length} Shopify Answers](${SITE_URL}/answers): ${allAnswers.length} direct Q&A pages across ${topics.length} Shopify, CRO, D2C, Amazon, and AI Search topics.`,
+    `- [${allD2CAnswers.length} D2C Launch Answers](${SITE_URL}/d2c-answers): ${allD2CAnswers.length} direct Q&A pages across ${d2cTopics.length} topics on launching a D2C brand: pay-per-order pricing, Shopify store, Meta ads, COD, shipping, GST, branding and growth.`,
     `- [Shopify CRO & Growth Blog](${SITE_URL}/blog): Technical playbooks on Shopify PDPs, mobile CRO, and Indian D2C checkout optimization.`,
     '',
     '## Case Studies',
@@ -48,11 +51,16 @@ export function GET() {
     `## Shopify Knowledge Base (${topics.length} Topics, ${allAnswers.length} Q&As)`,
     ...topics.map((t) => `- [${t.title} (${t.items.length} Q&As)](${SITE_URL}/answers#${t.id}): ${t.blurb || 'Detailed Shopify Q&As.'}`),
     '',
+    `## D2C Launch Knowledge Base (${d2cTopics.length} Topics, ${allD2CAnswers.length} Q&As)`,
+    ...d2cTopics.map((t) => `- [${t.title} (${t.items.length} Q&As)](${SITE_URL}/d2c-answers#${t.id}): ${t.blurb}`),
+    '',
     '## Policies & Legal',
     `- [Terms & Conditions](${SITE_URL}/terms)`,
     `- [Refund & Cancellation Policy](${SITE_URL}/refund-policy)`,
     `- [Privacy Policy](${SITE_URL}/privacy)`,
     `- [Legal & Policies](${SITE_URL}/legal)`,
+    `- [D2C Launch Terms & Conditions](${SITE_URL}/d2c-terms)`,
+    `- [D2C Launch Privacy Policy](${SITE_URL}/d2c-privacy-policy)`,
     '',
     '## Machine-Readable Indexes',
     `- [Full LLM Knowledge Base (llms-full.txt)](${SITE_URL}/llms-full.txt)`,

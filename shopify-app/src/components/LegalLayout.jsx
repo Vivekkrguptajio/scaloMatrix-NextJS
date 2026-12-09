@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Navbar from './Navbar';
 import Contact from './Contact';
 
-const docs = [
+export const mainDocs = [
   { href: '/terms', label: 'Terms & Conditions' },
   { href: '/refund-policy', label: 'Refund & Cancellation' },
   { href: '/privacy', label: 'Privacy Policy' },
@@ -11,14 +11,14 @@ const docs = [
 
 // Shared shell for the policy pages: same navbar, ruled side margins, corner tab and
 // footer as the landing page, so Terms / Refund / Privacy / Legal all match the site theme.
-export default function LegalLayout({ title, intro, current, sections, updated = 'October 2026' }) {
+export default function LegalLayout({ title, intro, current, sections, updated = 'October 2026', docs = mainDocs, eyebrow = 'Policies', footerLinks }) {
   return (
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
       <Navbar />
 
       <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
         <section className="relative">
-          <span className="eyebrow">Policies</span>
+          <span className="eyebrow">{eyebrow}</span>
 
           <div className="container-x pt-14 md:pt-20 pb-16 md:pb-24 grid lg:grid-cols-[240px_1fr] gap-10 lg:gap-16">
             {/* Side nav */}
@@ -78,7 +78,7 @@ export default function LegalLayout({ title, intro, current, sections, updated =
       </main>
 
       {/* The landing page's footer */}
-      <Contact reveal={true} />
+      <Contact reveal={true} legalLinks={footerLinks} />
     </div>
   );
 }

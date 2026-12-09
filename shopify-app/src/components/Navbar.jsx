@@ -84,6 +84,7 @@ export default function Navbar() {
     { name: 'Our approach', href: '#approach' },
     { name: 'Brand', href: '#case-studies' },   // "Real stores. Real numbers."
     { name: 'Case Studies', href: '/stores' },
+    { name: 'D2C Launch', href: '/d2c-brand-launch', badge: 'New' },
   ]
 
   // Scroll-spy: the orange square follows the section that is on screen.
@@ -97,7 +98,7 @@ export default function Navbar() {
     const update = () => {
       ticking = false
       const line = window.innerHeight * 0.35
-      let found = window.location.pathname.startsWith('/stores') ? 'Case Studies' : null
+      let found = window.location.pathname.startsWith('/stores') ? 'Case Studies' : window.location.pathname.startsWith('/d2c-brand-launch') ? 'D2C Launch' : null
       for (const [id, name] of map) {
         const el = document.getElementById(id)
         if (!el) continue
@@ -275,7 +276,8 @@ export default function Navbar() {
                     isDark ? 'text-white hover:text-[#FD5800]' : 'text-ink hover:text-[#FD5800]'
                   }`}
                 >
-                  {link.name}
+                  {link.badge ? <span className="nav-shine">{link.name}</span> : link.name}
+                  {link.badge && <span className="nav-new-badge" aria-hidden="true">{link.badge}</span>}
                   {/* orange square under the link that was clicked */}
                   <span
                     aria-hidden="true"
@@ -356,7 +358,7 @@ export default function Navbar() {
                 }`}
               >
                 <span className="font-mono text-xs text-brand-text w-6">{String(i + 1).padStart(2, '0')}</span>
-                <span className="h-display text-[2rem] flex-1 group-active:text-brand">{link.name}</span>
+                <span className="h-display text-[2rem] flex-1 group-active:text-brand">{link.badge ? <span className="nav-shine">{link.name}</span> : link.name}{link.badge && <span className="nav-new-badge ml-2 align-middle" aria-hidden="true">{link.badge}</span>}</span>
                 <svg className="w-5 h-5 text-muted group-active:text-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M17 7H8M17 7v9" />
                 </svg>
