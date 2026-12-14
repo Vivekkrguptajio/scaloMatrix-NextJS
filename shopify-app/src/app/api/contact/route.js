@@ -17,8 +17,9 @@ export async function POST(request) {
 
     const { data, error } = await resend.emails.send({
       from: 'onboarding@resend.dev',
-      // Set CONTACT_TO_EMAIL (e.g. info@krafficgroup.com) once that domain is verified in Resend
-      to: process.env.CONTACT_TO_EMAIL || 'gkumvivek@gmail.com',
+      // Until a domain is verified in Resend, onboarding@resend.dev only delivers to the account owner.
+      // After verifying one, CONTACT_TO_EMAIL can point anywhere.
+      to: process.env.CONTACT_TO_EMAIL || 'scalomatrix@gmail.com',
       replyTo: email,
       subject: `New Contact Submission from ${String(name).slice(0, 80)}`,
       html: `

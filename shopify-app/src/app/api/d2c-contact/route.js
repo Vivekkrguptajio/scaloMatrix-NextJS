@@ -90,7 +90,7 @@ export async function POST(request) {
         // Must be an address on a domain verified in Resend. onboarding@resend.dev only delivers
         // to the Resend account owner's own inbox, so set CONTACT_FROM_EMAIL on the live site.
         from: process.env.CONTACT_FROM_EMAIL || 'scaloMATRIX Leads <onboarding@resend.dev>',
-        to: process.env.CONTACT_TO_EMAIL || 'info@krafficgroup.com',
+        to: process.env.CONTACT_TO_EMAIL || 'scalomatrix@gmail.com',
         replyTo: email || undefined,
         subject: isFaqQuestion
           ? `❓ New FAQ question: ${String(message).slice(0, 60)}`
