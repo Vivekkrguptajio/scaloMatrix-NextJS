@@ -52,7 +52,7 @@ export default function D2CBrandLaunchPage() {
         <StickyAudit />
         <Navbar />
 
-        <main className="page-frame main-curve relative z-20 bg-cream shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+        <main className="page-frame main-curve d2c-curve relative z-20 bg-cream shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
           {/* Same order as the home page: Hero > highlight cards > partners > proof > calculator-style
               costs > approach > who it is for > book a call > contact form > FAQ > footer */}
           <Hero />

@@ -216,6 +216,16 @@ html[data-theme='dark'] .faq-answer { color: var(--color-muted); }
 .main-curve { border-bottom-left-radius: 28px; border-bottom-right-radius: 28px; overflow: clip; }
 @media (min-width: 768px) { .main-curve { border-bottom-left-radius: 40px; border-bottom-right-radius: 40px; } }
 
+/* D2C page only: curved corners on every bordered box, field and button.
+   [class~="border"] matches full boxes only, so divider lines (border-t / border-b) stay straight,
+   and anything that already sets its own rounded-* keeps it. */
+.d2c-curve [class~="border"]:not([class*="rounded"]),
+.d2c-curve [class~="sm:border"]:not([class*="rounded"]) { border-radius: 14px; }
+.d2c-curve :is(input, select, textarea, button, a, span)[class~="border"]:not([class*="rounded"]),
+.d2c-curve :is(.btn-primary, .btn-ghost, .btn-slide) { border-radius: 10px; }
+/* cards with a picture flush to the edge: keep it inside the curve */
+.d2c-curve [class~="border"][class~="p-0"] { overflow: clip; }
+
 /* Navbar links: an underline slides in from the left on hover and leaves to the right */
 .nav-link::after {
   content: '';
