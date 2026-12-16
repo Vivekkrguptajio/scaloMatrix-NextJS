@@ -1,9 +1,12 @@
 'use client';
 import { useEffect } from 'react';
+import CookieConsent, { CONSENT_EVENT, readConsent } from './CookieConsent';
 
-// Microsoft Clarity + Meta Pixel, with automatic click tracking for links, buttons, and WhatsApp CTAs.
+// Microsoft Clarity + Meta Pixel (+ Google Analytics once an ID is set), only after the visitor accepts cookies, with automatic click tracking for links, buttons, and WhatsApp CTAs.
 const CLARITY_ID = 'zmvsru4w63';
 const META_PIXEL_ID = '1495112688836778';
+// GA4 Measurement ID (G-XXXXXXXXXX). Google Analytics stays off until this is set in Vercel.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 // Only the real site reports, so local and preview visits never pollute the data
 const LIVE_HOST = /(^|\.)scalomatrix\.com$/;
 
@@ -95,10 +98,20 @@ function startVendors() {
     (window.clarity.q = window.clarity.q || []).push(arguments);
   };
 
+  if (GA_ID) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+  }
+
   const download = () => {
     const run = () => {
       loadScript('https://connect.facebook.net/en_US/fbevents.js');
       loadScript(`https://www.clarity.ms/tag/${CLARITY_ID}`);
+      if (GA_ID) loadScript(`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`);
     };
     if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 3000 });
     else setTimeout(run, 1500);
@@ -110,16 +123,18 @@ function startVendors() {
 export default function Analytics() {
   useEffect(() => {
     if (!LIVE_HOST.test(window.location.hostname)) return undefined;
-    startVendors();
-    // capture phase: still counted when a component stops the event from bubbling
-    document.addEventListener('click', trackClick, true);
-    return () => document.removeEventListener('click', trackClick, true);
+    const start = () => {
+      startVendors();
+      // capture phase: still counted when a component stops the event from bubbling
+      document.addEventListener('click', trackClick, true);
+    };
+    if (readConsent() === 'accepted') start();
+    window.addEventListener(CONSENT_EVENT, start);
+    return () => {
+      window.removeEventListener(CONSENT_EVENT, start);
+      document.removeEventListener('click', trackClick, true);
+    };
   }, []);
 
-  return (
-    <noscript>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img height="1" width="1" alt="" style={{ display: 'none' }} src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`} />
-    </noscript>
-  );
+  return <CookieConsent />;
 }

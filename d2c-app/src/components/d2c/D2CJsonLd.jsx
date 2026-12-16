@@ -1,7 +1,7 @@
 import { faqs } from '../../data/d2c/faq';
 import { SITE_URL } from '../../utils/site';
 
-const URL_ = `${SITE_URL}`;
+const URL_ = `${SITE_URL}/`;
 const TITLE = 'D2C Brand Building for Manufacturers: Store, Ads & Growth | scaloMATRIX';
 
 // Page-level structured data for SEO, AI Overviews (AIO) and generative engines (GEO).
@@ -28,8 +28,7 @@ const graph = {
       '@type': 'BreadcrumbList',
       '@id': `${URL_}#breadcrumb`,
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: 'D2C Brand Launch', item: URL_ },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: URL_ },
       ],
     },
     {
@@ -38,14 +37,14 @@ const graph = {
       name: 'Done-for-you D2C brand building',
       serviceType: 'D2C brand launch: Shopify store, Meta ads, shipping & payments setup',
       description:
-        'We build your Shopify store, run Meta ads and set up shipping and payments for manufacturers and sellers. Pay a one-time setup fee; pay per order only when you sell.',
+        'We build your Shopify store, run Meta ads and set up shipping and payments for manufacturers and sellers. Pay a one-time setup fee; no monthly retainer.',
       provider: { '@id': `${SITE_URL}/#org` },
       areaServed: { '@type': 'Country', name: 'India' },
       audience: { '@type': 'Audience', audienceType: 'Manufacturers, marketplace sellers and D2C founders' },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'INR',
-        description: 'One-time setup fee, then Rs 40 per order (3% of order value for products above Rs 1,300). No monthly retainer.',
+        description: 'One-time setup fee. Gold and Platinum plans: Rs 40 per shipped order. Silver: no per-order fee. All fees exclusive of GST. No monthly retainer.',
         url: URL_,
       },
     },

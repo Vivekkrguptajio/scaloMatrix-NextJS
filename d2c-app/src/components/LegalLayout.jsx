@@ -4,9 +4,10 @@ import Contact from './Contact';
 
 export const mainDocs = [
   { href: '/terms', label: 'Terms & Conditions' },
-  { href: '/refund-policy', label: 'Refund & Cancellation' },
-  { href: '/privacy', label: 'Privacy Policy' },
-  { href: '/legal', label: 'Legal & Policies' },
+  { href: '/refund-cancellation', label: 'Refund & Cancellation' },
+  { href: '/privacy-policy', label: 'Privacy Policy' },
+  { href: '/cookie-policy', label: 'Cookie Policy' },
+  { href: '/disclaimer', label: 'Results & Disclaimer' },
 ];
 
 // Shared shell for the policy pages: same navbar, ruled side margins, corner tab and
@@ -65,7 +66,7 @@ export default function LegalLayout({ title, intro, current, sections, updated =
               <div className="mt-10 border border-ink p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <p className="h-display !font-medium text-[22px] mb-1">Questions about this page?</p>
-                  <p className="text-[15px] text-muted">We reply within 24 hours.</p>
+                  <p className="text-[15px] text-muted">Write to us or call.</p>
                 </div>
                 <div className="flex flex-col gap-1 text-[15px] font-medium">
                   <a href="mailto:info@krafficgroup.com" className="hover:text-brand">info@krafficgroup.com</a>

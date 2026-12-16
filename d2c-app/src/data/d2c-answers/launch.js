@@ -28,7 +28,7 @@ export default [
 ["What is a test budget?", "A small amount set aside to learn what works before scaling. Most of it goes to finding winning products, creatives and audiences."],
 ["When should I increase the ad budget?", "When results are steady and profitable over several days, and your stock and shipping can handle more orders. We raise budgets in steps, not all at once."],
 ["What happens if sales suddenly drop?", "We investigate: ad fatigue, stock-outs, price changes, store problems or seasonality. Quick diagnosis and fresh creatives usually restore momentum."],
-["Why is there a 3 month minimum?", "A new brand needs time to test, learn and gather enough orders to improve. Less than three months rarely gives a fair view of what is possible."],
+["Why should I give a launch three months?", "A new brand needs time to test, learn and gather enough orders to improve, and a shorter period rarely gives a fair view. It is not a minimum term: you can stop at any time."],
 ["What can I realistically expect after 90 days?", "A live brand with a tested store, ad data, customers and clear numbers, so you know what to scale. We cannot promise fixed sales, but you should know exactly where you stand."],
 ["What if I need to pause the project?", "Tell us. Pauses depend on the terms you agreed, and we will find a sensible way, especially if stock or personal reasons come up."],
 ["Can I speed up the launch?", "Yes, by sending materials quickly, getting documents ready and answering questions fast. Gateway approvals are outside our control, so start those early."],

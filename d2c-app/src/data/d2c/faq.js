@@ -3,11 +3,11 @@
 export const faqs = [
   {
     q: 'Is it really just a small setup fee?',
-    a: 'Yes. You pay one small setup fee to build and launch your brand. There is no monthly retainer and no marketing fee. After launch, you pay only when your customer receives an order.',
+    a: 'Yes. You pay one small setup fee to build and launch your brand. There is no monthly retainer and no marketing fee. After launch, Gold and Platinum plans pay a small fee per shipped order; the Silver plan has none. GST is extra.',
   },
   {
     q: 'How much do you charge per order?',
-    a: "₹40 for every order you receive. For premium products priced above ₹1,300, it's 3% of the order value instead.",
+    a: 'On the Gold and Platinum plans, ₹40 for every order that is shipped, plus GST. Orders cancelled before shipping are not charged. The Silver plan has no per-order fee.',
   },
   {
     q: 'How much is the setup fee?',
@@ -15,7 +15,7 @@ export const faqs = [
   },
   {
     q: 'How can you work without a marketing fee?',
-    a: 'We earn only when you receive orders. When you sell more, we earn more, so we want your sales to grow as much as you do.',
+    a: 'Our fees are the setup fee and, on Gold and Platinum, a fee per shipped order. There, when you ship more we earn more, so we want your sales to grow as much as you do.',
   },
   {
     q: 'What other costs will I have?',
@@ -51,15 +51,15 @@ export const faqs = [
   },
   {
     q: 'How do you handle COD and returns?',
-    a: 'We set up COD confirmation and address checks to reduce returns. You never pay our per-order charge on returned or cancelled orders.',
+    a: 'We set up COD confirmation and address checks to reduce returns. On Gold and Platinum, the per-order fee applies to shipped orders, including ones later returned. Orders cancelled before shipping are not charged.',
   },
   {
     q: 'What if I want to stop?',
-    a: 'Growing a brand takes at least 3 months, so we work together for a minimum of 3 months. After that, you can stop anytime. Your website, customers and data stay with you.',
+    a: 'You can stop at any time by telling us in writing. Your website, customers and data stay with you. The setup fee is not refunded once work has started.',
   },
   {
     q: 'How are you different from an agency?',
-    a: 'Agencies charge big fees upfront and every month, whether you sell or not. We take a small one-time setup fee, no marketing fee and no retainer, and earn only when you receive orders. We win only when you win.',
+    a: 'Agencies charge big fees upfront and every month, whether you sell or not. We take a one-time setup fee, no marketing fee and no retainer. Gold and Platinum also pay a small fee per shipped order.',
   },
   {
     q: 'Which products work best?',

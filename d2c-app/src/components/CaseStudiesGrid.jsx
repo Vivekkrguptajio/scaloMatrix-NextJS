@@ -268,7 +268,7 @@ const CaseStudiesGrid = () => {
             </h2>
           </div>
           <p className="lead lg:w-[34%]">
-            Every store below is live. We built it, then measured it over 10,000+ visits. Results are from past client projects and will differ for your business (<a href="/terms#s12" className="underline underline-offset-2">see Terms</a>).
+            Every store below is live. We built it, then measured it over 10,000+ visits. Results are from past client projects and will differ for your business (<a href="/disclaimer" className="underline underline-offset-2">see Disclaimer</a>).
           </p>
         </div>
 

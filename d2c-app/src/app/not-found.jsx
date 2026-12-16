@@ -8,12 +8,12 @@ export const metadata = {
 
 const links = [
   { href: '/', label: 'Home' },
-  { href: '/services/shopify-store-creation', label: 'Shopify store creation' },
-  { href: '/services/shopify-store-redesign', label: 'Shopify store redesign' },
+  { href: '/services', label: 'D2C services' },
+  { href: '/industries', label: 'Industries' },
+  { href: '/guides', label: 'Guides' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/work', label: 'Our work' },
-  { href: '/stores', label: 'Store case studies' },
-  { href: '/answers', label: 'Shopify questions answered' },
+  { href: '/d2c-answers', label: 'D2C answers' },
 ];
 
 export default function NotFound() {

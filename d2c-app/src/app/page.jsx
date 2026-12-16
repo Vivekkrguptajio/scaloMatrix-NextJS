@@ -16,6 +16,8 @@ import OurModel from '../components/d2c/OurModel';
 import D2CJsonLd from '../components/d2c/D2CJsonLd';
 import Link from 'next/link';
 import { D2C_LEGAL_LINKS } from '../utils/d2cLegal';
+import { allD2CAnswers } from '../utils/d2cAnswers';
+import { collections } from '../data/seo';
 import BookCall from '../components/d2c/BookCall';
 
 const IsThisForYou = dynamic(() => import('../components/d2c/IsThisForYou'));
@@ -70,10 +72,26 @@ export default function D2CBrandLaunchPage() {
           <ScrollReveal variant="scaleUp"><div id="services"><BookCall /></div></ScrollReveal>
           <ContactUs />
           <Faq />
+          <section aria-label="Explore D2C guidance" className="w-full py-12 md:py-16 bg-paper border-b border-line">
+            <div className="container-x grid md:grid-cols-3 gap-8">
+              {Object.values(collections).map((c) => (
+                <div key={c.path}>
+                  <h2 className="h-display text-[20px] text-ink mb-3"><Link href={c.path} className="hover:text-brand">{c.name} →</Link></h2>
+                  <ul className="border-t border-line">
+                    {c.items.map((p) => (
+                      <li key={p.slug} className="border-b border-line">
+                        <Link href={`${c.path}/${p.slug}`} className="block py-2.5 text-[15px] text-ink hover:text-[#D93A1E] transition-colors">{p.name}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </section>
           <section aria-labelledby="d2c-answers-title" className="w-full py-12 md:py-16 bg-cream border-b border-line">
             <div className="container-x flex flex-col md:flex-row md:items-center justify-between gap-5">
               <div>
-                <h2 id="d2c-answers-title" className="h-display text-[22px] md:text-[28px] leading-[1.2] text-ink">Still have questions? Browse 500 D2C launch answers.</h2>
+                <h2 id="d2c-answers-title" className="h-display text-[22px] md:text-[28px] leading-[1.2] text-ink">Still have questions? Browse {allD2CAnswers.length} D2C launch answers.</h2>
                 <p className="lead mt-2 max-w-[640px]">Pricing, Shopify, Meta ads, COD and shipping, GST, branding and your first 90 days, each answered on its own page.</p>
               </div>
               <Link href="/d2c-answers" className="btn-primary shrink-0">Read all answers <span aria-hidden="true">→</span></Link>

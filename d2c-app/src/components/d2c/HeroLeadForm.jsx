@@ -339,7 +339,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                     Terms &amp; Conditions
                   </Link>{' '}
                   and{' '}
-                  <Link href="/d2c-privacy-policy" target="_blank" className="underline hover:text-brand">
+                  <Link href="/privacy-policy" target="_blank" className="underline hover:text-brand">
                     Privacy Policy
                   </Link>
                   , and I&apos;m happy to be contacted by scaloMATRIX by phone, WhatsApp, SMS or email about my enquiry.

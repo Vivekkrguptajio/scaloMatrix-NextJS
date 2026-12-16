@@ -1,4 +1,4 @@
-// D2C Launch Q&A library: 500 questions in 10 topics. Powers /d2c-answers and every /d2c-answers/<question> page.
+// D2C Launch Q&A library: general topics plus one topic per industry. Powers /d2c-answers and every /d2c-answers/<question> page.
 // The answers are practical guidance for the D2C launch model. They avoid results that nobody can promise.
 import model from './d2c-answers/model';
 import fit from './d2c-answers/fit';
@@ -10,6 +10,7 @@ import brand from './d2c-answers/brand';
 import launch from './d2c-answers/launch';
 import grow from './d2c-answers/grow';
 import own from './d2c-answers/own';
+import industries from './seo/industries';
 
 export const d2cTopicsData = [
   { id: 'pricing-model', title: 'Pricing and the pay-per-order model', blurb: 'Setup fee, per-order charge, ad budget and what you really pay.', items: model },
@@ -22,4 +23,6 @@ export const d2cTopicsData = [
   { id: 'first-90-days', title: 'Launch timeline and the first 90 days', blurb: 'Week by week, what we do and what you do.', items: launch },
   { id: 'growth-retention', title: 'Growth and repeat customers', blurb: 'Scaling ads, WhatsApp and email, bundles and retention.', items: grow },
   { id: 'ownership-trust', title: 'Ownership, risk and comparisons', blurb: 'You own everything. Risk, agencies, marketplaces and contacts.', items: own },
+  // One topic per industry page; appended last so earlier slugs never change
+  ...industries.map((i) => ({ id: `industry-${i.slug}`, title: i.name, blurb: i.description, items: i.faqs })),
 ];

@@ -5,7 +5,7 @@ import { FaPhoneAlt, FaEnvelope, FaRupeeSign, FaBan, FaHandshake, FaUserTie } fr
 const changes = [
   { icon: FaRupeeSign, title: 'One small setup fee', text: 'Less than one month of a typical agency retainer. Paid once.' },
   { icon: FaBan, title: '₹0 retainer, ₹0 marketing fee', text: 'No monthly bills, and we never take a cut of your ad budget.' },
-  { icon: FaHandshake, title: 'We earn only when you sell', text: 'A small fee on the orders you receive. No orders, no fee.' },
+  { icon: FaHandshake, title: 'We earn only when you sell', text: 'Gold and Platinum pay a small fee per shipped order. Silver has none.' },
   { icon: FaUserTie, title: 'One dedicated growth expert', text: 'Full support in Hindi and English.' },
 ];
 

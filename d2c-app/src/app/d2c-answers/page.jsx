@@ -5,19 +5,21 @@ import { D2C_LEGAL_LINKS } from '../../utils/d2cLegal';
 import { d2cTopics as topics } from '../../utils/d2cAnswers';
 import { SITE_URL } from '../../utils/site';
 
+const COUNT = topics.reduce((n, t) => n + t.items.length, 0);
+
 export const metadata = {
-  title: { absolute: '500 D2C Launch Questions Answered: Pricing, Shopify, Meta Ads, COD & Shipping | scaloMATRIX' },
-  description: 'Straight answers on launching a D2C brand in India: pay-per-order pricing, Shopify store setup, Meta ads, COD, shipping, GST, branding and the first 90 days. Browse 500 questions.',
+  title: { absolute: `${COUNT} D2C Launch Questions Answered | scaloMATRIX` },
+  description: 'Straight answers on launching a D2C brand in India: pay-per-order pricing, Shopify store setup, Meta ads, COD, shipping, GST, branding and the first 90 days.',
   alternates: { canonical: '/d2c-answers' },
   openGraph: { images: ['/opengraph-image'],
-    title: '500 D2C Launch Questions Answered | scaloMATRIX',
+    title: `${COUNT} D2C Launch Questions Answered | scaloMATRIX`,
     description: 'Straight answers on launching a D2C brand in India: pricing, Shopify store, Meta ads, COD, shipping, GST, branding and the first 90 days.',
     url: '/d2c-answers',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: '500 D2C Launch Questions Answered | scaloMATRIX',
+    title: `${COUNT} D2C Launch Questions Answered | scaloMATRIX`,
     description: 'Straight answers on launching a D2C brand in India with scaloMATRIX.',
   },
 };

@@ -5,11 +5,11 @@ export default [
 ["Who owns the domain name?", "You. The domain is bought in your name so no one else can hold your web address hostage. We only help you connect it."],
 ["Who owns the product photos and content?", "You own the content created for your brand, including photos you supply and the store copy. Stock or licensed material used in the design keeps its own licence terms."],
 ["Can I move my store to another agency later?", "Yes. Because the store is in your own Shopify account, you can give another agency access at any time. We do not lock you in."],
-["What if I want to leave after three months?", "After the 3 month minimum you can stop whenever you like. Your website, customers and data stay with you, and you can carry on yourself or with someone else."],
+["What if I want to leave?", "You can stop at any time by telling us in writing. Your store, customers and data stay with you, and you can carry on yourself or with someone else."],
 ["Do you lock in my data or accounts?", "No. We never hold your accounts hostage. Shopify, ad, gateway and domain accounts are yours, and you always have the logins or owner access."],
-["How are you different from a traditional agency?", "Agencies charge big fees upfront and every month, whether you sell or not. We take a small one-time setup fee, no marketing fee and no retainer, and earn only when you receive orders."],
+["How are you different from a traditional agency?", "Agencies charge big fees upfront and every month, whether you sell or not. We take a setup fee, no marketing fee and no retainer, and on the Gold and Platinum plans a per-order fee on shipped orders."],
 ["What is the risk for me in this model?", "Your risk is the one-time setup fee, your ad budget, your stock and your Shopify plan. There is no retainer to keep paying while a brand finds its feet."],
-["What is the risk for you in this model?", "We invest our time and skill before earning per-order income. That is why we choose products carefully and work hard on results, since we are paid only when orders arrive."],
+["What is the risk for you in this model?", "We invest our time and skill in your launch, and on the Gold and Platinum plans part of our income depends on orders being shipped. That is why we choose products carefully and work hard on results."],
 ["Why should I trust a new way of pricing?", "Ask us to put it in writing and compare it with others. A model where we earn only on your orders aligns incentives, and the terms are clear before you pay anything."],
 ["Do you guarantee sales?", "No. Nobody honestly can, since results depend on product, price and market. We guarantee transparent work, steady testing and fees that depend on your actual orders."],
 ["What if the brand does not take off?", "Then your loss is limited to the setup fee, ad budget and stock you chose to commit. With no retainer or marketing fee, you are not locked into long monthly costs."],
@@ -28,7 +28,7 @@ export default [
 ["Where are you located?", "We are based at Patel Nagar, Delhi - 110008, India, and work with sellers across the country through calls and online tools."],
 ["Which company runs scaloMATRIX?", "scaloMATRIX is a brand of Kraffic Enterprises, with GSTIN 20GHGPD8892E1ZC. Our legal and policy pages on this site give the full details."],
 ["How can I contact you?", "By phone or WhatsApp at +91 92177 28977, by email at info@krafficgroup.com or through the form on this page. You can also book a free 30-minute call."],
-["Do you have terms and a privacy policy?", "Yes. Our Terms and Conditions, Refund and Cancellation Policy, Privacy Policy and Legal pages are linked in the footer, and we encourage you to read them."],
+["Do you have terms and a privacy policy?", "Yes. Our Terms of Service, Refund and Cancellation Policy and Privacy Policy are linked in the footer, and we encourage you to read them."],
 ["How is my personal information used?", "To contact you about your enquiry and deliver the service. We do not sell personal data. The Privacy Policy explains what we collect, why and your rights."],
 ["Can I ask you to delete my data?", "Yes. Write to us from the email or phone you used, and we will act on your request, except for records we must keep by law."],
 ["Is D2C better than selling only on marketplaces?", "They do different jobs. Marketplaces give instant reach but own the customer and rules. A D2C store gives control, margin and repeat customers. Many brands use both."],
@@ -49,5 +49,5 @@ export default [
 ["What is the first step to start?", "Book the free 30-minute call or fill in the form on this page. Tell us what you sell, and we come back with your plan, your exact setup fee and the full terms."],
 ["How quickly will you reply after I submit the form?", "We aim to contact you quickly, usually by call or WhatsApp. Sending your product details with the form helps us give a precise answer on the first call."],
 ["Is there any obligation after the first call?", "No. The call is free and there is no pressure. If it is not right for you, a clear no is a useful answer, and we would rather tell you honestly."],
-["Why choose scaloMATRIX for my D2C launch?", "Because we take on the building, ads, shipping and payments for a small one-time fee, charge only per order, and leave you owning everything. We win only when you win."]
+["Why choose scaloMATRIX for my D2C launch?", "Because we take on the building, ads, shipping and payments for a one-time setup fee and no retainer, with a per-order fee only on the Gold and Platinum plans, and leave you owning everything."]
 ];

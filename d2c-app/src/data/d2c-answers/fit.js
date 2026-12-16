@@ -39,7 +39,7 @@ export default [
 ["Can I sell outside India?", "Cross-border selling needs extra setup such as export rules and international shipping. We focus on launching in India first, and we can discuss exports once your domestic store is steady."],
 ["What if my product has a low margin?", "Margin decides how much you can spend on ads. We check it early. If it is too thin to support ads and shipping, we tell you honestly and suggest options such as bundles or a price change."],
 ["What if my product is very cheap?", "Cheap products need a larger basket to be worthwhile. Bundles, combos and a minimum order for free shipping help. We look at your prices and suggest ways to raise the order value."],
-["What if my product is very expensive?", "Higher-priced products rely more on trust, so photos, reviews, policies and clear information matter more. Above Rs 1,300 our charge is 3% of the order value instead of Rs 40."],
+["What if my product is very expensive?", "Higher-priced products rely more on trust, so photos, reviews, policies and clear information matter more. Our per-order fee, where your plan has one, stays a flat Rs 40 plus GST whatever the price."],
 ["Do I need existing customers or followers?", "No. Paid ads can bring new customers to a brand with no following. Existing customers help, but they are not required to start."],
 ["Do I need an Instagram page first?", "It helps to have one, and we can guide you on setting it up. It is not a requirement to launch, because we drive traffic through your store and ads."],
 ["Is D2C a good idea in a crowded market?", "A crowded market means demand exists. You win with a clear angle: better quality, a better story or a better price. We help you find and present that angle on the store and in the ads."],

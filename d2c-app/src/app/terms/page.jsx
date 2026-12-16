@@ -97,20 +97,20 @@ const sections = [
   {
     title: 'Your customers’ data',
     body: (
-      <p>You decide why and how your customers&apos; personal data (names, phone numbers, addresses, orders) is used. We handle it only on your behalf, to deliver our services, and we do not use it for anything else. You must have your own privacy policy and get any consent you need from your customers. See our <Link href="/d2c-privacy-policy">Privacy Policy</Link> for how we protect data.</p>
+      <p>You decide why and how your customers&apos; personal data (names, phone numbers, addresses, orders) is used. We handle it only on your behalf, to deliver our services, and we do not use it for anything else. You must have your own privacy policy and get any consent you need from your customers. See our <Link href="/privacy-policy">Privacy Policy</Link> for how we protect data.</p>
     ),
   },
   {
     title: 'No guarantee of results',
     body: (
-      <p>We build the store and run the ads, but we do not promise any level of sales, orders, profit, ROAS or ad performance. Please read our Results &amp; Disclaimer page.</p>
+      <p>We build the store and run the ads, but we do not promise any level of sales, orders, profit, ROAS or ad performance. Please read our <Link href="/disclaimer">Results &amp; Disclaimer</Link> page.</p>
     ),
   },
   {
     title: 'Cancelling and ending the services',
     body: (
       <>
-        <p>You can stop at any time by telling us in writing, by WhatsApp or email. Refunds are covered in our <Link href="/refund-policy">Refund &amp; Cancellation Policy</Link>. We stop work from the date of your notice and invoice any per-order fees up to that date, which you must pay. We then hand over access to everything we hold for you.</p>
+        <p>You can stop at any time by telling us in writing, by WhatsApp or email. Refunds are covered in our <Link href="/refund-cancellation">Refund &amp; Cancellation Policy</Link>. We stop work from the date of your notice and invoice any per-order fees up to that date, which you must pay. We then hand over access to everything we hold for you.</p>
         <p>We may pause or end the services if you do not pay, if you break these Terms, or if the work would become unlawful. Where practical, we will tell you first.</p>
       </>
     ),

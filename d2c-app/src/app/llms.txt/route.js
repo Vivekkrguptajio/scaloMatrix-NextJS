@@ -1,5 +1,6 @@
 import { SITE_URL } from '../../utils/site';
 import { d2cTopics, allD2CAnswers } from '../../utils/d2cAnswers';
+import { collections, singlePages } from '../../data/seo';
 
 export const dynamic = 'force-static';
 
@@ -17,8 +18,14 @@ export function GET() {
     `- [D2C Brand Launch](${SITE_URL}/): What we build and run for your brand.`,
     `- [${allD2CAnswers.length} D2C Answers](${SITE_URL}/d2c-answers): Direct answers across ${d2cTopics.length} topics.`,
     `- [Terms of Service](${SITE_URL}/terms)`,
-    `- [Privacy Policy](${SITE_URL}/d2c-privacy-policy)`,
+    `- [Privacy Policy](${SITE_URL}/privacy-policy)`,
+    `- [Refund & Cancellation Policy](${SITE_URL}/refund-cancellation)`,
+    `- [Cookie Policy](${SITE_URL}/cookie-policy)`,
+    `- [Results & Disclaimer](${SITE_URL}/disclaimer)`,
     '',
+    ...singlePages.map((p) => `- [${p.name}](${SITE_URL}/${p.slug}): ${p.description}`),
+    '',
+    ...Object.values(collections).flatMap((c) => [`## ${c.name}`, ...c.items.map((p) => `- [${p.title}](${SITE_URL}${c.path}/${p.slug}): ${p.description}`), '']),
     '## Answer Topics',
     ...d2cTopics.map((t) => `- [${t.title} (${t.items.length} Q&As)](${SITE_URL}/d2c-answers#${t.id}): ${t.blurb}`),
     '',

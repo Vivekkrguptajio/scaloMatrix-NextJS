@@ -20,11 +20,20 @@ const nextConfig = {
   },
   async redirects() {
     const main = 'https://www.scalomatrix.com';
-    // The navbar and footer link to pages that live on the main site
-    const mainPages = ['/stores', '/work', '/pricing', '/blog', '/answers', '/services', '/privacy', '/refund-policy', '/legal'];
+    // Old links to pages that only exist on the main site
+    const mainPages = ['/stores', '/blog', '/answers', '/legal'];
     return [
       { source: '/d2c-brand-launch', destination: '/', permanent: true },
       { source: '/d2c-terms', destination: '/terms', permanent: true },
+      { source: '/d2c-answers/why-is-there-a-different-charge-above-rs-1-300', destination: '/d2c-answers/which-plans-have-a-per-order-fee', permanent: true },
+      { source: '/refund-policy', destination: '/refund-cancellation', permanent: true },
+      { source: '/privacy', destination: '/privacy-policy', permanent: true },
+      { source: '/d2c-privacy-policy', destination: '/privacy-policy', permanent: true },
+      { source: '/d2c-answers/why-is-the-minimum-3-months', destination: '/d2c-answers/how-long-should-i-give-a-new-brand', permanent: true },
+      { source: '/d2c-answers/what-happens-after-the-3-months', destination: '/d2c-answers/what-happens-after-i-stop-working-with-you', permanent: true },
+      { source: '/d2c-answers/can-i-cancel-before-3-months', destination: '/d2c-answers/how-do-i-cancel', permanent: true },
+      { source: '/d2c-answers/why-is-there-a-3-month-minimum', destination: '/d2c-answers/why-should-i-give-a-launch-three-months', permanent: true },
+      { source: '/d2c-answers/what-if-i-want-to-leave-after-three-months', destination: '/d2c-answers/what-if-i-want-to-leave', permanent: true },
       ...mainPages.flatMap((p) => [
         { source: p, destination: main + p, permanent: false },
         { source: p + '/:path*', destination: main + p + '/:path*', permanent: false },

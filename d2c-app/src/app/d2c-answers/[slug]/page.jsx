@@ -133,12 +133,12 @@ export default async function AnswerDetailPage({ params }) {
                 {/* CTA */}
                 <div className="mt-10 border border-line bg-paper p-6 md:p-7 max-w-[820px]">
                   <p className="text-[16px] md:text-[17px] leading-[1.6] text-ink">
-                    Want your own brand launched this way? Book a free 30-minute call. We look at your products and give you your exact setup fee and plan. No retainer, and you pay per order only when you sell.
+                    Want your own brand launched this way? Book a free 30-minute call. We look at your products and give you your exact setup fee and plan. No retainer and no marketing fee.
                   </p>
                   <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
                     <Link href="/#book-call" className="btn-primary">Book a free call <span aria-hidden="true">→</span></Link>
                     <Link href="/" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">How the D2C launch works →</Link>
-                    <Link href="/stores" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">See stores we built →</Link>
+                    <Link href="/work" className="text-[15px] text-ink border-b border-line hover:border-ink pb-0.5">See stores we built →</Link>
                   </div>
                 </div>
 

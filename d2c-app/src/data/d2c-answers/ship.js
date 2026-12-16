@@ -20,7 +20,7 @@ export default [
 ["What is COD confirmation?", "A step where we confirm the order with the customer before dispatch, by call or message. If they do not confirm, you do not ship, which saves the shipping cost."],
 ["How do address checks help?", "Many failed deliveries come from incomplete or wrong addresses. Checking pincode, address and phone number before dispatch catches mistakes while they are still cheap to fix."],
 ["Can I give a discount for prepaid orders?", "Yes. A small prepaid discount encourages online payment. Prepaid orders are far less likely to be refused, so the discount often pays for itself."],
-["Do I pay your per-order charge on returned orders?", "No. You do not pay our per-order charge on returned or cancelled orders. We earn only on orders that you actually keep, so we care about reducing returns as much as you do."],
+["Do I pay your per-order charge on returned orders?", "On the Gold and Platinum plans the fee applies to every shipped order, including one that is later returned. Orders cancelled before shipping are not charged. The Silver plan has no per-order fee."],
 ["What if the customer wants to return a product?", "You follow the return policy we set up together. Clear, fair rules reduce disputes. Depending on the reason, you refund, exchange or arrange pickup."],
 ["How should I set my return policy?", "Keep it simple and fair: how many days, what condition, who pays return shipping. A clear policy builds trust, and a too-generous one can hurt margin, so we find a balance."],
 ["Should I offer free returns?", "Free returns help sales, especially in fashion, but they cost money. We help you judge whether your margin can support it or whether exchanges are a better choice."],

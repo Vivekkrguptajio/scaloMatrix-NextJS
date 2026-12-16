@@ -13,7 +13,7 @@ const steps = [
   },
   {
     title: 'You pay only when orders come',
-    description: 'A small commission on the orders you receive. No orders, no commission.',
+    description: 'Gold and Platinum: a small fee per shipped order. Silver: no per-order fee.',
     featured: true,
   },
 ];
