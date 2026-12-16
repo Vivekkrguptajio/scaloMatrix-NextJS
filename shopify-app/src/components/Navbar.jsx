@@ -84,7 +84,6 @@ export default function Navbar() {
     { name: 'Our approach', href: '#approach' },
     { name: 'Brand', href: '#case-studies' },   // "Real stores. Real numbers."
     { name: 'Case Studies', href: '/stores' },
-    { name: 'D2C Launch', href: '/d2c-brand-launch', badge: 'New' },
   ]
 
   // Scroll-spy: the orange square follows the section that is on screen.
@@ -98,7 +97,7 @@ export default function Navbar() {
     const update = () => {
       ticking = false
       const line = window.innerHeight * 0.35
-      let found = window.location.pathname.startsWith('/stores') ? 'Case Studies' : window.location.pathname.startsWith('/d2c-brand-launch') ? 'D2C Launch' : null
+      let found = window.location.pathname.startsWith('/stores') ? 'Case Studies' : null
       for (const [id, name] of map) {
         const el = document.getElementById(id)
         if (!el) continue
@@ -230,15 +229,6 @@ export default function Navbar() {
               <span>info@krafficgroup.com</span>
             </a>
           </div>
-
-          {/* Phone only: quick link to the D2C Launch page, on the right */}
-          <a
-            href="/d2c-brand-launch"
-            className="md:hidden inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-white"
-          >
-            <span className="nav-shine">D2C Launch</span>
-            <span className="nav-new-badge" aria-hidden="true">New</span>
-          </a>
         </div>
 
         {/* Main Navbar Row */}

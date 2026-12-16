@@ -24,6 +24,15 @@ export const metadata = {
       { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
+  keywords: [
+    "D2C brand building India",
+    "D2C brand for manufacturers",
+    "done for you D2C",
+    "Shopify store setup for manufacturers",
+    "Meta ads for D2C brands",
+    "Amazon seller to D2C brand",
+    "D2C scaloMATRIX",
+  ],
   authors: [{ name: "scaloMATRIX", url: SITE_URL }],
   creator: "scaloMATRIX",
   publisher: "scaloMATRIX",
@@ -87,6 +96,8 @@ export default function RootLayout({ children }) {
     <html lang="en-IN" suppressHydrationWarning>
       <head>
         <GlobalJsonLd />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt summary" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-full.txt knowledge base" />
         <meta name="facebook-domain-verification" content="5gbwuuz13w7ko052s19rfrzpqwvzqf" />
         <script dangerouslySetInnerHTML={{ __html: "var d=false;try{d=localStorage.getItem('theme-v3')==='dark'}catch(e){}if(d)document.documentElement.setAttribute('data-theme','dark')" }} />
         {/* Preconnect: fonts + image CDN (faster first paint / LCP) */}

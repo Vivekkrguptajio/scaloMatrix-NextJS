@@ -335,7 +335,7 @@ export default function HeroLeadForm({ id = 'lead-form', source = 'Hero 2-Step L
                 />
                 <label htmlFor={`${id}-consent`} className="text-[12px] text-muted leading-tight cursor-pointer">
                   I agree to the{' '}
-                  <Link href="/d2c-terms" target="_blank" className="underline hover:text-brand">
+                  <Link href="/terms" target="_blank" className="underline hover:text-brand">
                     Terms &amp; Conditions
                   </Link>{' '}
                   and{' '}

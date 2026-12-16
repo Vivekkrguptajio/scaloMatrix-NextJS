@@ -8,7 +8,7 @@ export const metadata = {
   title: 'D2C Launch Privacy Policy',
   description: DESC,
   alternates: { canonical: '/d2c-privacy-policy' },
-  openGraph: { title: 'D2C Launch Privacy Policy | scaloMATRIX', description: DESC, url: '/d2c-privacy-policy', type: 'website' },
+  openGraph: { images: ['/opengraph-image'], title: 'D2C Launch Privacy Policy | scaloMATRIX', description: DESC, url: '/d2c-privacy-policy', type: 'website' },
   twitter: { card: 'summary_large_image', title: 'D2C Launch Privacy Policy | scaloMATRIX', description: DESC },
 };
 

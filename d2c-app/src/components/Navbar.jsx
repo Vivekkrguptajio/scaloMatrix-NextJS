@@ -204,7 +204,7 @@ export default function Navbar() {
         >
           <span className="hidden md:inline-flex items-center gap-2 font-mono text-[10.5px] tracking-[0.12em] uppercase text-white/75">
             <span className="w-1.5 h-1.5 bg-[#FD5800] rounded-full" aria-hidden="true" />
-            Shopify Website Design &amp; CRO Agency · Delhi
+            D2C Brand Building · Delhi
           </span>
 
           <div className="flex items-center justify-start md:justify-end flex-nowrap gap-x-1.5 sm:gap-x-5 font-medium min-w-0">
@@ -245,7 +245,7 @@ export default function Navbar() {
         <div className={`w-full flex items-center justify-between px-[10px] sm:px-[24px] transition-[max-height,opacity,padding] duration-300 ease-out ${hidden && !mobileMenu ? 'max-lg:max-h-0 max-lg:py-0 max-lg:opacity-0 max-lg:overflow-hidden max-lg:pointer-events-none py-[12.5px]' : 'max-lg:max-h-[80px] py-[12.5px]'}`}>
         {/* Logo */}
         <motion.a 
-          href="/"
+          href="https://www.scalomatrix.com"
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
           style={{ x: logoX, y: logoY }}

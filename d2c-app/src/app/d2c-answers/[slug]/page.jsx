@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
     title: item.q,
     description,
     alternates: { canonical: `/d2c-answers/${item.slug}` },
-    openGraph: {
+    openGraph: { images: ['/opengraph-image'],
       title: `${item.q} | scaloMATRIX`,
       description,
       url: `/d2c-answers/${item.slug}`,

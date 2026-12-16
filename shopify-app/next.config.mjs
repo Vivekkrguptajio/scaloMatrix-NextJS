@@ -22,6 +22,12 @@ const nextConfig = {
     return [
       { source: '/answer', destination: '/answers', permanent: true },
       { source: '/answer/:slug', destination: '/answers/:slug', permanent: true },
+      // The D2C offer now lives on its own subdomain
+      { source: '/d2c-brand-launch', destination: 'https://d2c.scalomatrix.com', permanent: true },
+      { source: '/d2c-answers', destination: 'https://d2c.scalomatrix.com/d2c-answers', permanent: true },
+      { source: '/d2c-answers/:slug', destination: 'https://d2c.scalomatrix.com/d2c-answers/:slug', permanent: true },
+      { source: '/d2c-terms', destination: 'https://d2c.scalomatrix.com/terms', permanent: true },
+      { source: '/d2c-privacy-policy', destination: 'https://d2c.scalomatrix.com/d2c-privacy-policy', permanent: true },
     ];
   },
   async rewrites() {

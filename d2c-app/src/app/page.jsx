@@ -36,7 +36,7 @@ export const metadata = {
   description: DESCRIPTION,
   alternates: { canonical: '/' },
   keywords: ['D2C brand building India','Shopify store setup for manufacturers','done for you D2C','Meta ads agency for manufacturers','Amazon seller to D2C brand','scaloMATRIX'],
-  openGraph: { title: `${TITLE} | scaloMATRIX`, description: DESCRIPTION, url: '/', type: 'website' },
+  openGraph: { images: ['/opengraph-image'], title: `${TITLE} | scaloMATRIX`, description: DESCRIPTION, url: '/', type: 'website' },
   twitter: { card: 'summary_large_image', title: `${TITLE} | scaloMATRIX`, description: DESCRIPTION },
 };
 

@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'scaloMATRIX — Shopify Website Design & Development Company in India';
+export const alt = 'D2C scaloMATRIX: build your own brand';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -56,10 +56,10 @@ export default function OpengraphImage() {
 
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ display: 'flex', fontSize: 76, fontWeight: 800, lineHeight: 1.05, letterSpacing: -2 }}>
-            Shopify stores built to turn visitors into buyers.
+            Build your own brand. Pay once to start.
           </div>
           <div style={{ display: 'flex', marginTop: 28, fontSize: 30, color: '#A39C90' }}>
-            Custom stores, redesigns and landing pages for D2C brands
+            Shopify store, Meta ads, shipping and payments for manufacturers and sellers
           </div>
         </div>
 
@@ -75,9 +75,9 @@ export default function OpengraphImage() {
               borderRadius: 999,
             }}
           >
-            Free store audit
+            Book a free call
           </div>
-          <div style={{ display: 'flex', fontSize: 26, color: '#A39C90' }}>www.scalomatrix.com</div>
+          <div style={{ display: 'flex', fontSize: 26, color: '#A39C90' }}>d2c.scalomatrix.com</div>
         </div>
       </div>
     ),

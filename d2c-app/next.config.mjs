@@ -21,9 +21,10 @@ const nextConfig = {
   async redirects() {
     const main = 'https://www.scalomatrix.com';
     // The navbar and footer link to pages that live on the main site
-    const mainPages = ['/stores', '/work', '/pricing', '/blog', '/answers', '/services', '/terms', '/privacy', '/refund-policy', '/legal'];
+    const mainPages = ['/stores', '/work', '/pricing', '/blog', '/answers', '/services', '/privacy', '/refund-policy', '/legal'];
     return [
       { source: '/d2c-brand-launch', destination: '/', permanent: true },
+      { source: '/d2c-terms', destination: '/terms', permanent: true },
       ...mainPages.flatMap((p) => [
         { source: p, destination: main + p, permanent: false },
         { source: p + '/:path*', destination: main + p + '/:path*', permanent: false },
