@@ -17,7 +17,7 @@ export default function LegalLayout({ title, intro, current, sections, updated =
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
       <Navbar />
 
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[67px]">
         <section className="relative">
           <span className="eyebrow">{eyebrow}</span>
 

@@ -59,7 +59,7 @@ export default function D2CAnswersPage() {
       {/* Same navbar as the home page */}
       <Navbar />
 
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[67px]">
         <section className="relative">
           <span className="eyebrow">Answers</span>
           <div className="container-x pt-12 md:pt-16 pb-16 md:pb-24">

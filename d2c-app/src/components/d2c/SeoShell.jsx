@@ -22,7 +22,7 @@ export default function SeoShell({ eyebrow, trail, schema = [], children }) {
     <div className="relative min-h-screen bg-[#0a0a0a] text-ink font-sans overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, '\\u003c') }} />
       <Navbar />
-      <main className="page-frame main-curve relative z-20 bg-cream pt-[98px]">
+      <main className="page-frame main-curve relative z-20 bg-cream pt-[67px]">
         <section className="relative">
           <span className="eyebrow">{eyebrow}</span>
           <div className="container-x pt-12 md:pt-16 pb-16 md:pb-24">
